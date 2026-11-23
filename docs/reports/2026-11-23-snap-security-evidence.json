@@ -1,0 +1,3120 @@
+{
+  "scope": "Current raw scans, retained failed prototypes, execution and publication-input evidence; no active credentials",
+  "records": [
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/snap-evidence.json",
+      "bytes": 5209,
+      "sha256": "b3e0e13985db67bf710b1ee44727170de46f2a37e74508f56385a1c7818cbdcd"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/snap-sbom.json",
+      "bytes": 3980,
+      "sha256": "4e141e56bacdd415433c750c4ba25ee90e4f67ee364a9df329af71996e0e6588"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/bare_5.stdout",
+      "bytes": 880,
+      "sha256": "199f344b227f6c0a72e86d570811e061584adb70934c51bbc7381c8c8874c5fa"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/snap-evidence.json",
+      "bytes": 8692,
+      "sha256": "de39ed67906a9788592043b2f3dd3b32efbc79cda04d278a85d507b56eb23797"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/snap-sbom.json",
+      "bytes": 1037677,
+      "sha256": "57d53f0de5dd14626a95a97e4d81bd33cbd93518878fa707a7fcc28ff0500a38"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/snap-vulnerabilities.json",
+      "bytes": 509112,
+      "sha256": "05775307d191260ef90239103ef3d8c65f6c4d481b450ec95ec8092c2f4971be"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/snap-vulnerabilities.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2411.stdout",
+      "bytes": 2750,
+      "sha256": "26db2e9cce8c02031e4251481bf802820844d6e73b2e53e9010ff927e893386c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/snap-evidence.json",
+      "bytes": 7714,
+      "sha256": "47ad266d29dfe3cc22d7223c8de5bc94d879610354e48364a8534e094bb40d9f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/snap-sbom.json",
+      "bytes": 1041456,
+      "sha256": "01461a6adb299d5ba72dac0c184b1457a0efcd157f330cdbe7f99f13f32eb002"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/snap-vulnerabilities.json",
+      "bytes": 345540,
+      "sha256": "1981878eafe42591cd17cfb9ecb9cb5ae74bfeeb89a09d970573cb835ada0918"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/snap-vulnerabilities.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core22_2955.stdout",
+      "bytes": 1770,
+      "sha256": "56583ee3de0e133f24af8b3faac7a261f0a06cd675e6553750104f28cf58ea41"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/snap-evidence.json",
+      "bytes": 8212,
+      "sha256": "cf35f3e1e2a905b3916300dfcb20475e5bd987850241aa78dfc21a870bf3e2e3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/snap-sbom.json",
+      "bytes": 1034142,
+      "sha256": "2b27be309bdfc29ca83d560bc329476d6e01cba2e70ac8fdc5c8413fb2c86157"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/snap-vulnerabilities.json",
+      "bytes": 469909,
+      "sha256": "95bcc89062f4dc9ab87ea061e1decc70025b9c2b63f08ee085d4aacf86467ae7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/snap-vulnerabilities.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_1643.stdout",
+      "bytes": 2267,
+      "sha256": "8a819711dbd6bcf5edfe1ac12e9dba21a6a5cc88ecc10fc04ba5d44baaa692c2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/snap-evidence.json",
+      "bytes": 7718,
+      "sha256": "f8f21f69c34fff413fb5d9d18dfd3086a2d3d82427ca4aeae2b1caf5d2cc2620"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/snap-sbom.json",
+      "bytes": 1034429,
+      "sha256": "209f838d45263fd7446d53a0ec28fe5ddfa99527e25fd7fb65b79b949c0eeb53"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/snap-vulnerabilities.json",
+      "bytes": 337230,
+      "sha256": "40e7e08ccb2b13f65a5085d828b825def1be2a393adcc92ca3f2a51e97d865e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/snap-vulnerabilities.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/core24_2124.stdout",
+      "bytes": 1773,
+      "sha256": "e3385822561c8225ebd3969712eef254fea5b2e95353f79959fca5e1d2c4c85a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/finished.json",
+      "bytes": 2415,
+      "sha256": "7f15de2fa779849de64fc38bcb1f4cdf87d85b0b3a2fa15b3da9cd89ee9487cb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/snap-evidence.json",
+      "bytes": 6855,
+      "sha256": "db5ff6307127a93794cbf6854806574247987a97a5f798804c7b86116eaf5a9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/snap-sbom.json",
+      "bytes": 69795,
+      "sha256": "49be41e708498aa1c7fc75c3cdd4f7d3a1e759161d5ae0a4471da4fb0bed1127"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/snap-vulnerabilities.json",
+      "bytes": 5806,
+      "sha256": "6b91eac6b2e21d2c310459b95760fc1aff9d9010a474d7f5b3199d1140084bed"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "e36771a4fa93db96dd748ba420960cbc31a41ccb8fb1ea323508c38aebee4e1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_8969.stdout",
+      "bytes": 1108,
+      "sha256": "5bd2900bf52aa4a710525514381d6586c17de258f094c234e05df8a9cb62820c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/snap-evidence.json",
+      "bytes": 6844,
+      "sha256": "930b7308f61b163eebc092d66ce91c623cac7bf9a3af0e70dfe45e11f55fea63"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/snap-sbom.json",
+      "bytes": 69795,
+      "sha256": "1bbee105b16d16ba990fb9e62fe167ef9304fe86da06cd959f020534ada3d909"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/snap-vulnerabilities.json",
+      "bytes": 5806,
+      "sha256": "90a5892afa58e266c3d47460137722e4526244df536a7454f2c4f970e95292d2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "e36771a4fa93db96dd748ba420960cbc31a41ccb8fb1ea323508c38aebee4e1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/firefox_9036.stdout",
+      "bytes": 1108,
+      "sha256": "5bd2900bf52aa4a710525514381d6586c17de258f094c234e05df8a9cb62820c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/snap-evidence.json",
+      "bytes": 6916,
+      "sha256": "1163407534cc65c5cd08103e562dce2d0b7a0f382ac8b603ba0d6c290d63df68"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/snap-sbom.json",
+      "bytes": 996790,
+      "sha256": "7e937b5b1f5ea0220a44c7516775ffde92e5c120376e3b06b848896e60958e8f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/snap-vulnerabilities.json",
+      "bytes": 5811,
+      "sha256": "ebf086ae8ac3dd3415ac0e85e770664b64a4e0056a63372125e21358a421f253"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "e36771a4fa93db96dd748ba420960cbc31a41ccb8fb1ea323508c38aebee4e1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_141.stdout",
+      "bytes": 1111,
+      "sha256": "615a9b35741a6cc1b877846f2d4fc0f5a075e525617192c47739297b3dd3ad21"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/snap-evidence.json",
+      "bytes": 6918,
+      "sha256": "080c05d2e079c8f3f53d39575e208d1c2255b730f4def7b052981462626eda05"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/snap-sbom.json",
+      "bytes": 1036534,
+      "sha256": "6f18311f9c16e2b362a04b9cf1455ef4b5be89081c1b6578508604125e33c72a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/snap-vulnerabilities.json",
+      "bytes": 5810,
+      "sha256": "6ccef451410e05f3560f1900b3dc676f9e75df68ff2aa12e68b032221ba41bc6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "e36771a4fa93db96dd748ba420960cbc31a41ccb8fb1ea323508c38aebee4e1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-42-2204_263.stdout",
+      "bytes": 1111,
+      "sha256": "d0b456e63ed88c6e02efd4da4c5d23ed832199b0127b4cea246894935e2ccc87"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/snap-evidence.json",
+      "bytes": 6916,
+      "sha256": "8059ea2e654f06a47d2b38b34cbec5d71495d2ed9efbf3fe1ec38426eef8b357"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/snap-sbom.json",
+      "bytes": 1406770,
+      "sha256": "2bc8aade9e8e6e73a82acb26780c24748b6edc5eefd38ec6570a1598704b3cd8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/snap-vulnerabilities.json",
+      "bytes": 5811,
+      "sha256": "1738dcda9ba9ce6cdf3d4542893dcb55d437d67e926e545a8f0f04eba038e837"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "e36771a4fa93db96dd748ba420960cbc31a41ccb8fb1ea323508c38aebee4e1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_153.stdout",
+      "bytes": 1111,
+      "sha256": "edb62ca96bc583631654d2696d6066536dc36f8ef641cd1431af1c15784df437"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/snap-evidence.json",
+      "bytes": 6918,
+      "sha256": "cccbf497d9a351db6acc7d3942bdbf40c22347dc76d21f47ecb24b7bcc1a20ea"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/snap-sbom.json",
+      "bytes": 1543229,
+      "sha256": "c4ebf2811e34aa6c62db5e7a7632180a1afe78421d6e67f703ef5b6ca8116252"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/snap-vulnerabilities.json",
+      "bytes": 5811,
+      "sha256": "52fefc4ee32faf922f8cf415f474f0f93162123173f9a954cd91a60cddb31046"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "6bab039986b695361761c06673956117ff5d03d16ceadd797307e646945cb845"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gnome-46-2404_168.stdout",
+      "bytes": 1111,
+      "sha256": "90fd580d30fc8b08aa629625402931a743639fc853e610eb1640977317b5fa96"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/snap-evidence.json",
+      "bytes": 6966,
+      "sha256": "f61bb61ce17e82587d225acf4cec637d83e8e70d57ea5125ca2a4c34afb6cda6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/snap-sbom.json",
+      "bytes": 15046,
+      "sha256": "1bb40fbf527ad5518b90e5f677f2633e5c98d97ab3f7b1766bedf31b1173c0fc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/snap-vulnerabilities.json",
+      "bytes": 5816,
+      "sha256": "223822669df77eca7fff3643ae60dfe08e36692a9eae5ecdb832cb2a0a3ac524"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "7069ecc172573b0cef33c9a45aebd5bc9ea3d8c0f845389cf0c5e56c8c1970f8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/gtk-common-themes_1535.stdout",
+      "bytes": 1105,
+      "sha256": "22f6fad1064e671c412748c8017797bd99c7c83b52b523608471744647e5b761"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/independent-inputs.json",
+      "bytes": 3763,
+      "sha256": "ad7997795ef58728cfaa5bb9826874a561cb9bd8282a80ea1ce7f35771d95bc0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/snap-evidence.json",
+      "bytes": 6877,
+      "sha256": "324cace5d386d7151ad35171085b2e37761df7e42ffc9deb6c6e385efd0962b6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/snap-sbom.json",
+      "bytes": 173510,
+      "sha256": "52ac5bc0c8d7e3a6aadc0188cf1b2977454844cbf20ccb25d269792a8a764531"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/snap-vulnerabilities.json",
+      "bytes": 5808,
+      "sha256": "a79cb7b91639dcb3c224daa31fdc00f19dd56536e99ba97c33ab3e87c174bb8f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "7069ecc172573b0cef33c9a45aebd5bc9ea3d8c0f845389cf0c5e56c8c1970f8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1165.stdout",
+      "bytes": 1108,
+      "sha256": "af3a96730d65940afe1d01e796ab8c403a183183aa61f78d8c9d6ad876748dae"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/snap-evidence.json",
+      "bytes": 6879,
+      "sha256": "c88c158d92d9bce36f5c20321078b8cb729eba74c5eb7d87a6b39d86b494a335"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/snap-sbom.json",
+      "bytes": 175989,
+      "sha256": "83bd8e89285577bcc52b915c36e484f60036b35adfee7e64e30c4217342f5e98"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/snap-vulnerabilities.json",
+      "bytes": 5808,
+      "sha256": "89f4010199e9b7dac0917769d9bd7550cd64959c9a5b00279b25152ee7335b45"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "e36771a4fa93db96dd748ba420960cbc31a41ccb8fb1ea323508c38aebee4e1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/mesa-2404_1839.stdout",
+      "bytes": 1108,
+      "sha256": "af3a96730d65940afe1d01e796ab8c403a183183aa61f78d8c9d6ad876748dae"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/not-mounted/snap-evidence.json",
+      "bytes": 1361,
+      "sha256": "267eaca9551c3cddfb924c64e7f9240a3776fb438c284460b4a518aa5ad05194"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/not-mounted.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/not-mounted.stdout",
+      "bytes": 872,
+      "sha256": "62cff78bbacff3295412b5e69b3578537f57714b213d901d24092826f082aa1f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/progress.json",
+      "bytes": 2141,
+      "sha256": "e0bb667c7fc42bce25a1686e3055f61ceabb2888f5b7f124573593fd5222005f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/snap-evidence.json",
+      "bytes": 6889,
+      "sha256": "c28d3c577c1524b543eae757c4d15e43f6052febd0aa9eeb8be53857bf86c11f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/snap-sbom.json",
+      "bytes": 86661,
+      "sha256": "18316fc3183e5f294eaeff985c61b619af000771589791a771904a49fb9fcb17"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/snap-vulnerabilities.json",
+      "bytes": 5809,
+      "sha256": "8975fbffe9b973147191e55a0362a232bc4b89393043ef042e58b5781ea76a2f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "e36771a4fa93db96dd748ba420960cbc31a41ccb8fb1ea323508c38aebee4e1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_1216.stdout",
+      "bytes": 1108,
+      "sha256": "80a15660d0ef516c81dcfd0c5c6287ac0808814399538da64b4ee23ad08145b0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/snap-evidence.json",
+      "bytes": 6879,
+      "sha256": "79ec684c9353dea373c04177b0c8d2620e1e56f7509090fa00ce324a02823de6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/snap-sbom.json",
+      "bytes": 89355,
+      "sha256": "517c575781b5331e177ba9e7a706745dadfa7b77c13b1220206bacf1780eeeac"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/snap-vulnerabilities.json",
+      "bytes": 5807,
+      "sha256": "f7c213c74568bcae2c455839ec25860a22d09c9e39dc423a070d121b19057109"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "e36771a4fa93db96dd748ba420960cbc31a41ccb8fb1ea323508c38aebee4e1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snap-store_959.stdout",
+      "bytes": 1108,
+      "sha256": "80a15660d0ef516c81dcfd0c5c6287ac0808814399538da64b4ee23ad08145b0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/snap-evidence.json",
+      "bytes": 5419,
+      "sha256": "807cd935481bdafd730e90b949650190fdb9f1078dffda617bd931ac5765a248"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/snap-sbom.json",
+      "bytes": 6755,
+      "sha256": "c43ee12419a036057ddae421457f889ee8171e5617a9dcb68252fc11b905974d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_391.stdout",
+      "bytes": 880,
+      "sha256": "199f344b227f6c0a72e86d570811e061584adb70934c51bbc7381c8c8874c5fa"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/snap-evidence.json",
+      "bytes": 5411,
+      "sha256": "5488d691012f5700bfa64a201acf16a40e97a70172e00cfe3d1e58f3f82c7b38"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/snap-sbom.json",
+      "bytes": 5590,
+      "sha256": "ff6e62b4c383152266f208084555d2d4916834c77cb356c21db5905bde91060b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd-desktop-integration_83.stdout",
+      "bytes": 880,
+      "sha256": "199f344b227f6c0a72e86d570811e061584adb70934c51bbc7381c8c8874c5fa"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/snap-evidence.json",
+      "bytes": 6844,
+      "sha256": "0a4984252a764c79321d4b1e1033fa1b4aefb3bfcbd95c909508bd9e865bf4e6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/snap-sbom.json",
+      "bytes": 172756,
+      "sha256": "28d23d41ad0b7e7a5e66e97ae8c5752ab8a68b5babc79237676cdf8626b4de49"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/snap-vulnerabilities.json",
+      "bytes": 5805,
+      "sha256": "885ff370685ef1c0afcd065799de239dc9ec903863a67021c7f1cd47ee147288"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "e36771a4fa93db96dd748ba420960cbc31a41ccb8fb1ea323508c38aebee4e1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28254.stdout",
+      "bytes": 1108,
+      "sha256": "f278621fcec6efd12153a52ff3c609f69edebc853a75de077d33c881b8123ebf"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/snap-evidence.json",
+      "bytes": 6843,
+      "sha256": "7b939e24e756de7c599754c2c7f380aeb2cc258fa22b13abc0fd50f2e0aeea0a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/snap-sbom.json",
+      "bytes": 170110,
+      "sha256": "5fb0fd215ac231051e055a010ac2b86b4ca221d7b86b1cbc24bba08cb1c4bd44"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/snap-vulnerabilities.json",
+      "bytes": 5805,
+      "sha256": "c3b6612a9f0e528f010142a725cb57d9bdc5fe55751a97384e7d84cbcce8159d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/snap-vulnerabilities.stderr",
+      "bytes": 175,
+      "sha256": "e36771a4fa93db96dd748ba420960cbc31a41ccb8fb1ea323508c38aebee4e1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/snapd_28332.stdout",
+      "bytes": 1108,
+      "sha256": "f278621fcec6efd12153a52ff3c609f69edebc853a75de077d33c881b8123ebf"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/stale-trivy-db/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/stale-trivy-db/snap-evidence.json",
+      "bytes": 2709,
+      "sha256": "527d12284aad4eff2e93ea50ca3f3dfd5fbf9aa1460537c3798a5dbd671d9864"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/stale-trivy-db/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/stale-trivy-db/version-before.stderr",
+      "bytes": 145,
+      "sha256": "510842bca33e87f35a634a1080550697cdf17dab1523779fb525fb9ca6ec9a08"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/stale-trivy-db.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/stale-trivy-db.stdout",
+      "bytes": 691,
+      "sha256": "ed2592158c321d4d04ec0ef039ece4ca98d3ad95720c75f293f75c652c6ec86e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/wrong-digest/snap-evidence.json",
+      "bytes": 1300,
+      "sha256": "9d91dbd1bf905a842a14c5d2e41bbe0f0d5c6fb48625887a2190da5d8593704c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/wrong-digest.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu/wrong-digest.stdout",
+      "bytes": 859,
+      "sha256": "a45006e132ce90ba592b3597dc55487745072ffd98dc6368684a7d47cfc72fcc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/cache-create.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/cache-create.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/commands.json",
+      "bytes": 4753,
+      "sha256": "2d7cb6ed1a113eae37457ba42fbc5c0e73de29b0acf1e53751d39c7874c59e6f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/database-download.stderr",
+      "bytes": 347,
+      "sha256": "69d2dd73b0a05b6fba22f4026d9517ef476335bd93edddf11be12c4f124bfd08"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/database-download.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/failure.json",
+      "bytes": 151,
+      "sha256": "0b25df58cb3c0bb8a41874dea2f19818ef80661e0925db81d809ded2a1a7a1b0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/gate.json",
+      "bytes": 3112235,
+      "sha256": "02fbba2961a64ef42cca760566c6487de02f6f979e84b4ac06c2efe798e11e2d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/os-inputs-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/os-inputs-after.stdout",
+      "bytes": 252,
+      "sha256": "6efc6290d49db0d5ff5c34a18d7616d3ed09fe5fd5a64ed870029e32b0d293c4"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/os-inputs-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/os-inputs-before.stdout",
+      "bytes": 252,
+      "sha256": "6efc6290d49db0d5ff5c34a18d7616d3ed09fe5fd5a64ed870029e32b0d293c4"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/os-sbom.json",
+      "bytes": 82843657,
+      "sha256": "128d35ea03260d9f1baf8c1baaa5cd23ace8a7008f8cf9fcd8b359364aea15ac"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/os-sbom.json.gz",
+      "bytes": 9353321,
+      "sha256": "ef9acad36d1952faaebe9908e156c6b458a02b897e0dbda60459887b609394ab"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/os-sbom.stderr",
+      "bytes": 573,
+      "sha256": "28e65e778d7823136eeb53f3f90683a1e81407d59a8fecee9b54099b4c337141"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/os-vulnerabilities.json",
+      "bytes": 432954989,
+      "sha256": "4b749704bc8d91255c0fa324d632e196bf8111ef332825cfc1254d0855eebe9f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/os-vulnerabilities.json.gz",
+      "bytes": 79093383,
+      "sha256": "c6e9ae13e7f21f042714ce6eca14b48269b0f73f29d9ec267ee997ea424c3bd8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/os-vulnerabilities.stderr",
+      "bytes": 425,
+      "sha256": "19c1cac0d25218774edc2bcae7125543f1aeb538c66471261e3600ba28f25a01"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/snapshot-create.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/snapshot-create.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/snapshot-inputs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/snapshot-inputs.stdout",
+      "bytes": 396,
+      "sha256": "bfd588a92977af06863dff4397c97d01a48dda80a19db9ba5d1bcae6a7fe2267"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/summary.json",
+      "bytes": 849,
+      "sha256": "b2a00fd1404acaefa75bc2a11fa619ca2ddd6d985be7088ba05ca4d7ec9075aa"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/version-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/version-after.stdout",
+      "bytes": 191,
+      "sha256": "19d141a40fde44d1a9b45dfdeae779daf77a4cdaedb003334241b7ff8c14ef87"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/version-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/version-before.stdout",
+      "bytes": 21,
+      "sha256": "7f36e9f444aa587efccd22a5eaf8a689526164c3a770dd44abf7a0452642e177"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/version-final.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/os-fresh/version-final.stdout",
+      "bytes": 191,
+      "sha256": "19d141a40fde44d1a9b45dfdeae779daf77a4cdaedb003334241b7ff8c14ef87"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/database-after.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/database-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/database-before.json",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/database-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/grype-config.yaml",
+      "bytes": 334,
+      "sha256": "7fe8e27d54747d7620c1552d1978923d6c9c43cccc94723fbf700decc625763f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/grype-version.json",
+      "bytes": 303,
+      "sha256": "bd253e704e61014e0118ea0339e71d2efeb5e07396bec63aa622e46603b44874"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/grype-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/snap-evidence.json",
+      "bytes": 6451,
+      "sha256": "27d63801a2879a14296f8252976a667b4e17fbfb936d14ee533a4508bc120f2f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/snap-sbom.json",
+      "bytes": 1041456,
+      "sha256": "01461a6adb299d5ba72dac0c184b1457a0efcd157f330cdbe7f99f13f32eb002"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/snap-sbom.stderr",
+      "bytes": 135,
+      "sha256": "d099d170723bfedbe19305be6d7c33f292791663a2291826925ae43c74ba9fdc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/snap-vulnerabilities.json",
+      "bytes": 5805,
+      "sha256": "b7c5f59dc2e8760bdccd9333a75b973c7c1e1f608c55f9877074c281feccbfa0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/snap-vulnerabilities.stderr",
+      "bytes": 383,
+      "sha256": "a21e4eb89d128dff2c1e33fb792b5593b7c906e820cd064da802fb2a76e81f1c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/syft-config.yaml",
+      "bytes": 46,
+      "sha256": "2aacf07f0b25b02ecc2451a64a496dc58c5b0c527ad6b21c7dc52f0505369b9a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/syft-version.json",
+      "bytes": 277,
+      "sha256": "0976396133eb9bb0e14502397d9d17ac613b7ab618dc8ef4c0fdde3688d01d9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/case-core22/syft-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/bare_5/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/bare_5/snap-evidence.json",
+      "bytes": 5255,
+      "sha256": "d15bbdf740e44b2fb834d6a86b0e3511655ef6a25a4c17492333c2170e6285aa"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/bare_5/snap-os-sbom.json",
+      "bytes": 982,
+      "sha256": "45b15897d2d72c4c38ccfc0c556b2efb3747ad6d820e7c65df28351e02126cec"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/bare_5/snap-os-sbom.stderr",
+      "bytes": 356,
+      "sha256": "d4e05d61bdfaf71140f179c6cf1382b2cd82561910b58904224abf88f2b9fd8e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/bare_5/snap-os-vulnerabilities.json",
+      "bytes": 241,
+      "sha256": "08c70592706a1576cabcff4fce8f742b4d950f6592ed80653907d4193f20a830"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/bare_5/snap-os-vulnerabilities.stderr",
+      "bytes": 208,
+      "sha256": "184d872c8a4919a86146ecd025d1b3f54d777913006cedd2d85f4fd366ae5183"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/bare_5/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/bare_5/version-before.stderr",
+      "bytes": 136,
+      "sha256": "fb97ee21808d8ce3988d33b9841ee90928608b3f8beafd87259582bc86b75006"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/bare_5.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/bare_5.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2411/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2411/snap-evidence.json",
+      "bytes": 5318,
+      "sha256": "461967e66817140d8fd9af418cb38548fd84457f654595552e16300d1edbd144"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2411/snap-os-sbom.json",
+      "bytes": 1399,
+      "sha256": "d77459d5d4a52bf1aff7f7475ba22507d4992b56509385a2aecf4c7206bf6b52"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2411/snap-os-sbom.stderr",
+      "bytes": 787,
+      "sha256": "2860efc8290b5ea8824252c729c403b3ff3d38c1ea4d945ace79373d1e1dc119"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2411/snap-os-vulnerabilities.json",
+      "bytes": 410,
+      "sha256": "eb6068cdf5de8dffbce47c01ac7f25de92ed92c6b9f755662d9ed896257e093a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2411/snap-os-vulnerabilities.stderr",
+      "bytes": 639,
+      "sha256": "8ce531085a057801c9e00492451c89e54e2d46091780ee2f4d73fc2cddaef0ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2411/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2411/version-before.stderr",
+      "bytes": 141,
+      "sha256": "809b25163dc43e8feb52bacc30589df89c24867da83200856894903b49f41209"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2411.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2411.stdout",
+      "bytes": 687,
+      "sha256": "b9c98ca6523abdf29ed8d725f2965f4c6dd4728558bacb2116776d8ca76de6c1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2955/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2955/snap-evidence.json",
+      "bytes": 5318,
+      "sha256": "27bc4a097fdfacbb2c3229a5747814fd300563aeca9cabda1bd9c32bec9194f9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2955/snap-os-sbom.json",
+      "bytes": 1399,
+      "sha256": "a52132414613152cfbb6e34bd0e057cda4f19bacbb85c5697234a373e704127d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2955/snap-os-sbom.stderr",
+      "bytes": 787,
+      "sha256": "7bbafd42e6daaea14568eaf817b5d09344fc751b0a72fec6e82b7a26327ccdd8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2955/snap-os-vulnerabilities.json",
+      "bytes": 408,
+      "sha256": "20e25819d976f6756504fea895dc4121dcc0ca04211d49b315b82d0871b4b17e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2955/snap-os-vulnerabilities.stderr",
+      "bytes": 639,
+      "sha256": "1e04baf36bbe3c5e6b05b4a8008108193e5acc8304950fac274f5de11030fa3a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2955/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2955/version-before.stderr",
+      "bytes": 141,
+      "sha256": "cab53baef532bb21bdac13a6b02b988355434ac8d57ed90ab38c9473fe4c2fe1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2955.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core22_2955.stdout",
+      "bytes": 687,
+      "sha256": "b9c98ca6523abdf29ed8d725f2965f4c6dd4728558bacb2116776d8ca76de6c1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_1643/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_1643/snap-evidence.json",
+      "bytes": 5318,
+      "sha256": "3fe7cacd93787f52d93772244099daf6e2d03e451ab0f83bb0c73aa1e74ec90d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_1643/snap-os-sbom.json",
+      "bytes": 1399,
+      "sha256": "13f405501a7b99e0c61482d73ba1e3d430443f91fc88bb459f241cddeb55fc2c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_1643/snap-os-sbom.stderr",
+      "bytes": 787,
+      "sha256": "3f233e1a3d13dbe7f528b4b2a22f2e63a8314d40b17c7068f19f71faa69b0eab"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_1643/snap-os-vulnerabilities.json",
+      "bytes": 410,
+      "sha256": "1431ce002721e6fc6a50b638893d03a117c41c2914b4d619f7b149c81c5ca107"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_1643/snap-os-vulnerabilities.stderr",
+      "bytes": 639,
+      "sha256": "f4fe9e9c3eac82b6b94b3d556f24b0206c04fe76bc8fc62b2284ad8eaa64b93f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_1643/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_1643/version-before.stderr",
+      "bytes": 141,
+      "sha256": "bd3e3ccf5f9a059c70d2206b1fa3fa82f527ca5a11ee889ac664849fafb1091a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_1643.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_1643.stdout",
+      "bytes": 687,
+      "sha256": "b9c98ca6523abdf29ed8d725f2965f4c6dd4728558bacb2116776d8ca76de6c1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_2124/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_2124/snap-evidence.json",
+      "bytes": 5318,
+      "sha256": "4e48b0f9276d7254d623704c0d77938439bd04ff2155a38e2bbdc78ad085f7f8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_2124/snap-os-sbom.json",
+      "bytes": 1399,
+      "sha256": "a3f07139b61248939f38c64cbf77b3bc43f5d9082bedccc75a83d64fe05f35de"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_2124/snap-os-sbom.stderr",
+      "bytes": 787,
+      "sha256": "5890d967bb697f3af6cd3cc4fa5f401559f0b1090ec1654f28504f999f01f5d6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_2124/snap-os-vulnerabilities.json",
+      "bytes": 410,
+      "sha256": "9476271ae4943649df96489fecd906ca142b62cbdf92f8cdc6bf20170bea39e8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_2124/snap-os-vulnerabilities.stderr",
+      "bytes": 639,
+      "sha256": "636603dfc1dbf75abbe1efb530ac4bd7ec83d43e5d44e74fe9cfefcd9ac029d2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_2124/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_2124/version-before.stderr",
+      "bytes": 141,
+      "sha256": "d7c9c82c441b91ad3057aa45872488b2a8273ba5d2e67acd668fd77c1539a83e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_2124.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/core24_2124.stdout",
+      "bytes": 687,
+      "sha256": "b9c98ca6523abdf29ed8d725f2965f4c6dd4728558bacb2116776d8ca76de6c1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/finished.json",
+      "bytes": 2467,
+      "sha256": "16480e330581428a8eaf1e4f143f52eeeb9978cf6443c6c6b9630d2b7104ed6a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_8969/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_8969/snap-evidence.json",
+      "bytes": 5326,
+      "sha256": "90fd483280d7fc29275662ada93f0ba42f2e7fbd88d101a7594ecc6b1778b5ca"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_8969/snap-os-sbom.json",
+      "bytes": 988,
+      "sha256": "cd767650253b4bc657a26967da6adc04f49da53102b6ffc6476aa6e59fba428e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_8969/snap-os-sbom.stderr",
+      "bytes": 362,
+      "sha256": "5049522db65123d79f78ccbe9ab8e79a33dc2cc7e46a74fd5bcadfb307bb605a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_8969/snap-os-vulnerabilities.json",
+      "bytes": 247,
+      "sha256": "501914b76a6ec1406aaaa6b13b6ce7ea1cf37a8b0f046701cb7ad8234e2a6912"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_8969/snap-os-vulnerabilities.stderr",
+      "bytes": 214,
+      "sha256": "0599b2fbf095df891a7a418065fec218466effff875323c9596b82ed748bd6cf"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_8969/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_8969/version-before.stderr",
+      "bytes": 142,
+      "sha256": "8d45f9ac06d84b4e19a2bcec8ab4172731e8ec8eeeac9638eebd8c85f48ec7f4"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_8969.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_8969.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_9036/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_9036/snap-evidence.json",
+      "bytes": 5327,
+      "sha256": "e30176725f12193ec08a09645a864fd42dc5cdc8ec157fafc4e9a217a8c225ba"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_9036/snap-os-sbom.json",
+      "bytes": 988,
+      "sha256": "790094fb810358f20e6948831b5d367c9e6c2c1faf2caa767bc1a8fe93ab0c95"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_9036/snap-os-sbom.stderr",
+      "bytes": 362,
+      "sha256": "8ad8a5d2d00a8dba039d1427f5390a0a9db699f8c3ddc7d10c5f466211f248f2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_9036/snap-os-vulnerabilities.json",
+      "bytes": 247,
+      "sha256": "ad6309c76951de5c0d8287b5e167e82a2be16cd9b3c626aea1aebe47237dd709"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_9036/snap-os-vulnerabilities.stderr",
+      "bytes": 214,
+      "sha256": "405143f212390098f1ff35a33fd627011c5165e928d0e036917a58449cdba9b7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_9036/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_9036/version-before.stderr",
+      "bytes": 142,
+      "sha256": "e5e6c399b2d445a81b6e7915b8801b48a63d8b2b1e8afc1eef1a408e2e3b2517"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_9036.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/firefox_9036.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_141/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_141/snap-evidence.json",
+      "bytes": 5384,
+      "sha256": "c402fe758ad3a5f1752444ac2409282dd410950834feb73fe049ac4af171a459"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_141/snap-os-sbom.json",
+      "bytes": 993,
+      "sha256": "fbf44c5870ca82f01e19a60a7bfba5b4ebb00c6f21729e3f94ebb5d27cbd0e77"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_141/snap-os-sbom.stderr",
+      "bytes": 367,
+      "sha256": "165c8f351ed4f44bba45bb7038b81cb032ba55f3e77b8aa93004251194bc7615"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_141/snap-os-vulnerabilities.json",
+      "bytes": 252,
+      "sha256": "a970924bf95b5e028e051a69858ebcafc772ee1d953148166275236d84fc6b46"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_141/snap-os-vulnerabilities.stderr",
+      "bytes": 219,
+      "sha256": "2408784ea8df5b4971503bd43108d8bd046f4e3b871832492b271bcff9185e77"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_141/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_141/version-before.stderr",
+      "bytes": 147,
+      "sha256": "a349bdfe8622479d557b5fa894dcca3d1a5036ceed4907d393341df0464e991c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_141.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_141.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_263/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_263/snap-evidence.json",
+      "bytes": 5381,
+      "sha256": "ff5890a201e1f39bc4f95f87b945245fd384bd7c2c90a6dc901d637aa6f8d29d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_263/snap-os-sbom.json",
+      "bytes": 993,
+      "sha256": "e0bdccdec6b67ee521fcac87dd7901223475ca29db178b59fb358e71abad1b2b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_263/snap-os-sbom.stderr",
+      "bytes": 367,
+      "sha256": "159945b9efe8cf3feb5e277a2e7cbaf8502e1608ac7d55bd7714cfaf7278fa7c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_263/snap-os-vulnerabilities.json",
+      "bytes": 252,
+      "sha256": "829994e09ce385a00f5a51e9d6483e44b5608d5026b36e1f2a9f701a3e24feec"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_263/snap-os-vulnerabilities.stderr",
+      "bytes": 219,
+      "sha256": "1d074a5db7963aa4b74837eefbdb5306c521a4d01f7bf5c2347878af0aa2d8d0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_263/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_263/version-before.stderr",
+      "bytes": 147,
+      "sha256": "474a92b51ac58cb8113ac62670b2b51b415c0dc945b0035b811e9bf265814bfd"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_263.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-42-2204_263.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_153/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_153/snap-evidence.json",
+      "bytes": 5381,
+      "sha256": "18e3891c5d0f8bd5fc1e724a212d17469c57caee4b347f886d22839901c66ae4"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_153/snap-os-sbom.json",
+      "bytes": 993,
+      "sha256": "c18ed34ccf16757a71bd258417ba1068cf7a31bea0bef7c905e8833b08c209fd"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_153/snap-os-sbom.stderr",
+      "bytes": 367,
+      "sha256": "388242cd9ae34fcfd02cdfcc92129b95645a9f91abd5da9409c85400a88c47c0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_153/snap-os-vulnerabilities.json",
+      "bytes": 252,
+      "sha256": "491c9090a81b9ab150db85ce13ab2c53d1ec4a4432550328ef2f2f033cf0fc56"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_153/snap-os-vulnerabilities.stderr",
+      "bytes": 219,
+      "sha256": "c9fca14f88db266996dc6e8c57944ce41de4cb15d93b7b39b7b3d09e7ae18586"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_153/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_153/version-before.stderr",
+      "bytes": 147,
+      "sha256": "069433bcc236d59783f5b0a298fd9231da5e96fe04d979b985b9c0979383c801"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_153.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_153.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_168/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_168/snap-evidence.json",
+      "bytes": 5384,
+      "sha256": "d71056d2f12f3d5d84a3fe6f4fec99d8c83bd4cf78ad83c55f778815fd9b1325"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_168/snap-os-sbom.json",
+      "bytes": 993,
+      "sha256": "08f34a321ffed2287a420e1b47ea68d76fc0f27d2c5fcb4eee080fa7a4d34fe2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_168/snap-os-sbom.stderr",
+      "bytes": 367,
+      "sha256": "f5f86dc4e16cd1ba8be01fddda497610081d571056bec9a6b7f35f0cc6a4f500"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_168/snap-os-vulnerabilities.json",
+      "bytes": 252,
+      "sha256": "606cd756bb96ede60d8f8152c8f4d723dbc0de44786a05aaeb8e5ad7f7ff45d3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_168/snap-os-vulnerabilities.stderr",
+      "bytes": 219,
+      "sha256": "4d889317f6e8599e9fffa12c106d70a668da42e9da6b0b8484a6ca2948ffab7f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_168/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_168/version-before.stderr",
+      "bytes": 147,
+      "sha256": "b5025e7f26e10d227615ab4678bee71e91661f1e8157dbd21681b059c0a3cfb6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_168.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gnome-46-2404_168.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gtk-common-themes_1535/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gtk-common-themes_1535/snap-evidence.json",
+      "bytes": 5436,
+      "sha256": "f57a2e28a73ad871a8a41e2498e49f72ba9eceec959ea2a427b8f3478ad87ffe"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gtk-common-themes_1535/snap-os-sbom.json",
+      "bytes": 998,
+      "sha256": "f78a63297061917a3f3a0c0cee1e8957fe16cfa99f953c1f2e5d329953aaf334"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gtk-common-themes_1535/snap-os-sbom.stderr",
+      "bytes": 372,
+      "sha256": "89ffad8a10339416ef25f8537074d52f163c804a87fde6a8b982cd05af047047"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gtk-common-themes_1535/snap-os-vulnerabilities.json",
+      "bytes": 257,
+      "sha256": "38e05925911f651057afb9f03be27b1fb11c414ff7a284f81f540b27ed7c54c7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gtk-common-themes_1535/snap-os-vulnerabilities.stderr",
+      "bytes": 224,
+      "sha256": "2a883f8b34c6593f2c7bbc5d5550cda981e855d28a810fa0cdaea0f87177a749"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gtk-common-themes_1535/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gtk-common-themes_1535/version-before.stderr",
+      "bytes": 152,
+      "sha256": "683a8844fdc08355f0f8f33133ad05bfcaae87760b6ada3a789a9e94f98fc36a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gtk-common-themes_1535.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/gtk-common-themes_1535.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/independent-inputs.json",
+      "bytes": 3763,
+      "sha256": "b679c140422e8212871a9cef5bbde106c93386962068c71ae97639da0089c0bd"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1165/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1165/snap-evidence.json",
+      "bytes": 5351,
+      "sha256": "b74e8fc0e08f8a1b23bc2f393831cfc5b4330e0617ed6768616a5d058bd56c17"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1165/snap-os-sbom.json",
+      "bytes": 990,
+      "sha256": "f7919ba183868d880cae0a8a71712757ae7d6156171381f00f09687377183364"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1165/snap-os-sbom.stderr",
+      "bytes": 364,
+      "sha256": "5200e7c58559bfef96e16cfe3caf085a17d41212107d9701362c953b49dac704"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1165/snap-os-vulnerabilities.json",
+      "bytes": 249,
+      "sha256": "2c2e93bf86838ebd551e7d30eb50d4187b4d3c8f2c268f099061940fa520bfac"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1165/snap-os-vulnerabilities.stderr",
+      "bytes": 216,
+      "sha256": "acfa509a0f2650f5eed8634b994cb3b13bb0d26ebff092f30a86f672867eeac8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1165/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1165/version-before.stderr",
+      "bytes": 144,
+      "sha256": "f6497d9998cd3e4aa852dd95672806de34794156f5f052ca074dfd11ad2c26cc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1165.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1165.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1839/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1839/snap-evidence.json",
+      "bytes": 5349,
+      "sha256": "b21b236f8107b6c7f1fdca04a30d940a2cb147b332a5297b6eb4ec6c86ed9b84"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1839/snap-os-sbom.json",
+      "bytes": 990,
+      "sha256": "0af5fff0135294a84ee0240419752b02cc8132763e8d4507f1787931a224d3c1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1839/snap-os-sbom.stderr",
+      "bytes": 541,
+      "sha256": "5883d3332dc5863426bb90f815be5aa82f8a4bc4a50d0941425618c61de62541"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1839/snap-os-vulnerabilities.json",
+      "bytes": 249,
+      "sha256": "f391d8f22402f6420313ff03faf9c79a97a5be73184c49102c27f9a4476d2e85"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1839/snap-os-vulnerabilities.stderr",
+      "bytes": 216,
+      "sha256": "7887bc83c960fef27143acde62c61b0ea6231ceb5cd09cef0c280a7c5b147bd7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1839/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1839/version-before.stderr",
+      "bytes": 144,
+      "sha256": "48e327f5ca6b4fe497f79ae9cb8d958b746584f5ac33794ebf59f9bcf39e54c7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1839.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/mesa-2404_1839.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/not-mounted/snap-evidence.json",
+      "bytes": 1162,
+      "sha256": "517f78dfe27296c893780dc8f700172af5b29d28824772e5cae35f481b08f998"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/not-mounted.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/not-mounted.stdout",
+      "bytes": 693,
+      "sha256": "2d11f389dce964cfb79d2f884bedc5ada35f3105e01af8565f8143123d423a57"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/progress.json",
+      "bytes": 2147,
+      "sha256": "201e4cd46f92b605f19470bd0795aa816282f87707d9d60cabf65a5960538e6b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/python-regression.stderr",
+      "bytes": 13808,
+      "sha256": "1b38f8243261e482a8fad5c970556f98b844e3275325ee40b142b5e7f89613a7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/python-regression.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_1216/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_1216/snap-evidence.json",
+      "bytes": 5363,
+      "sha256": "1be2fdbe294d7363a2d61e6df391bd6f8e90b37bc3553168d094a8da90823bf7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_1216/snap-os-sbom.json",
+      "bytes": 991,
+      "sha256": "ec6cefbeb313ee1be37a3b0cd55dce3ed00031965461932ef9c0350ef9b9b989"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_1216/snap-os-sbom.stderr",
+      "bytes": 542,
+      "sha256": "254d7195b04b84efc7f33c96f32957b1171fe24ddfdacf6b7444943f337be90b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_1216/snap-os-vulnerabilities.json",
+      "bytes": 250,
+      "sha256": "0f28c28f0f6a03bd06fd65249c0c2b22bafe834cd07b4295b3349bd01c92d3d9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_1216/snap-os-vulnerabilities.stderr",
+      "bytes": 217,
+      "sha256": "a705b00fc75bb5a1c810f0ebc85b503b036666b7b0f460bec5ae98d8eb8f7dea"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_1216/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_1216/version-before.stderr",
+      "bytes": 145,
+      "sha256": "0d7d78de93bfaa8aa3ce51b95ba88bfc01a914c04f1d8430a29b181ac7b6b31c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_1216.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_1216.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_959/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_959/snap-evidence.json",
+      "bytes": 5348,
+      "sha256": "36d29bf07cc15ef3e03dc64c1d8cb92405f2bf1ec4152a4bfcc4e47ecfa67640"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_959/snap-os-sbom.json",
+      "bytes": 990,
+      "sha256": "40b2b70a1b96d288067c0738e99843cb25995977a227709a204f82f8add28c13"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_959/snap-os-sbom.stderr",
+      "bytes": 541,
+      "sha256": "d724c059c9712c554de6a1e0ca147cec59cb0a010f2d6f85568b4616e7de8e5a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_959/snap-os-vulnerabilities.json",
+      "bytes": 249,
+      "sha256": "3ac885f7f46fc2c5a3f064d219640e12506495511a9725f1e5b7a3fa98d2766b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_959/snap-os-vulnerabilities.stderr",
+      "bytes": 216,
+      "sha256": "305c34bd6610340bc9b58397d36c829baa9afc16568bc4218f7f2b5210c7f70c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_959/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_959/version-before.stderr",
+      "bytes": 144,
+      "sha256": "61913bc37e07b91e20cb4a96fd1cb7f557d05345d71ffdb08609f1031becc6ac"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_959.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snap-store_959.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_391/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_391/snap-evidence.json",
+      "bytes": 5514,
+      "sha256": "3e8c674c73c972e9a19d2c804fa18a69b8ee1e6e477efafe7929285d476a773f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_391/snap-os-sbom.json",
+      "bytes": 1005,
+      "sha256": "ccd88e7d2780d4202caa8f54a80b7ff2418faaa9b94cbff28d0b54b6ec51d823"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_391/snap-os-sbom.stderr",
+      "bytes": 379,
+      "sha256": "d0a2b9f4d89037d07ed008bee3b47a7d793eb3f71893f5193d22e6e62bf574cf"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_391/snap-os-vulnerabilities.json",
+      "bytes": 264,
+      "sha256": "8274a435a1aac1539dd8618f5730e5b612f278c65be6b4af6058b43b2aa138fb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_391/snap-os-vulnerabilities.stderr",
+      "bytes": 231,
+      "sha256": "ef2608dc5e25a4eb91a6829ad7a30b00bb01fd5896db3c2b602e741912471248"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_391/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_391/version-before.stderr",
+      "bytes": 159,
+      "sha256": "30e229c6d35c5272400e3d0c0355844dd468caafe4face9dc808ad2f023c2d48"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_391.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_391.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_83/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_83/snap-evidence.json",
+      "bytes": 5503,
+      "sha256": "128cf362666c5579e49018cbc5d63ad1207331f019afb2694068ae3f12dec5a8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_83/snap-os-sbom.json",
+      "bytes": 1004,
+      "sha256": "0fb645a91d9ae89d05a8224a7c202dd7ad2a578ab7baddaac33a9e6fe0118682"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_83/snap-os-sbom.stderr",
+      "bytes": 378,
+      "sha256": "3969dafb48a2c83b8e5f61a7118ee2c0ed9480564963142bd70300dd1fbd9930"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_83/snap-os-vulnerabilities.json",
+      "bytes": 263,
+      "sha256": "4bb324a8e214aa567ffde23d67d6c79609abb487afed6ccb650b925eecd89b25"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_83/snap-os-vulnerabilities.stderr",
+      "bytes": 230,
+      "sha256": "5a2e810bd5df73660b7386065e4e5d13c80a90658952fa4c83efb07124cb2331"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_83/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_83/version-before.stderr",
+      "bytes": 158,
+      "sha256": "7a390be606698ed8d36a6abd75769f7ccf62b90319295546cd4db33e7ce8c83f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_83.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd-desktop-integration_83.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_20671/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_20671/snap-evidence.json",
+      "bytes": 5318,
+      "sha256": "3105293fc5848fe5508f6a671b1cc47208d8f9151d8a887da54a050ed57389c4"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_20671/snap-os-sbom.json",
+      "bytes": 987,
+      "sha256": "6ffa67654ce341a591d1fbf49a9b6c7098a927e5f6b7a010685381eece030a4b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_20671/snap-os-sbom.stderr",
+      "bytes": 361,
+      "sha256": "1830c2fe994daebaba93c3ec617dd65cc4b197a9bd06061a068df93a48a3c477"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_20671/snap-os-vulnerabilities.json",
+      "bytes": 246,
+      "sha256": "7e51a2a8cd19346dfdf7d43bbbc71047ca39cda033a52e09c11d50b51714677a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_20671/snap-os-vulnerabilities.stderr",
+      "bytes": 213,
+      "sha256": "ae667b5954e4398bcf3f8d30c4138b38a156c0ac97b7ebcb7ec9dd1d8d26eace"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_20671/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_20671/version-before.stderr",
+      "bytes": 141,
+      "sha256": "99aca223ad978562a0e614737979a2e1acbceceef6f9f54ac163ea599693fcda"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_20671.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_20671.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_28254/scanner-config.yaml",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_28254/snap-evidence.json",
+      "bytes": 5318,
+      "sha256": "371fd05b03118e380c5df09d120b3f2e757a483ed584383cac698173b03aff3d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_28254/snap-os-sbom.json",
+      "bytes": 987,
+      "sha256": "515fcb9ce4bab1db8c684fc5cc87c8ce0764cb0924f80dec95c4f7b3ee858b3a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_28254/snap-os-sbom.stderr",
+      "bytes": 361,
+      "sha256": "7f60ac981587171c863dc294b528d42558403237c5aaa856e3ce7ed684729779"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_28254/snap-os-vulnerabilities.json",
+      "bytes": 246,
+      "sha256": "cb4dcd9c81975983c250d4da0c00750ab8d897389a62bfaad5151488293d3ca5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_28254/snap-os-vulnerabilities.stderr",
+      "bytes": 213,
+      "sha256": "7a79a400e01787b0899bd12d86cdf3b0f7a06195452ca9f037d8649d7a923c99"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_28254/version-before.json",
+      "bytes": 192,
+      "sha256": "cdded33b15ff3088942fda0cbdf3d5c1d8b6c8d21ecb6d336db9450c89ad1975"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_28254/version-before.stderr",
+      "bytes": 141,
+      "sha256": "2ce8cf05340c552c2812a6c28ae727470c87921978cb58f6b8d7792a4cc42e7c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_28254.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/snapd_28254.stdout",
+      "bytes": 684,
+      "sha256": "c8d812833b6d2f06ce54f6821b1617ac2203f00ad24464e27689e159d6e695e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/wrong-digest/snap-evidence.json",
+      "bytes": 1122,
+      "sha256": "20ba76b425699bd2cb7933869bc67ae3b6b39cc494dd9c8f01136b49a7bf7b05"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/wrong-digest.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/recovered-nov05/wrong-digest.stdout",
+      "bytes": 687,
+      "sha256": "a0fef37fba3493db17d93fec4ac4e2290d3a7cff6493785f0f0a5a1cee14ad4b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/entry-state.json",
+      "bytes": 195735,
+      "sha256": "eb43893026e04545e853987f680f2d244dea1f8e9bbbf85d5f2e66c001435722"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/batch1-inputs.json",
+      "bytes": 3958,
+      "sha256": "69035c359f3406d3edf0bf0180973b68b24b6995f5ac267d7e3080b24c5d7cd5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/batch2-inputs.json",
+      "bytes": 3959,
+      "sha256": "7de4e435a19d0fb6ce6075fb21bf1ddd54a22d9ccafcf10823e7888013c80d99"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/batch1-python-regression.stderr",
+      "bytes": 15628,
+      "sha256": "d1c71eb167df79ecc6bb4776e7c5f4d9b7c389ccda162522c3163e3248f1ed89"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/batch1-runner.log",
+      "bytes": 386,
+      "sha256": "ab24369f4458f58de0d0cc2a59e150a361ea1f1ad765fdcd024f8a562ca7c2e9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/batch2-runner.log",
+      "bytes": 1701,
+      "sha256": "4dc557588500daf8c02996b7c0fd8a18eb6643f960c15147e5de6645a751ef21"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/windows-full.json",
+      "bytes": 47,
+      "sha256": "fdfbdb0b558ca96eb3d261a21ddaf9e936f553bb5e07ac94f92502c0b27f408f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/windows-full.stderr",
+      "bytes": 24095,
+      "sha256": "bf054a8088158f1ed6c4d0334a29dd59199411af77c480ea06ad16c13e56c214"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/windows-final.json",
+      "bytes": 57,
+      "sha256": "26aaf2a7e5efdd25119d0e11a6a801de34ce79f5b12aceb46bffa90396cc381d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/windows-final.stderr",
+      "bytes": 273,
+      "sha256": "4ed35d0755c2d597d69b63e4f6a31370b11da12f6d6c6df25e46c82ce6a5ea3e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu-final.json",
+      "bytes": 49,
+      "sha256": "cf8beedbf3ce8743e535d223b855605a09b2e69e9a837739207364cb5f8b917c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu-final.stderr",
+      "bytes": 254,
+      "sha256": "a9072e1c4ce9c860c0d620de6e395ec7ca45cafedb363dcce565804305adba2e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/ubuntu-final-inputs.json",
+      "bytes": 3770,
+      "sha256": "abdcd36e9a2fbb8171d9a623347ecdd8167736f0b50577e0af2ed64714d3bfca"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/final-policy-replay.json",
+      "bytes": 2521,
+      "sha256": "f9398e08573bc993d9e04a1558d05a1f8f9ba036e846b148af90bef0dc9a8a00"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/catalog-initial-tests.stderr",
+      "bytes": 4247,
+      "sha256": "15e9395bf91213b8781c81e03464c0afc11a492434489e223b4e440528498cbd"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/tool-assets.json",
+      "bytes": 3898,
+      "sha256": "75308ad519f66e3df2ad2ab259a50d9bc18fcd617248a1fe67e9e9bcd64a7a13"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/syft-release.json",
+      "bytes": 65257,
+      "sha256": "0c1a908ae816503dda431733559ea411843b3141beec006a0b115b76badd5923"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/grype-release.json",
+      "bytes": 36773,
+      "sha256": "c2f873c09b3e8cfd1a072646af2389db13cada412ad81204b67dc48d7613c974"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/db-status.stdout",
+      "bytes": 362,
+      "sha256": "a84b52554768dd9b779c756286e1813a7f13d8d367de10c8bbcfd246ec4c2cb5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/input-refresh.json",
+      "bytes": 884,
+      "sha256": "3c4f0e86f831db38810b6c69ecbaaac87003d243ecee322bf5c835aefcae2c1d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/services-before.stdout",
+      "bytes": 2087,
+      "sha256": "288652afd36dbc6d4a754392821927390e59f0d49bc9a79347a651fc6375f9ef"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/services-after.stdout",
+      "bytes": 2087,
+      "sha256": "1362ca3746cc5d4b5716df54e464e2ec534bb0f49196020b6de9c6a036dfaf37"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/continuity.json",
+      "bytes": 45,
+      "sha256": "654fa02d9133156da71737d91a073eef9ff16d4e538198efeacfa5dbd0c2820e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/live-services.stdout",
+      "bytes": 18142,
+      "sha256": "8c41660b8d77804939e701af1476e77699bd2d51c2f0bd61cedcb5fc7aef3748"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/live-services.json",
+      "bytes": 133,
+      "sha256": "bc459fefb629cc9542e8fb3c6e3fe3e08b650d18ce2966732b328f0423444ca1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/sample-sbom.stderr",
+      "bytes": 878,
+      "sha256": "08a52440eee9625eb4b01e3b141437cccc43e939bd6502c6143a422fe6bd6c0b"
+    }
+  ]
+}

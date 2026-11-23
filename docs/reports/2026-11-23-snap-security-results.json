@@ -1,0 +1,1081 @@
+{
+  "created_at": "2026-11-23T09:52:22.932884+00:00",
+  "root_head": "7004511cfbea5f30d53db9b6ac768e059d7cfaf1",
+  "parent_development_commit": "e59667fec37004391572a82c3f4bda9c5a019c7f",
+  "windows_python": {
+    "status": "PASS",
+    "total": 154,
+    "passed": 137,
+    "skipped": 17,
+    "seconds": 50.731
+  },
+  "ubuntu_python": {
+    "status": "PASS",
+    "total": 154,
+    "passed": 154,
+    "skipped": 0,
+    "seconds": 2.381
+  },
+  "snap_scan_statuses": {
+    "BLOCKED": 3,
+    "PASS": 17
+  },
+  "snap_cataloged_records": 2614,
+  "snap_blocking_occurrences": 7,
+  "snap_blocking_unique_ids": 3,
+  "snap_severities": {
+    "High": 7
+  },
+  "snap_matrix": [
+    {
+      "artifact": "bare_5",
+      "root": "/snap/bare/5",
+      "sha256": "03d0a2eb62e1b8861e557f7875f2d74f59f56c89ac0b4775fbe6d00c465fc84b",
+      "scan_status": "BLOCKED",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 0,
+      "accepted_records": 0,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 0,
+      "seconds": 15.403,
+      "blockers": "missing, unsupported or incorrectly bound snap package inventory"
+    },
+    {
+      "artifact": "core22_2411",
+      "root": "/snap/core22/2411",
+      "sha256": "5b9ecbe1dd072928cbd524e3a9ee9306d31372da8a0aa7b9cbff152b4df473b7",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 262,
+      "accepted_records": 262,
+      "blocking_occurrences": 3,
+      "source_attribution_pending": 262,
+      "seconds": 33.598,
+      "blockers": "262 snap Debian records lack independently validated binary-to-source package attribution; 3 high, critical or unknown-severity manifest-package findings"
+    },
+    {
+      "artifact": "core22_2955",
+      "root": "/snap/core22/2955",
+      "sha256": "2eee6559f3120ae2905b4b520ef9edab3470a79b03c7b8ce79f229ba5c038e1f",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 264,
+      "accepted_records": 264,
+      "blocking_occurrences": 1,
+      "source_attribution_pending": 264,
+      "seconds": 26.57,
+      "blockers": "264 snap Debian records lack independently validated binary-to-source package attribution; 1 high, critical or unknown-severity manifest-package findings"
+    },
+    {
+      "artifact": "core24_1643",
+      "root": "/snap/core24/1643",
+      "sha256": "1c63b692a11edab44387e97911b9681d9010305cb9f9218c38bfbe2bedb50e45",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 261,
+      "accepted_records": 261,
+      "blocking_occurrences": 2,
+      "source_attribution_pending": 261,
+      "seconds": 24.75,
+      "blockers": "261 snap Debian records lack independently validated binary-to-source package attribution; 2 high, critical or unknown-severity manifest-package findings"
+    },
+    {
+      "artifact": "core24_2124",
+      "root": "/snap/core24/2124",
+      "sha256": "e950f61a36652f18817294875bcafb08d273ccc3c44b3f5fbf01296100078efb",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 261,
+      "accepted_records": 261,
+      "blocking_occurrences": 1,
+      "source_attribution_pending": 261,
+      "seconds": 25.585,
+      "blockers": "261 snap Debian records lack independently validated binary-to-source package attribution; 1 high, critical or unknown-severity manifest-package findings"
+    },
+    {
+      "artifact": "firefox_8969",
+      "root": "/snap/firefox/8969",
+      "sha256": "e59f0b0076cb5e7ff6d0417695b8c6fe7ad7356633b7a263651f6f3ef0e30289",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 33,
+      "accepted_records": 33,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 33,
+      "seconds": 19.382,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 33 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "firefox_9036",
+      "root": "/snap/firefox/9036",
+      "sha256": "de4a0d883671959090871866dc284a77a4efeac823071d567efb47396c397be5",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 33,
+      "accepted_records": 33,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 33,
+      "seconds": 19.413,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 33 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "gnome-42-2204_141",
+      "root": "/snap/gnome-42-2204/141",
+      "sha256": "745d487f63da8a0229222af345984e50c646931e9b00e7391dbe950653ffa676",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 316,
+      "accepted_records": 316,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 316,
+      "seconds": 23.254,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 316 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "gnome-42-2204_263",
+      "root": "/snap/gnome-42-2204/263",
+      "sha256": "69b49bf799f2518649a7dc6337533a27be3c4d7fd754d5b966ff097e76893f45",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 323,
+      "accepted_records": 323,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 323,
+      "seconds": 24.521,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 323 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "gnome-46-2404_153",
+      "root": "/snap/gnome-46-2404/153",
+      "sha256": "ae3dbfa505b4af2799b88598f54821775cd13bf8aa28f2e5fca9a24c13db8f5c",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 338,
+      "accepted_records": 338,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 338,
+      "seconds": 25.293,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 338 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "gnome-46-2404_168",
+      "root": "/snap/gnome-46-2404/168",
+      "sha256": "fd0da3e90af3ae0708c0ed8b5cd0a78e83d4763140785041b91a0770e75c7156",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 335,
+      "accepted_records": 335,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 335,
+      "seconds": 27.886,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 335 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "gtk-common-themes_1535",
+      "root": "/snap/gtk-common-themes/1535",
+      "sha256": "e64ec1ad03ac012ba3539a9e61cfe2007f102140dbb03a009e82a53fccf7f6a5",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 6,
+      "accepted_records": 6,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 6,
+      "seconds": 26.81,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 6 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "mesa-2404_1839",
+      "root": "/snap/mesa-2404/1839",
+      "sha256": "8962b397993d74a452accdab3dc07696703d814ac480aa4fbeef5bde1a1dd236",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 64,
+      "accepted_records": 64,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 64,
+      "seconds": 25.591,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 64 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "mesa-2404_1165",
+      "root": "/snap/mesa-2404/1165",
+      "sha256": "d4de6e67824c6383b1913f3935a8c75a735ca76a84c45ce9e646f251f3dfbcb1",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 64,
+      "accepted_records": 64,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 64,
+      "seconds": 27.629,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 64 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "snap-store_1216",
+      "root": "/snap/snap-store/1216",
+      "sha256": "12eb101c2d5a1d0986aa6deb67c967fad732272b21da8a8dc1f145f5b5593f7a",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 14,
+      "accepted_records": 14,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 14,
+      "seconds": 20.554,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 14 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "snapd_28332",
+      "root": "/snap/snapd/28332",
+      "sha256": "96524647abf7c9d3158f2cd8b24ba7dbe7882a78f5ee8a996c45fac812731344",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 13,
+      "accepted_records": 13,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 13,
+      "seconds": 19.039,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 13 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "snapd_28254",
+      "root": "/snap/snapd/28254",
+      "sha256": "9447bfe215ac0d2c426994779aab54e1ca66759b1da591bbabf18b995526b438",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 13,
+      "accepted_records": 13,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 13,
+      "seconds": 18.461,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 13 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "snapd-desktop-integration_391",
+      "root": "/snap/snapd-desktop-integration/391",
+      "sha256": "0614bdab1466197d6bfaf131095c6ee6357192e1516255ed1dc1d7daad0fb889",
+      "scan_status": "BLOCKED",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 0,
+      "accepted_records": 0,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 0,
+      "seconds": 7.482,
+      "blockers": "missing, unsupported or incorrectly bound snap package inventory"
+    },
+    {
+      "artifact": "snap-store_959",
+      "root": "/snap/snap-store/959",
+      "sha256": "6db725005307dedd296b7e9680a1d4c60ba6e6ebedab2b85b8c3960e79a9931a",
+      "scan_status": "PASS",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 14,
+      "accepted_records": 14,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 14,
+      "seconds": 19.745,
+      "blockers": "OS package distro identity is absent; base/build-host inference is not permitted; 14 snap Debian records lack independently validated binary-to-source package attribution"
+    },
+    {
+      "artifact": "snapd-desktop-integration_83",
+      "root": "/snap/snapd-desktop-integration/83",
+      "sha256": "b93e09e1ce8810c542b1c5cdae192f2e00d736479b76d2e39093d5c40150bf17",
+      "scan_status": "BLOCKED",
+      "vulnerability_gate": "blocked",
+      "cataloged_records": 0,
+      "accepted_records": 0,
+      "blocking_occurrences": 0,
+      "source_attribution_pending": 0,
+      "seconds": 7.233,
+      "blockers": "missing, unsupported or incorrectly bound snap package inventory"
+    }
+  ],
+  "negative_live_tests": {
+    "wrong-digest": {
+      "status": "PASS",
+      "observed": "BLOCKED",
+      "blockers": [
+        "snap blob does not match independent digest"
+      ]
+    },
+    "not-mounted": {
+      "status": "PASS",
+      "observed": "BLOCKED",
+      "blockers": [
+        "expected exactly one mount at the supplied revision root"
+      ]
+    },
+    "stale-trivy-db": {
+      "status": "PASS",
+      "observed": "BLOCKED",
+      "blockers": [
+        "vulnerability database is stale or future-dated"
+      ]
+    }
+  },
+  "os_security": {
+    "status": "blocked",
+    "scope": "Fresh advisory scan of unchanged VM dpkg/OS snapshot; excludes snap/container contents, firmware and executable drift. No package remediation applied.",
+    "components": 1733,
+    "occurrences": 79341,
+    "unique_ids": 8486,
+    "blocking_occurrences": 18519,
+    "blocking_unique_ids": 1717,
+    "blocking_packages": 23,
+    "blocking_severities": {
+      "HIGH": 17479,
+      "CRITICAL": 1040
+    },
+    "database": {
+      "Version": 2,
+      "NextUpdate": "2026-11-24T07:04:04.63267311Z",
+      "UpdatedAt": "2026-11-23T07:04:04.632673631Z",
+      "DownloadedAt": "2026-11-23T09:45:02.729723282Z"
+    },
+    "inputs_unchanged": true,
+    "created_at": "2026-11-23T09:50:42.191667+00:00",
+    "recovery": "UTF-8 parsing of unchanged successful scanner output; initial Windows decoding failure preserved in failure.json"
+  },
+  "live_deployment": {
+    "scope": "Existing deployed lab services, not the uncommitted candidate",
+    "time": "2026-11-23T09:43:26.348198+00:00",
+    "checks": [
+      {
+        "name": "aegis-gateway",
+        "passed": true,
+        "state": "active"
+      },
+      {
+        "name": "aegis-radius",
+        "passed": true,
+        "state": "active"
+      },
+      {
+        "name": "aegis-portal",
+        "passed": true,
+        "state": "active"
+      },
+      {
+        "name": "aegis-session",
+        "passed": true,
+        "state": "active"
+      },
+      {
+        "name": "aegis-policy",
+        "passed": true,
+        "state": "active"
+      },
+      {
+        "name": "aegis-admin-api",
+        "passed": true,
+        "state": "active"
+      },
+      {
+        "name": "freeradius",
+        "passed": true,
+        "state": "active"
+      },
+      {
+        "name": "dnsmasq",
+        "passed": true,
+        "state": "active"
+      },
+      {
+        "name": "health-8080",
+        "passed": true,
+        "http_status": 200,
+        "seconds": 0.05231649799998195
+      },
+      {
+        "name": "health-8081",
+        "passed": true,
+        "http_status": 200,
+        "seconds": 0.05782135000026756
+      },
+      {
+        "name": "health-8082",
+        "passed": true,
+        "http_status": 200,
+        "seconds": 0.06460292400015533
+      },
+      {
+        "name": "health-8083",
+        "passed": true,
+        "http_status": 200,
+        "seconds": 0.04152628499969069
+      },
+      {
+        "name": "health-8085",
+        "passed": true,
+        "http_status": 200,
+        "seconds": 0.02173775499977637
+      },
+      {
+        "name": "health-8087",
+        "passed": true,
+        "http_status": 200,
+        "seconds": 0.02231629800007795
+      },
+      {
+        "name": "unauthenticated-roles",
+        "passed": true,
+        "http_status": 401
+      },
+      {
+        "name": "authenticated-roles",
+        "passed": true,
+        "http_status": 200,
+        "seconds": 0.017843171000095026
+      },
+      {
+        "name": "authenticated-database",
+        "passed": true,
+        "http_status": 200,
+        "seconds": 0.012003979999917647
+      },
+      {
+        "name": "authenticated-readiness",
+        "passed": true,
+        "http_status": 200,
+        "seconds": 5.260149941999771
+      },
+      {
+        "name": "authenticated-system-status",
+        "passed": true,
+        "http_status": 200,
+        "seconds": 3.0409619060001205
+      },
+      {
+        "name": "freeradius-config",
+        "passed": true,
+        "exit_code": 0
+      },
+      {
+        "name": "radius-negative-pap",
+        "passed": true,
+        "exit_code": 1,
+        "response": "Access-Reject"
+      }
+    ],
+    "deployment_commit": "7004511cfbea5f30d53db9b6ac768e059d7cfaf1",
+    "readiness_summary": {
+      "status": "blocked",
+      "ready": false,
+      "score": 0,
+      "blocking_count": 5,
+      "warning_count": 4,
+      "degraded_count": 17,
+      "passing_count": 68
+    },
+    "readiness_checks": [
+      {
+        "key": "config_validation",
+        "status": "passed",
+        "category": "configuration",
+        "label": "Configuration Validation"
+      },
+      {
+        "key": "hardware_scaling",
+        "status": "warned",
+        "category": "deployment",
+        "label": "Hardware Scaling"
+      },
+      {
+        "key": "vendor_identity",
+        "status": "warned",
+        "category": "vendor",
+        "label": "AegisNAS Vendor Identity"
+      },
+      {
+        "key": "attribute_registry",
+        "status": "passed",
+        "category": "radius",
+        "label": "Typed Attribute Registry"
+      },
+      {
+        "key": "vsa_codec",
+        "status": "passed",
+        "category": "radius",
+        "label": "VSA Codec"
+      },
+      {
+        "key": "opaque_passthrough",
+        "status": "passed",
+        "category": "radius",
+        "label": "Opaque Attribute Pass-through"
+      },
+      {
+        "key": "radius_packet_hardening",
+        "status": "passed",
+        "category": "radius",
+        "label": "RADIUS Packet Hardening"
+      },
+      {
+        "key": "dynamic_nas_clients",
+        "status": "degraded",
+        "category": "radius",
+        "label": "Dynamic NAS Clients And Capability Discovery"
+      },
+      {
+        "key": "radius_outbound_dac_client",
+        "status": "blocked",
+        "category": "radius",
+        "label": "Outbound CoA And Disconnect Client"
+      },
+      {
+        "key": "nas_capability_ownership",
+        "status": "degraded",
+        "category": "radius",
+        "label": "NAS Capability And Session Ownership Registry"
+      },
+      {
+        "key": "radius_dac_handoff",
+        "status": "passed",
+        "category": "radius",
+        "label": "HA-Aware CoA Cluster Handoff"
+      },
+      {
+        "key": "radius_proxy_routes",
+        "status": "passed",
+        "category": "radius",
+        "label": "RADIUS Proxy Route Table"
+      },
+      {
+        "key": "radius_transport_policy",
+        "status": "passed",
+        "category": "radius",
+        "label": "RADIUS Transport Downgrade Policy"
+      },
+      {
+        "key": "radius_proxy_policy",
+        "status": "passed",
+        "category": "radius",
+        "label": "RADIUS Proxy Loop And Attribute Policy"
+      },
+      {
+        "key": "radius_accounting_spool",
+        "status": "passed",
+        "category": "radius",
+        "label": "Durable RADIUS Accounting Spool"
+      },
+      {
+        "key": "radius_accounting_ingest_spool",
+        "status": "passed",
+        "category": "radius",
+        "label": "Durable Local Accounting Ingest Spool"
+      },
+      {
+        "key": "radius_accounting_charging",
+        "status": "passed",
+        "category": "radius",
+        "label": "Charging Records, Rating, And Export Integrity"
+      },
+      {
+        "key": "radius_sql_accounting",
+        "status": "passed",
+        "category": "radius",
+        "label": "FreeRADIUS SQL Accounting Reconciliation"
+      },
+      {
+        "key": "radius_accounting_ordering",
+        "status": "passed",
+        "category": "radius",
+        "label": "Accounting Idempotency And Ordering"
+      },
+      {
+        "key": "radius_accounting_counters",
+        "status": "passed",
+        "category": "radius",
+        "label": "64-bit Accounting Counters And Gigawords"
+      },
+      {
+        "key": "radius_accounting_ip",
+        "status": "passed",
+        "category": "radius",
+        "label": "IPv6, Prefix, And Route Accounting"
+      },
+      {
+        "key": "radius_accounting_services",
+        "status": "blocked",
+        "category": "radius",
+        "label": "Multi-Service Accounting Correlation"
+      },
+      {
+        "key": "radius_fallback_policy",
+        "status": "passed",
+        "category": "radius",
+        "label": "Upstream Outage Fallback Policy"
+      },
+      {
+        "key": "identity_source_failover",
+        "status": "blocked",
+        "category": "authentication",
+        "label": "Identity Source HA And Deterministic Failover"
+      },
+      {
+        "key": "mfa_challenge_otp",
+        "status": "degraded",
+        "category": "authentication",
+        "label": "OTP And RADIUS Challenge MFA"
+      },
+      {
+        "key": "eap_method_framework",
+        "status": "degraded",
+        "category": "authentication",
+        "label": "Extensible EAP Method Framework"
+      },
+      {
+        "key": "teap_method_chaining",
+        "status": "degraded",
+        "category": "authentication",
+        "label": "TEAP Method Chaining"
+      },
+      {
+        "key": "eap_machine_user_correlation",
+        "status": "blocked",
+        "category": "authentication",
+        "label": "Machine And User Authentication Correlation"
+      },
+      {
+        "key": "eap_fast_pwd_methods",
+        "status": "degraded",
+        "category": "authentication",
+        "label": "EAP-FAST And EAP-PWD"
+      },
+      {
+        "key": "eap_sim_aka_methods",
+        "status": "degraded",
+        "category": "authentication",
+        "label": "EAP-SIM, EAP-AKA, And EAP-AKA-prime"
+      },
+      {
+        "key": "typed_policy_engine",
+        "status": "degraded",
+        "category": "policy",
+        "label": "Typed Policy Expression Engine"
+      },
+      {
+        "key": "acl_ast",
+        "status": "passed",
+        "category": "policy",
+        "label": "Lossless Vendor-Neutral ACL AST"
+      },
+      {
+        "key": "acl_compilers",
+        "status": "passed",
+        "category": "policy",
+        "label": "Certified Vendor ACL Compilers And Decompilers"
+      },
+      {
+        "key": "stateful_local_firewall",
+        "status": "passed",
+        "category": "policy",
+        "label": "Stateful Per-Session Local Firewall Policy"
+      },
+      {
+        "key": "hierarchical_qos_scheduler",
+        "status": "degraded",
+        "category": "policy",
+        "label": "Hierarchical QoS And Scheduler Model"
+      },
+      {
+        "key": "dynamic_vlan_lifecycle",
+        "status": "passed",
+        "category": "policy",
+        "label": "Dynamic VLAN Bridge And Subinterface Lifecycle"
+      },
+      {
+        "key": "hostapd_dynamic_vlan_lifecycle",
+        "status": "passed",
+        "category": "wireless",
+        "label": "NAS-0074 Hostapd Dynamic VLAN Lifecycle"
+      },
+      {
+        "key": "wireless_roaming_lifecycle",
+        "status": "passed",
+        "category": "wireless",
+        "label": "NAS-0075 802.11r/k/v Roaming And Key Lifecycle"
+      },
+      {
+        "key": "passpoint_lifecycle",
+        "status": "passed",
+        "category": "wireless",
+        "label": "NAS-0076 Passpoint And Hotspot 2.0 Lifecycle"
+      },
+      {
+        "key": "ppsk_lifecycle",
+        "status": "passed",
+        "category": "wireless",
+        "label": "NAS-0077 DPSK/PPSK Lifecycle"
+      },
+      {
+        "key": "controller_estate_lifecycle",
+        "status": "passed",
+        "category": "integrations",
+        "label": "NAS-0078 Controller Estate And Object Lifecycle"
+      },
+      {
+        "key": "rf_planning_lifecycle",
+        "status": "passed",
+        "category": "wireless",
+        "label": "NAS-0079 RF, RRM, Mesh, And Radio Planning"
+      },
+      {
+        "key": "wireless_security_lifecycle",
+        "status": "passed",
+        "category": "wireless",
+        "label": "NAS-0080 Rogue, WIPS, Spectrum, Location, And Multicast"
+      },
+      {
+        "key": "cwa_portal_lifecycle",
+        "status": "passed",
+        "category": "wireless",
+        "label": "NAS-0081 Controller CWA And Safe Per-session Portal"
+      },
+      {
+        "key": "pppoe_access_lifecycle",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0082 PPPoE Access Concentrator"
+      },
+      {
+        "key": "broadband_subscriber_state",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0083 Broadband Subscriber State Machine"
+      },
+      {
+        "key": "broadband_commercial_catalog",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0084 Broadband Commercial Plans, Bundles, And Concurrency"
+      },
+      {
+        "key": "broadband_quota_balance",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0085 Broadband Quota, Balance, Top-Up, Prepaid, And Postpaid"
+      },
+      {
+        "key": "broadband_address_leases",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0086 Broadband Address Pools and Lease Lifecycle"
+      },
+      {
+        "key": "broadband_qos_service_flows",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0087 BNG Hierarchical QoS And Service Flows"
+      },
+      {
+        "key": "broadband_l2tp_wholesale",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0088 L2TP And Wholesale Realm Separation"
+      },
+      {
+        "key": "broadband_dhcp_security",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0089 DHCP Relay, Snooping, Option 82, And IP Source Guard"
+      },
+      {
+        "key": "broadband_service_activation",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0090 Service Activation, BNG Route Lifecycle, And Multicast"
+      },
+      {
+        "key": "broadband_governance_self_service",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0091 Lawful-Intercept Governance And Subscriber Self-Service"
+      },
+      {
+        "key": "mobile_grouped_avps",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0092 Grouped Telecom Attribute And AVP Framework"
+      },
+      {
+        "key": "mobile_session_state",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0093 Mobile Session, APN/PDP/Bearer State"
+      },
+      {
+        "key": "mobile_charging_correlation",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0094 Online/Offline Charging Correlation"
+      },
+      {
+        "key": "mobile_policy_control",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0095 PCRF/PCF Policy, QoS, and Roaming"
+      },
+      {
+        "key": "wimax_service_flows",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0096 WiMAX Subscriber and Service Flows"
+      },
+      {
+        "key": "docsis_policy_charging",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0097 CableLabs DOCSIS Policy and Charging"
+      },
+      {
+        "key": "dynamic_subscriber_route_export",
+        "status": "passed",
+        "category": "policy",
+        "label": "Dynamic Routing Integration For Subscriber Routes"
+      },
+      {
+        "key": "atomic_enforcement_transactions",
+        "status": "degraded",
+        "category": "policy",
+        "label": "Atomic Enforcement Transactions And Drift Rollback"
+      },
+      {
+        "key": "tagged_vlan_qinq_policy",
+        "status": "degraded",
+        "category": "policy",
+        "label": "Tagged Voice/Data VLAN, QinQ, Pool, And Fallback Policy"
+      },
+      {
+        "key": "per_session_route_vrf_policy",
+        "status": "passed",
+        "category": "policy",
+        "label": "Per-Session Route Injection And VRF Ownership"
+      },
+      {
+        "key": "ipv4_ipv6_pool_dhcpv6_ra_pd",
+        "status": "passed",
+        "category": "policy",
+        "label": "IPv4/IPv6 Pools, DHCPv6, RA, And Prefix Delegation"
+      },
+      {
+        "key": "cgnat_nat64_deterministic_translation",
+        "status": "passed",
+        "category": "policy",
+        "label": "CGNAT, NAT64, And Deterministic Subscriber Translation"
+      },
+      {
+        "key": "vendor_rate_compiler",
+        "status": "passed",
+        "category": "policy",
+        "label": "Dual-stack Shaping And Vendor Rate Compiler"
+      },
+      {
+        "key": "policy_set_governance",
+        "status": "degraded",
+        "category": "policy",
+        "label": "Nested Policy Sets And Versioned Approvals"
+      },
+      {
+        "key": "policy_simulation_analysis",
+        "status": "degraded",
+        "category": "policy",
+        "label": "Policy Simulation Conflict And Shadow Analysis"
+      },
+      {
+        "key": "subscriber_service_chains",
+        "status": "degraded",
+        "category": "policy",
+        "label": "Per-Service Authorization And Subscriber Chains"
+      },
+      {
+        "key": "tacacs_command_authorization",
+        "status": "degraded",
+        "category": "policy",
+        "label": "Command Authorization And TACACS+"
+      },
+      {
+        "key": "tenant_isolation",
+        "status": "degraded",
+        "category": "policy",
+        "label": "Hard Tenant Isolation And Delegated Policy Trees"
+      },
+      {
+        "key": "secret_providers",
+        "status": "blocked",
+        "category": "security",
+        "label": "Secret Providers"
+      },
+      {
+        "key": "database_data_plane",
+        "status": "degraded",
+        "category": "architecture",
+        "label": "Database Data Plane"
+      },
+      {
+        "key": "dictionary_release_profile",
+        "status": "passed",
+        "category": "radius",
+        "label": "Dictionary Release Profile"
+      },
+      {
+        "key": "compatibility_evidence",
+        "status": "passed",
+        "category": "radius",
+        "label": "Compatibility Evidence Model"
+      },
+      {
+        "key": "vendor_mapping_certification",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0060 Vendor Mapping Certification"
+      },
+      {
+        "key": "cisco_family_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0061 Cisco Family Pack"
+      },
+      {
+        "key": "aruba_family_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0062 Aruba/HPE Family Pack"
+      },
+      {
+        "key": "juniper_extreme_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0063 Juniper/ERX/Extreme/Mist Pack"
+      },
+      {
+        "key": "ruckus_icx_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0064 Ruckus/ICX Pack"
+      },
+      {
+        "key": "fortinet_paloalto_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0065 Fortinet/Palo Alto Pack"
+      },
+      {
+        "key": "cloud_controller_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0066 Meraki/UniFi/OpenWiFi Cloud Pack"
+      },
+      {
+        "key": "access_vendor_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0067 Cambium/TP-Link/D-Link Access Pack"
+      },
+      {
+        "key": "broadband_vendor_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0068 Huawei/H3C/ZTE Broadband Pack"
+      },
+      {
+        "key": "nokia_alu_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0069 Nokia/Alcatel-Lucent Service Router Pack"
+      },
+      {
+        "key": "mikrotik_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0070 MikroTik RouterOS Pack"
+      },
+      {
+        "key": "switching_vendor_pack",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0071 Enterprise Switching Vendor Pack"
+      },
+      {
+        "key": "long_tail_namespace_program",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0072 Long-Tail Namespace Program"
+      },
+      {
+        "key": "external_vendor_intake",
+        "status": "passed",
+        "category": "radius",
+        "label": "NAS-0073 Out-Of-Corpus Vendor Intake"
+      },
+      {
+        "key": "vendor_packs",
+        "status": "passed",
+        "category": "vendor",
+        "label": "Vendor Compatibility Packs"
+      },
+      {
+        "key": "nas_profile_coverage",
+        "status": "warned",
+        "category": "vendor",
+        "label": "NAS Profile Coverage"
+      },
+      {
+        "key": "feature_capabilities",
+        "status": "passed",
+        "category": "features",
+        "label": "Feature Capability Gates"
+      },
+      {
+        "key": "vendor_runtime_evidence",
+        "status": "warned",
+        "category": "observability",
+        "label": "Vendor Runtime Evidence"
+      }
+    ]
+  },
+  "service_continuity": {
+    "status": "PASS",
+    "services_unchanged": 8
+  },
+  "roadmap": {
+    "Complete": 90,
+    "Partial": 21,
+    "Missing": 24
+  },
+  "nas0116": "Partial",
+  "nas0008": "Partial",
+  "release": "BLOCKED",
+  "trusted_signing": "NOT TESTED in this continuation; manual-main workflow still required",
+  "hosted_current_source": "NOT TESTED at preparation; to be recorded after publication",
+  "historical_reports_preserved": 178,
+  "input_refresh": {
+    "time": "2026-11-23T09:33:45.962711+00:00",
+    "retained_expected_hashes": [
+      "/snap/bare/5",
+      "/snap/core22/2411",
+      "/snap/core22/2955",
+      "/snap/core24/1643",
+      "/snap/core24/2124",
+      "/snap/firefox/8969",
+      "/snap/firefox/9036",
+      "/snap/gnome-42-2204/141",
+      "/snap/gnome-42-2204/263",
+      "/snap/gnome-46-2404/153",
+      "/snap/gnome-46-2404/168",
+      "/snap/gtk-common-themes/1535",
+      "/snap/mesa-2404/1839",
+      "/snap/mesa-2404/1165",
+      "/snap/snap-store/1216",
+      "/snap/snapd/28254",
+      "/snap/snapd-desktop-integration/391",
+      "/snap/snap-store/959",
+      "/snap/snapd-desktop-integration/83"
+    ],
+    "newly_hashed": [
+      "/snap/snapd/28332"
+    ],
+    "removed": [
+      "/snap/snapd/20671"
+    ],
+    "scope": "Retained independent expected hashes will be rechecked by every scan; new revision hashed here. No package change or publisher approval."
+  }
+}

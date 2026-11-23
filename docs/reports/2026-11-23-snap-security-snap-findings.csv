@@ -1,0 +1,8 @@
+artifact,id,package,version,severity,fix
+core22_2411,CVE-2026-45447,openssl,3.0.2-0ubuntu1.21,High,"{""available"": [{""date"": ""2026-06-09"", ""kind"": ""advisory"", ""version"": ""3.0.2-0ubuntu1.25""}], ""state"": ""fixed"", ""versions"": [""3.0.2-0ubuntu1.25""]}"
+core22_2411,CVE-2026-84782,openssl,3.0.2-0ubuntu1.21,High,"{""available"": [{""date"": ""2026-09-29"", ""kind"": ""advisory"", ""version"": ""3.0.2-0ubuntu1.30""}], ""state"": ""fixed"", ""versions"": [""3.0.2-0ubuntu1.30""]}"
+core22_2411,CVE-2026-35535,sudo,1.9.9-1ubuntu2.5,High,"{""available"": [{""date"": ""2026-03-12"", ""kind"": ""advisory"", ""version"": ""1.9.9-1ubuntu2.6""}], ""state"": ""fixed"", ""versions"": [""1.9.9-1ubuntu2.6""]}"
+core22_2955,CVE-2026-84782,openssl,3.0.2-0ubuntu1.26,High,"{""available"": [{""date"": ""2026-09-29"", ""kind"": ""advisory"", ""version"": ""3.0.2-0ubuntu1.30""}], ""state"": ""fixed"", ""versions"": [""3.0.2-0ubuntu1.30""]}"
+core24_1643,CVE-2026-45447,openssl,3.0.13-0ubuntu3.9,High,"{""available"": [{""date"": ""2026-06-09"", ""kind"": ""advisory"", ""version"": ""3.0.13-0ubuntu3.11""}], ""state"": ""fixed"", ""versions"": [""3.0.13-0ubuntu3.11""]}"
+core24_1643,CVE-2026-84782,openssl,3.0.13-0ubuntu3.9,High,"{""available"": [{""date"": ""2026-09-29"", ""kind"": ""advisory"", ""version"": ""3.0.13-0ubuntu3.16""}], ""state"": ""fixed"", ""versions"": [""3.0.13-0ubuntu3.16""]}"
+core24_2124,CVE-2026-84782,openssl,3.0.13-0ubuntu3.12,High,"{""available"": [{""date"": ""2026-09-29"", ""kind"": ""advisory"", ""version"": ""3.0.13-0ubuntu3.16""}], ""state"": ""fixed"", ""versions"": [""3.0.13-0ubuntu3.16""]}"

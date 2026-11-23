@@ -1,5 +1,13 @@
 # Enterprise NAS/AAA Master Implementation Roadmap
 
+November 23 NAS-0116 continuation: existing read-only snap revision mounts can
+now produce package evidence bound to the backing blob, including native snap
+manifests that ordinary rootfs scans miss. Missing package/distro/source attribution,
+stale databases, changed bindings and suppressed findings remain blocked. These
+collectors do not authorize a release or complete full-image coverage. NAS-0116
+and NAS-0008 remain Partial; the classification stays **90 Complete / 21 Partial /
+24 Missing**. See the [current evidence and remaining work](reports/2026-11-23-snap-security-readiness.md).
+
 November 5 NAS-0008 conversion continuation: a new CLI performs an isolated
 SQLite-to-PostgreSQL rehearsal with a read-only WAL-consistent snapshot, migration
 of the copy, a new private target schema, transactional import, per-table digest

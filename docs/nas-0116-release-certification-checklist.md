@@ -29,7 +29,16 @@ as well as external evidence; none of the unchecked items is completed by plan.
   Checksums still do not authenticate these archives; this acceptance item stays open.
 - [x] Add pinned OS/rootfs and OCI-archive inventories and vulnerability gate commands.
 - [x] Add bounded read-only inventories of snap blobs, firmware and boot files, with independent-digest comparison and fail-closed coverage status. See [artifact inventory](appliance-artifact-inventory.md).
+- [x] Add mount/blob-bound nested package evidence collectors, including native
+  snap manifests, pinned tools, database freshness, retained failures and tests
+  for missing distro/source attribution. See [mounted snap evidence](mounted-snap-security.md).
+  This bounded collection capability does not clear every snap or certify a full image.
 - [ ] Complete nested snap package inventories/scans, firmware advisory mapping and artifact-to-image binding, then execute signed full-image workflows. File hashes alone do not close this gate.
+  Native snap Debian records still need binary-to-source package attribution;
+  language libraries, unmounted/unsupported revisions, referenced base/content
+  artifacts and publisher assertions also remain open. Zero matches with missing
+  package/distro metadata cannot pass. Current and recovered execution epochs
+  are separated in the [November 23 report](reports/2026-11-23-snap-security-readiness.md).
 - [ ] Implement approved exception lifecycle, remediation SLA and audit retention.
 - [x] Expose accurate installed-admission state in admin API/UI and support bundles with authorization tests.
 - [x] Add reproducible isolated real API/SQLite/support-bundle tests and HTTP latency measurement.

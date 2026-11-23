@@ -54,8 +54,14 @@ filesystem read; monitor the process on unhealthy storage. Recollect after an
 intentional package or firmware update. Windows exercises portable logic;
 Linux link and filesystem semantics require the Ubuntu tests.
 
-Remaining full-image evidence includes nested snap package inventories and
-vulnerability scans, publisher/assertion verification, exact artifact-to-image
+The [mounted snap scanner](mounted-snap-security.md) now adds nested OS-package
+inventories and vulnerability evidence for existing read-only Linux revision
+mounts, checked against their backing blob and an independent digest. Unsupported
+or empty package inventories remain blocked. This does not cover language
+dependencies or all appliance artifacts.
+
+Remaining full-image evidence includes complete nested snap dependency coverage,
+publisher/assertion verification, exact artifact-to-image
 binding, firmware vendor/version/advisory mapping, Raspberry Pi boot/EEPROM
 qualification and a signed full-image build. The existing OS package gate and
 the Go/npm gate remain separate, conservative requirements. Neither is waived

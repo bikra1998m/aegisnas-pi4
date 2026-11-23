@@ -136,8 +136,11 @@ gap; it does not implement production activation or authenticated data rollback.
   signed image-specific inventories. The separate OS scanner now inventories
   rootfs/OCI OS packages. [File inventories](appliance-artifact-inventory.md)
   now cover installed snap blobs, firmware and boot files with explicit bounds
-  and digest comparison; nested snap package scans and firmware advisory
-  mapping still need coverage. File hashes never waive those requirements.
+  and digest comparison. The [mounted snap scanner](mounted-snap-security.md)
+  adds nested OS-package scans bound to existing Linux squashfs mounts and their
+  backing blobs. Language dependencies, unsupported/unmounted artifacts, firmware
+  advisory mapping and full-image binding still need coverage. File hashes never
+  waive those requirements.
 - Define and approve vulnerability ownership, remediation deadlines, exception
   approvals/expiry, incident response, and retention policy. No SLA is implied.
 - Add governed exception audit history. Release admission state is now present

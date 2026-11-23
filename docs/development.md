@@ -95,6 +95,10 @@ This slice does not establish service-wide PostgreSQL compatibility.
 
 For dependency inventories, vulnerability policy and signed candidates, see
 [supply-chain-release-security.md](supply-chain-release-security.md).
+Run portable security-tool regressions with
+`python -m unittest discover -s scripts -p 'test_*.py' -v`. Linux-only contracts
+report explicit skips on Windows. [Mounted snap scans](mounted-snap-security.md)
+add real Linux mount/blob evidence; mocked scanner tests do not certify that binding.
 
 The UI is a Vite/React app. All operational pages live in `web/admin-ui/src/pages`. Reusable list/modal CRUD behavior lives in `web/admin-ui/src/components/CrudPage.tsx`.
 
