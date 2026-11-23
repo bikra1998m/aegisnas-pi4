@@ -3788,8 +3788,22 @@
     "total": 154
   },
   "windows_full_go": {
-    "status": "RUNNING",
-    "detail": "No completed full-suite result counted at report preparation"
+    "counts": {
+      "pass": 1544,
+      "skip": 6
+    },
+    "skipped": [
+      "TestSQLitePostgreSQLConversionLive",
+      "TestPostgreSQLLiveMigrationsAndRollback",
+      "TestPostgreSQLAccountingLiveFixture",
+      "TestPostgreSQLModuleLiveFixture",
+      "TestRecoveryLinuxTrustBoundary",
+      "TestLiveIANAAssignment"
+    ],
+    "packages": {
+      "pass": 40,
+      "skip": 12
+    }
   },
   "arm64_build": {
     "exit_code": 0,
@@ -4563,6 +4577,12 @@
   "nas0008": "Partial",
   "nas0116": "Partial",
   "release": "BLOCKED",
-  "hosted_current_source": "NOT TESTED at preparation; execution follows publication",
+  "hosted_current_source": {
+    "regression": "PASS",
+    "postgresql": "PASS",
+    "dependency_gate": "BLOCKED",
+    "commit": "daab950d7990742613a037bc70d38375ae2f75d2",
+    "details": "2026-11-23-postgres-backup-github-results.json"
+  },
   "old_reports_preserved": 190
 }

@@ -3,6 +3,12 @@
 **Local/VM backup implementation: PASS. NAS-0008/NAS-0116: Partial.
 Production release: BLOCKED.**
 
+Final update: full Windows and hosted regression suites and both PostgreSQL jobs
+passed on `daab950d7990742613a037bc70d38375ae2f75d2`. The dependency security workflow remains
+FAIL / BLOCKED for GO-2026-6909. See [final validation](2026-11-23-postgres-backup-github-final.md)
+for completed counts, exact hosted versions and certification limits.
+Preparation observations below retain their original time/scope.
+
 Created authenticated encrypted PostgreSQL logical-backup and staging commands.
 The exported snapshot is shared by the manifest counts and native pg_dump. The
 tool never migrates/seeds a source, restores an existing database or activates

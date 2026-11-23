@@ -1,0 +1,1375 @@
+{
+  "scope": "Hosted logs/artifacts, full Windows regression and ARM64 build/publication evidence; excludes fixture state and active credentials",
+  "records": [
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifact-metadata.json",
+      "bytes": 2773,
+      "sha256": "151af92ce2f16a0e00fd9fd12e9e8643b49f57d2005adc46ad76622a00df6736"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifact-postgres-runtime-14.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifact-postgres-runtime-14.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifact-postgres-runtime-14.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifact-postgres-runtime-18.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifact-postgres-runtime-18.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifact-postgres-runtime-18.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifact-radius-postgresql-accounting.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifact-radius-postgresql-accounting.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifact-radius-postgresql-accounting.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/convert-private-schema.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/convert-private-schema.stdout",
+      "bytes": 52709,
+      "sha256": "2d6e31ce21fdd367b2b7b790d547b14424422f445525f70280b639e3bd5ac260"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/migrate-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/migrate-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/reject-existing-schema.stderr",
+      "bytes": 692,
+      "sha256": "cc9236c5e62ce4c02d3ff0ae4f4241045c5d591be778f709a264987f7dd17a98"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/reject-existing-schema.stdout",
+      "bytes": 454,
+      "sha256": "1ce96d85adef9aa6bc09d45958dd4a2cf8002b0d6ae266369ef059018f3d04c7"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/reject-implicit-precision-loss.stderr",
+      "bytes": 760,
+      "sha256": "25e3b4b5168bb75b8b0e2a66fed1ea97f92619758f10a6f9d83cb49de7d5cf49"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/reject-implicit-precision-loss.stdout",
+      "bytes": 4082,
+      "sha256": "73c92598bb4c5f8f19641373e395f173a80195741a9cce306168d3eb27008fab"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/reject-public-schema.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/reject-public-schema.stdout",
+      "bytes": 351,
+      "sha256": "ea8b5d91dda60ef52b6946ce7195c2d01e743dd128cb9af0cbb79e038c55f016"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/reject-sqlite-target.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/reject-sqlite-target.stdout",
+      "bytes": 392,
+      "sha256": "c68df50cea4d7aa46523773babaf88a316f9d94c04edb3659cbbbb99ef4de1ea"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/database-conversion/result.json",
+      "bytes": 57112,
+      "sha256": "c0439e5e364e01dc6f865ae65a58f9caf7b978479d2f6a5e7de1394b384f05e2"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres/results.jsonl",
+      "bytes": 184334,
+      "sha256": "60b33c8187dafb9138c8a21b0609f3308675314977c56dc1a54c896f0e4d48eb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/create-snapshot-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/create-snapshot-backup.stdout",
+      "bytes": 20448,
+      "sha256": "3c07319dcc63adce73049ebb273298c79077584d8b49aec55c03af69ac83045f"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/migrate-private-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/migrate-private-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-existing-backup.stderr",
+      "bytes": 614,
+      "sha256": "c78d6a0d9629e5c64487152da9d53c75753a30476120aca1071c4366448416b4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-existing-backup.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-existing-stage.stderr",
+      "bytes": 713,
+      "sha256": "5a77216a06ddf57079715fae7d6ecdcb8fc01f07b768f556c5f16252acda89d6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-existing-stage.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-non-dump-tool.stderr",
+      "bytes": 632,
+      "sha256": "d441fbbecd532d410ab4de0c60d5981b8b60b742a31b2d9ac1afcc8516596066"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-non-dump-tool.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-row-security-partial-visibility.stderr",
+      "bytes": 678,
+      "sha256": "04eee11b0d8248fccb67184bb4098e3b7963bb826bae7ff2fa277350f8935a41"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-row-security-partial-visibility.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-tampering-even-with-new-digest.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-tampering-even-with-new-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-unsupported-partition-coverage.stderr",
+      "bytes": 750,
+      "sha256": "1d4d4e50675a4874f19a42392127d5ac4514b7457cbe13634ad678f324bbd4db"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-unsupported-partition-coverage.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-wrong-context.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-wrong-context.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-wrong-digest.stderr",
+      "bytes": 757,
+      "sha256": "1d29496e8523048f63a1c2cfcf3bdd8a68fdd4399076e471bb02bb88139c722b"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-wrong-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-wrong-key.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/reject-wrong-key.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/restore-new-private-database.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/restore-new-private-database.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/result.json",
+      "bytes": 53428,
+      "sha256": "ddaab8272f3087b151d5c7b88592fcada615a6a7520e0189e8ac6be94cbec607"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/stage-approved-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-14/postgres-backup/stage-approved-backup.stdout",
+      "bytes": 20449,
+      "sha256": "cc8d1c1e5d5f59bf276568df71b3ab358faae5ee48e0ecd5d9d8c746e3a13340"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/convert-private-schema.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/convert-private-schema.stdout",
+      "bytes": 52709,
+      "sha256": "3c07c406c46ab175b02269c6195c8ddbc4780cdfd3b26acf3443101eee688dcc"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/migrate-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/migrate-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/reject-existing-schema.stderr",
+      "bytes": 692,
+      "sha256": "cc9236c5e62ce4c02d3ff0ae4f4241045c5d591be778f709a264987f7dd17a98"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/reject-existing-schema.stdout",
+      "bytes": 454,
+      "sha256": "ded2af0ab6fdbc64707274066a0e4f27fb510f4a0683e37b86309d470b935d9b"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/reject-implicit-precision-loss.stderr",
+      "bytes": 760,
+      "sha256": "25e3b4b5168bb75b8b0e2a66fed1ea97f92619758f10a6f9d83cb49de7d5cf49"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/reject-implicit-precision-loss.stdout",
+      "bytes": 4082,
+      "sha256": "28c0c27c3dd5a10778d8ece7312e1985b656ba8ccdd3e87b1813e0ee0133ffba"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/reject-public-schema.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/reject-public-schema.stdout",
+      "bytes": 351,
+      "sha256": "ea8b5d91dda60ef52b6946ce7195c2d01e743dd128cb9af0cbb79e038c55f016"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/reject-sqlite-target.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/reject-sqlite-target.stdout",
+      "bytes": 392,
+      "sha256": "a0d2c86a6f7e79d5c7bce9b8393d70433cb5769dcfcbaab2c7d1c4a1843100b0"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/database-conversion/result.json",
+      "bytes": 57111,
+      "sha256": "77be2a0171ffe595ea6886c159e08b91f3026f46732d0ca28912359e4830d539"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres/results.jsonl",
+      "bytes": 184305,
+      "sha256": "ccb4f721980bee5ef47437dafabb9e79e36bbdd62af2b8e98899bc80a104d4c3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/create-snapshot-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/create-snapshot-backup.stdout",
+      "bytes": 20446,
+      "sha256": "acd219a44687342833ffaeb38a8fba571f47d9869dfed0f144b994e40cb37fcd"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/migrate-private-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/migrate-private-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-existing-backup.stderr",
+      "bytes": 614,
+      "sha256": "c78d6a0d9629e5c64487152da9d53c75753a30476120aca1071c4366448416b4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-existing-backup.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-existing-stage.stderr",
+      "bytes": 713,
+      "sha256": "5a77216a06ddf57079715fae7d6ecdcb8fc01f07b768f556c5f16252acda89d6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-existing-stage.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-non-dump-tool.stderr",
+      "bytes": 632,
+      "sha256": "d441fbbecd532d410ab4de0c60d5981b8b60b742a31b2d9ac1afcc8516596066"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-non-dump-tool.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-row-security-partial-visibility.stderr",
+      "bytes": 678,
+      "sha256": "04eee11b0d8248fccb67184bb4098e3b7963bb826bae7ff2fa277350f8935a41"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-row-security-partial-visibility.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-tampering-even-with-new-digest.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-tampering-even-with-new-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-unsupported-partition-coverage.stderr",
+      "bytes": 750,
+      "sha256": "1d4d4e50675a4874f19a42392127d5ac4514b7457cbe13634ad678f324bbd4db"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-unsupported-partition-coverage.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-wrong-context.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-wrong-context.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-wrong-digest.stderr",
+      "bytes": 757,
+      "sha256": "1d29496e8523048f63a1c2cfcf3bdd8a68fdd4399076e471bb02bb88139c722b"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-wrong-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-wrong-key.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/reject-wrong-key.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/restore-new-private-database.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/restore-new-private-database.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/result.json",
+      "bytes": 53426,
+      "sha256": "9578b73612a4c5811adcbd5ee2a8e530950819bcf44922e28b9ae2a258d595f4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/stage-approved-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/postgres-runtime-18/postgres-backup/stage-approved-backup.stdout",
+      "bytes": 20447,
+      "sha256": "3174db581debb8e1f7d31d2bb847dee4ff15f27ba8f00f20c56ff1bc839e7c90"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/accounting-off-reconcile.log",
+      "bytes": 361,
+      "sha256": "ba1b471df474d0875ad80effc87e2fea8b91f9872607e82ec4ff8c37bce8986f"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/accounting-off.log",
+      "bytes": 482,
+      "sha256": "03108a6603eaf4d5e2b8517eab741d74b731c8832e2e66414ec4565b201854c5"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/accounting-on-reconcile.log",
+      "bytes": 361,
+      "sha256": "f152857b3417a78ba7339e2ff8e92769d5d9bae451363e1036eb9efe0bf329fc"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/accounting-on.log",
+      "bytes": 479,
+      "sha256": "f4dc319725bf19dac1b4320297f619c8bf2bba5dddfa9e7b114e5b5c50c318da"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/class-namespace-read.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/class-namespace-reconcile.log",
+      "bytes": 361,
+      "sha256": "4c136d0d0dd31b6bf1e59d67c78e1a3c2c9f8400bbdf0f25935e4701c8731a53"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/class-session-first-nas.log",
+      "bytes": 597,
+      "sha256": "e6ac1742d0c7b2c3e1a85ffc489453a025f39674614469528c9bb4b77c100b0d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/class-session-second-nas.log",
+      "bytes": 597,
+      "sha256": "8e7ed5244841d99e322166fcc4a65bb8767a0fb6a635fb4d8cf7f1a5384bad69"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/database-outage-reject.log",
+      "bytes": 345,
+      "sha256": "7de0884526b4b64e78008ab1a0e6ef56e7d18ef64078c2dda332b3c0026907e6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/database-reconnected.log",
+      "bytes": 332,
+      "sha256": "2c2d01eab8e5db80755ba40e1d8bf4d2f89bc69da7ce4d677a9cc8d9c6bfedca"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/duplicate-interim.log",
+      "bytes": 518,
+      "sha256": "ba7c31798c7140ab5e300bee3107b2cc9c7913f6dbbe961abc4fc5215b65225a"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/duplicate-reconcile.log",
+      "bytes": 361,
+      "sha256": "6d567f575d86e912f71c18541b3fdc544ee3e04d193dd62d91c5ebcb54facfe0"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/duplicate-stop.log",
+      "bytes": 544,
+      "sha256": "45f6283d48b85b23832f70d8bb99e8260c913f5c472e3067fe9f98eb5c7e4336"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/escaped-username.log",
+      "bytes": 536,
+      "sha256": "38c291a45d856ed98581e25a6558619ea030600be18dcde1a3e7b78ffd03c7a7"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/escaping-after-off.log",
+      "bytes": 2044,
+      "sha256": "8535d17f70fb2ab1035673b02ff1851012ec234b12cbe1d7c84ecb5fe7ee9e2b"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/escaping-snapshot.log",
+      "bytes": 1798,
+      "sha256": "832030c63634defab96447a56d37b9c19cc17861462b1c1971de23cbb0b234fb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/fixture-role.log",
+      "bytes": 16,
+      "sha256": "311e3b961e20b7bd42c4ea9130cf1abf6d604d467ec8bd942bc863b33f8489c6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/future-after-on.log",
+      "bytes": 2024,
+      "sha256": "08d2b5046f347c1c3834b14cb2a46b62e6477a151e8360d0888d57c64bad85d0"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/future-session-read.log",
+      "bytes": 1991,
+      "sha256": "1c99cfec354848031b4e4b277a0a21f2224641f80c5a9f4348dfb7b9d35e0418"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/future-session.log",
+      "bytes": 505,
+      "sha256": "4608dfec6b43faff3bfdbe495cd8e8aeb123caa3e28430525ddf8de71a683bd4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/initdb.log",
+      "bytes": 875,
+      "sha256": "160609ea8be3437564cc79a342606d8b3a401c76a79973afbc2f20361a9ab186"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/interim-packet.log",
+      "bytes": 518,
+      "sha256": "0a43683f8d5401e40350fcb3b77e6e6e78973294ba15b95b54b04cf1bbcf4954"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/interim-reconcile.log",
+      "bytes": 361,
+      "sha256": "f64882a0f96e398529f0d7fd845d52a104f8354f1afd0dcc619efe7f9eb9766e"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/interim-session-read.log",
+      "bytes": 787,
+      "sha256": "caf83d6e7719f7d07d309a774666dae9557c236e6c568871b77fd5d03dad8970"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/interim-without-start.log",
+      "bytes": 520,
+      "sha256": "0fa6d29b5573a42d7907b85b491d49c0c191fe3d59cc3b698a3f103db75ea654"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/ipv6-assignment.log",
+      "bytes": 624,
+      "sha256": "74f3df02caffc2ef4ebbc350b21fef5ecd3ed5606965d6e340d0b4974e09e728"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/ipv6-read.log",
+      "bytes": 2028,
+      "sha256": "bd3520cb8d0f78c41995172f8d18b71a1e45f68b753632090e94d58529882c40"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/ipv6-reconcile.log",
+      "bytes": 361,
+      "sha256": "178fd05a3400643dc202fe0317ad80493a62e91d93b24bea5384d526f7bd0be0"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/late-interim-after-stop.log",
+      "bytes": 518,
+      "sha256": "28918c4eab612893c2719c6d445bb026be0b37453537f325fe244109489ce238"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/late-start-after-stop.log",
+      "bytes": 504,
+      "sha256": "6dbdc53d819e758f5d25b5d5450bb8e107bece3e4d34f023a0c6d176cbc9c0ad"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/ledger-after-duplicate.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/ledger-after-terminal-duplicates.log",
+      "bytes": 2,
+      "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/ledger-before-duplicate.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/ledger-before-terminal-duplicates.log",
+      "bytes": 2,
+      "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/missing-all-reconcile.log",
+      "bytes": 361,
+      "sha256": "51acb845b4ff17bc596e60d814d6a18aacd77f535b9d64c805609be5487263e4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/missing-all-session.log",
+      "bytes": 807,
+      "sha256": "616e363518c1d6eca8e3f0fa2f3fb893a0f6db719fd0d0f5be1b6af29692dc37"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/missing-session-dropped.log",
+      "bytes": 428,
+      "sha256": "47ddcaece774c3f2712da74a389371c4102dc5efa455c24a68a663b355bf1d23"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/missing-status-dropped.log",
+      "bytes": 440,
+      "sha256": "820c59d57d028aaf5ccaba76d5e311cb8836834177c1e5179d47cefaeee1295d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/namespace-read.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/namespace-reconcile.log",
+      "bytes": 360,
+      "sha256": "3c44de48a99fd2015d35c01403d5353de4feb1ca26c7456d4acca4eb0f30177a"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/nas-off-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/older-stop-after-interim.log",
+      "bytes": 509,
+      "sha256": "cec69826141afe2d7c94f53add5118515813acab6b42cdb987bb53fa3cad63f2"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/older-stop-reconcile.log",
+      "bytes": 361,
+      "sha256": "c0d17fbeec5028adc99cc5e4beaf3ca5891bf4a2ae980d84280c6822ec307377"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/older-stop-snapshot.log",
+      "bytes": 2028,
+      "sha256": "a8911574b00a0493b63525d51865e8017b0277a61cd2c08c7a39cfd992a0d299"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/outage-not-acknowledged.log",
+      "bytes": 468,
+      "sha256": "2aa5a78cfe34f6ecfb29ed2c013ac29e373f6585306aa480b56ce95cafde178d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/outage-retry-persisted.log",
+      "bytes": 509,
+      "sha256": "caedf3acb204ab2e0025039e25c0ed0a53a8f0b40ec3b146746162010b2b16ac"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/outage-retry-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/outage-retry-reconciled.log",
+      "bytes": 361,
+      "sha256": "db95453e46b9e8e18101b4129618e6290b0f7359ed13ea887281976dd71ba2bc"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/postauth-accept-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/postauth-password-read.log",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/postauth-reject-packet.log",
+      "bytes": 387,
+      "sha256": "934c8b99d190ef6e3091ee41ef038a0aa6085d9f26bf0d80d1262558ab7f073c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/postauth-reject-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/postgres-outage.log",
+      "bytes": 56,
+      "sha256": "ca19178a35ab4153b75b494963b66ce8243e1b94c173107c87b44d09db23652d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/postgres-recovery.log",
+      "bytes": 52,
+      "sha256": "66afd0411ccc09366e99fdd99b85f21899c8d2d064f5835126859618802153ad"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/postgres-reload-auth.log",
+      "bytes": 16,
+      "sha256": "c18211c156be97e3dbe9f09b7913b878f268dba8641bfe42e6656f1ba40bee5d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/postgres-start.log",
+      "bytes": 52,
+      "sha256": "66afd0411ccc09366e99fdd99b85f21899c8d2d064f5835126859618802153ad"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/postgres-stop.log",
+      "bytes": 56,
+      "sha256": "ca19178a35ab4153b75b494963b66ce8243e1b94c173107c87b44d09db23652d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/postgres.log",
+      "bytes": 2435,
+      "sha256": "fdbaf6681dde24279144f7a0d54e3a06c4884dbc028781b68ff8eda4498899cd"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/radius-valid.log",
+      "bytes": 398272,
+      "sha256": "bf521cff66bb2d00040650ec23744954886cd54546681b5d7630c7f47d31ddb1"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/radius-wrong-host.log",
+      "bytes": 25558,
+      "sha256": "f227dc8370efd1475132c3b2f572a117d0211437769bff1ffbd4e250fa7149d1"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/radius-wrong-root.log",
+      "bytes": 25667,
+      "sha256": "4d30b2a09960de330208d6b44d161419b7a42c8115ae1f37311b6f7c966eda74"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/reordered-interim.log",
+      "bytes": 515,
+      "sha256": "5049364e20efd3aea7f1110de8ac2ecda43a633b034e4deb49bddc07161e04dc"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/reordered-snapshot.log",
+      "bytes": 2010,
+      "sha256": "fbbefbc613cf2bb6f1113b6af76fc74f45cdbd8636c916bafbcb59c239d0ae04"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/result.json",
+      "bytes": 14892,
+      "sha256": "f0466a7cff9b29d85f067c86d74ff1f76bb4909f5d112e2aa24abe89d9021d11"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/role-privilege-read.log",
+      "bytes": 5,
+      "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/same-session-first-nas.log",
+      "bytes": 507,
+      "sha256": "2c4e17bc9bbc84cba844a55e2f4b7c0f85c11e7930d7cbe677ed03202db5e7ba"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/same-session-second-nas.log",
+      "bytes": 507,
+      "sha256": "36dbf3a60f89c51c21913d436a91ed1afff6be305620f8e5e5c8f817c109269f"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/server-certificate.log",
+      "bytes": 2016,
+      "sha256": "f8358966bd75b13588ee4f547754b9d2662521405ad30e56e63945bc5a0ec743"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/start-packet.log",
+      "bytes": 536,
+      "sha256": "ea1728c7bf3f33bf4a6e898813aa4027fb8feeacab28f1688574a3905811b91c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/start-reconcile.log",
+      "bytes": 361,
+      "sha256": "64c3e79707347044e692c23a7240feaaa0a6723cb66dfc74cae3f0a5ac03d935"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/start-session-read.log",
+      "bytes": 775,
+      "sha256": "af0454dde23330c60306b6e93ba90451672a6dc149f6e20770f5e473701a722d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/start-snapshot.log",
+      "bytes": 1988,
+      "sha256": "df975e8ecbacde32eeac3dbd1ae26a65976954448f38eba46d50b5cc711dda03"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/stop-packet.log",
+      "bytes": 546,
+      "sha256": "aab18c25a62bef3d79455f338710a3de2c19da2c1ce4d5e629f08367bc836e32"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/stop-reconcile.log",
+      "bytes": 361,
+      "sha256": "9b372d22340d0519c7ec488cefc916662fc3253f41a34ff1a1e36349966ebfb2"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/stop-session-read.log",
+      "bytes": 821,
+      "sha256": "7042e68adf443f96678f9e9f49f6dc52a13cbe29c342e3cedacc180cc40272a7"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/stop-without-start.log",
+      "bytes": 507,
+      "sha256": "4e08217be97e6a317f23782f76c4c9dadabd650c2c137d832eb70d74c00b9a47"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/terminal-duplicates-reconcile.log",
+      "bytes": 361,
+      "sha256": "2a362f833c91b9a54fc7e5a8318e5f43c3d47d5b640b841b30c86f5b9fea838c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/terminal-snapshot.log",
+      "bytes": 2043,
+      "sha256": "667a377461318fcaaff9a3b857d9d93482826248786f189d301115ce81e60da6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/timestamp-fallback-read.log",
+      "bytes": 11,
+      "sha256": "b55866cef09a6059a60120fd20ab0498c50c111c93e64fb2784d913f7f2bb01c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/timestamp-fallback.log",
+      "bytes": 488,
+      "sha256": "3757526f1044db5c84d78a02e2c18cbe00b8324a18ac02d57937ce6bb2ee565b"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/unsigned-maximum.log",
+      "bytes": 537,
+      "sha256": "dcba9dfbe16df3a719e1dc2be31db304581b53ac1b0cad9590826ff8ba631675"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/unsigned-reconcile.log",
+      "bytes": 360,
+      "sha256": "fc5edddd46f7d225d6b0bdf28d3767dd49bc12ef9834210710f7a576d500c4d4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/unsigned-session.log",
+      "bytes": 836,
+      "sha256": "3764f90a87957b2f830fe5f79bd8ed54eafe9f59b80a4c9e67332c5f342b886e"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/unsigned-snapshot.log",
+      "bytes": 2091,
+      "sha256": "d9a9d52dca83a9da4ae3c9511fed567a08f68ebb02510a5daeecb4794488bece"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/unsupported-status-dropped.log",
+      "bytes": 427,
+      "sha256": "6fda404ddb8ea8eea9d5d4fc76c186aa92172e68cc49f393781fab3631344bc3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/untrusted-certificate.log",
+      "bytes": 1519,
+      "sha256": "5d802e991954b2a5cfaa7e5cf0a656bc01310b8e54589e9e263e71518febb0ef"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/valid-generate.log",
+      "bytes": 105,
+      "sha256": "e08baf485bf81e335abc80055d9a58b31be97f578a42d8516b7fa28ff7b8b327"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/valid-tls-packet.log",
+      "bytes": 332,
+      "sha256": "c228e6e3978d17e34af7003092fa5463a38db90677ad6dc3f87b7ddbaf21bf4d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/wrong-host-generate.log",
+      "bytes": 105,
+      "sha256": "f71eed0e38e7e11225e98bde1fd5804fcc1e0bae63688a0ec48072f5b1608bc8"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/artifacts/radius-postgresql-accounting/wrong-root-generate.log",
+      "bytes": 105,
+      "sha256": "f71eed0e38e7e11225e98bde1fd5804fcc1e0bae63688a0ec48072f5b1608bc8"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/logs.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/logs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338795/logs.stdout",
+      "bytes": 887575,
+      "sha256": "6c63ef7ec8e7a3bf720442aaf06873872907fe22300200f791adfacac7c821ae"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifact-browser-regression.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifact-browser-regression.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifact-browser-regression.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifact-metadata.json",
+      "bytes": 1855,
+      "sha256": "89485d67cdb1c8f7049797accc6c55bda71939d29241b36b4fa94fb661ef6997"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifact-regression-linux.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifact-regression-linux.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifact-regression-linux.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/browser-regression/results.json",
+      "bytes": 51022,
+      "sha256": "2b3c4651b774c974687b6e24161d1b0418869cd6fa4c7a604aca949d3c76d551"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/backup-default-selected-config.stderr",
+      "bytes": 100,
+      "sha256": "12d3dd8810884747cc9cc494f87a7ea918d01d8b9acb2cd2fe5e83f879813320"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/backup-default-selected-config.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-backup-overwrite.stderr",
+      "bytes": 433,
+      "sha256": "06626c7c661a8fbe29781d3a261cc562cc9d2e14ba0aa2d7449e5009e1cff261"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-backup-overwrite.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-database-path-change.stderr",
+      "bytes": 353,
+      "sha256": "c004183777e8e8a777a2f311d65fd5cc576a4ae6e9c03be9595a296837f41f42"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-database-path-change.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-incomplete-manifest.stderr",
+      "bytes": 369,
+      "sha256": "03a086d12086621244aea960b64e26f8b346f5ff65768c0f4877764d7c199f51"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-incomplete-manifest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-invalid-database.stderr",
+      "bytes": 349,
+      "sha256": "f1217c8865047f56bbb9d63b79d67237e09e22e4fe1adf0da1ce6cf01ae03061"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-invalid-database.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-live-wal-restore.stderr",
+      "bytes": 429,
+      "sha256": "e102952a9a45b038bb719137796de878d1db606b1083840ab40e0fa538622b5b"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-live-wal-restore.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-postgres-backup.stderr",
+      "bytes": 403,
+      "sha256": "9c6f3681cae3c7a077dfd96a3a596af18068360c5cb0ae2ca5ce375a96d8ccc5"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-postgres-backup.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-postgres-restore.stderr",
+      "bytes": 405,
+      "sha256": "04ba5cd537d6b7ddbb44277545d2a230c4241dba2943e0e79532af44b72ba58d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-postgres-restore.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-user-declined-restore.stderr",
+      "bytes": 331,
+      "sha256": "207f69570e445187379e2f5c60d2771872e66de8da9ab21b62881cc3bac38dad"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/reject-user-declined-restore.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/restore-offline-fixture.stderr",
+      "bytes": 218,
+      "sha256": "913e876ad6ab7dee88614abbcbdbd276032e070e97f1222bbfbb2048a1b1f443"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/restore-offline-fixture.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/result.json",
+      "bytes": 4335,
+      "sha256": "2d0bcf53dc4e6139ccad1033af0d9d3b4cd12318c0d721d343f428cecbc287ac"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/validate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/legacy-backup-cli/validate.stdout",
+      "bytes": 24,
+      "sha256": "5970107f973f809227a732b9e0fe537ad1c511761785b6547b8f92ede490e64e"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/create-snapshot.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/create-snapshot.stdout",
+      "bytes": 360,
+      "sha256": "0216607c01c1bf2c13a7032917aaf7b0b69ee30c09900f187b1eb5aef8c95258"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/extract-snapshot.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/extract-snapshot.stdout",
+      "bytes": 1579,
+      "sha256": "68eaa68f1c80f3c93212157f8355cedce18fb5ebfe27f3038afa258a8d591a32"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/migrate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/migrate.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-extraction-overwrite.stderr",
+      "bytes": 910,
+      "sha256": "e34dbac21449c7707e46f33c8472972a37a4f4177794b6a5d5fd1b1a4aac6585"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-extraction-overwrite.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-overwrite.stderr",
+      "bytes": 560,
+      "sha256": "5397d27a54bb6a282de85b0aa2c29b6993c8afb5f796456d08853473995138ab"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-overwrite.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-tampered.stderr",
+      "bytes": 712,
+      "sha256": "5ca769a324c20254b8c23219bbec99af1b3aceb72e349977625290d9491c3ecc"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-tampered.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-wrong-context.stderr",
+      "bytes": 712,
+      "sha256": "5ca769a324c20254b8c23219bbec99af1b3aceb72e349977625290d9491c3ecc"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-wrong-context.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-wrong-digest.stderr",
+      "bytes": 754,
+      "sha256": "86cba86fc3b2975c4ec617b2a0c738f4600463a259cd658fce2c8215a86e5826"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-wrong-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-wrong-key.stderr",
+      "bytes": 712,
+      "sha256": "5ca769a324c20254b8c23219bbec99af1b3aceb72e349977625290d9491c3ecc"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/reject-wrong-key.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/result.json",
+      "bytes": 3404,
+      "sha256": "93bb72b7d78cbe08eafe0463ce1b793e9dc89ac8d16b158d0651599f6a02dc01"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/validate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/recovery-cli/validate.stdout",
+      "bytes": 24,
+      "sha256": "5970107f973f809227a732b9e0fe537ad1c511761785b6547b8f92ede490e64e"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/regression/go.jsonl",
+      "bytes": 1402063,
+      "sha256": "766e41b75106f5b48fa0452a2d421b4a770b9ac5fc8ce0af84801d1d5467fc47"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/artifacts/regression-linux/regression/python.log",
+      "bytes": 23235,
+      "sha256": "114de3f206c8c76e73a77c769a775cfcbc42a9c5297cf72ce76e3a606f79857f"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/logs.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/logs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190338849/logs.stdout",
+      "bytes": 1989724,
+      "sha256": "33ff3186b96b95ad4c2dc352fcbd77ab0beb1162020a51ad62cd551c6c749056"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifact-metadata.json",
+      "bytes": 957,
+      "sha256": "f00674c30b833eff958eef14c38610a6d91c98c3fca3ca2c57d9ce7f59bdcbbc"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifact-supply-chain-evidence.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifact-supply-chain-evidence.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifact-supply-chain-evidence.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/evidence.json",
+      "bytes": 3548,
+      "sha256": "0029206932fb53311280d3c3f1984ec71ad6557f07bcdbb53efc7d298204489a"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/gate.json",
+      "bytes": 1586,
+      "sha256": "0d9080f6baf27361d4f221c8d8c786dc5ff0f05b8f97508c02ff1f6e415f043f"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/go-mod-verify.json",
+      "bytes": 21,
+      "sha256": "b4537ed75f533f993f371954de47e42a793b8e5b0587577de7e27fb3e50696bd"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/go-mod-verify.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/go-sbom.json",
+      "bytes": 57433,
+      "sha256": "f13e140fadd87eedec34e1531431fc3eb32948016309f8759276eacdd5117f5f"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/go-sbom.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/go-vulnerabilities-arm64.json",
+      "bytes": 742106,
+      "sha256": "6cd1e1930ba617cd151f23127d53a60d301ded1e87c18073df64f25523818faf"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/go-vulnerabilities-arm64.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/go-vulnerabilities.json",
+      "bytes": 742106,
+      "sha256": "de1b4e0810ebcf28333b266064e12783cdb75aae3eb326962e2fdd2ce355c4c0"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/go-vulnerabilities.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/npm-sbom.json",
+      "bytes": 196364,
+      "sha256": "af54c9f6e9cf075b753b6093ad9798029ed94d23fcf3ec12c2864d021548248f"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/npm-sbom.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/npm-vulnerabilities.json",
+      "bytes": 364,
+      "sha256": "aafe24e4e7e1056107a69edf1ebfe4945e27d6b395d74b490594a94ad0c5140a"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/artifacts/supply-chain-evidence/security/npm-vulnerabilities.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/logs.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/logs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github/45190339306/logs.stdout",
+      "bytes": 96354,
+      "sha256": "e656709e1e49e7b1c7d91945030b924e732e5ce4aaf7a13794236af8761bfa35"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/publication.json",
+      "bytes": 1470,
+      "sha256": "645c40cf10e55f4a98e0b861fbb19d97e97f8847e7d1d4474c75ba3b0ab58e0c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/github-checks-latest.json",
+      "bytes": 37733,
+      "sha256": "760ad76ac745bee922b3c4dd09a8ba311666aaba3feab8b3590faa22a8c0b9e9"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/source-commit-review.json",
+      "bytes": 667,
+      "sha256": "e7b8b29d294d01472564521f328542e512fe802dbfea5b8eb4cc60fdfc37e6a8"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/commit-stat.stdout",
+      "bytes": 1363,
+      "sha256": "413df41d62bff588620a2f78ca283227d0bb321d09f7d8128f8d07a1e4821c92"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/whitespace-crlf.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-full-go.stdout",
+      "bytes": 1422064,
+      "sha256": "a6893388d3629b1e1bca6bac61f0923c893c383f5b5d12dc14916e31c64b3d69"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-full-go.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-full-go.json",
+      "bytes": 173,
+      "sha256": "c4ad5f5ae536ff613bfce1c67a68b0fec6fdef6dd6cb65f55dbc560929a19ecb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/arm64-build.json",
+      "bytes": 1746,
+      "sha256": "2887847f38e025719b8d85789dbd6c57afb29ddd8b188b4d41fe4338056d91fe"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/arm64-build.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/arm64-build.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

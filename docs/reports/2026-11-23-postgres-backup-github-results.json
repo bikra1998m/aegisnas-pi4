@@ -1,0 +1,4028 @@
+{
+  "tested_commit": "daab950d7990742613a037bc70d38375ae2f75d2",
+  "branch": "codex/roadmap-checkpoint-20261105",
+  "time": "2026-11-23T14:40:09.897472+00:00",
+  "workflows": [
+    {
+      "name": "Release candidate security",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/45190339306",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "evidence",
+          "conclusion": "failure"
+        },
+        {
+          "name": "attest",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "name": "PostgreSQL runtime compatibility",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/45190338795",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "runtime (14)",
+          "conclusion": "success"
+        },
+        {
+          "name": "radius-accounting",
+          "conclusion": "success"
+        },
+        {
+          "name": "runtime (18)",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "CI",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/45190338849",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "build",
+          "conclusion": "success"
+        },
+        {
+          "name": "frontend",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "windows_go": {
+    "counts": {
+      "pass": 1544,
+      "skip": 6
+    },
+    "skipped": [
+      "TestSQLitePostgreSQLConversionLive",
+      "TestPostgreSQLLiveMigrationsAndRollback",
+      "TestPostgreSQLAccountingLiveFixture",
+      "TestPostgreSQLModuleLiveFixture",
+      "TestRecoveryLinuxTrustBoundary",
+      "TestLiveIANAAssignment"
+    ],
+    "packages": {
+      "pass": 40,
+      "skip": 12
+    }
+  },
+  "windows_go_execution": {
+    "exit_code": 0,
+    "seconds": 2248.0282534,
+    "argv": [
+      "go",
+      "test",
+      "-count=1",
+      "-p=1",
+      "-json",
+      "-timeout=30m",
+      "./..."
+    ]
+  },
+  "ubuntu_go": {
+    "counts": {
+      "pass": 1545,
+      "skip": 5
+    },
+    "skipped": [
+      "TestSQLitePostgreSQLConversionLive",
+      "TestPostgreSQLLiveMigrationsAndRollback",
+      "TestPostgreSQLAccountingLiveFixture",
+      "TestPostgreSQLModuleLiveFixture",
+      "TestLiveIANAAssignment"
+    ],
+    "packages": {
+      "pass": 40,
+      "skip": 12
+    }
+  },
+  "ubuntu_python": {
+    "passed": 154,
+    "skipped": 0
+  },
+  "browser": {
+    "startTime": "2026-11-23T14:06:44.992Z",
+    "duration": 61020.768,
+    "expected": 37,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "postgresql": {
+    "14": {
+      "counts": {
+        "pass": 181
+      },
+      "skipped": [],
+      "packages": {
+        "pass": 1
+      }
+    },
+    "18": {
+      "counts": {
+        "pass": 181
+      },
+      "skipped": [],
+      "packages": {
+        "pass": 1
+      }
+    }
+  },
+  "conversion_cli": {
+    "14": {
+      "counts": {
+        "PASS": 16,
+        "FAIL": 0
+      },
+      "seconds": 11.417301135000002,
+      "tables": 181
+    },
+    "18": {
+      "counts": {
+        "PASS": 16,
+        "FAIL": 0
+      },
+      "seconds": 9.120603704000018,
+      "tables": 181
+    }
+  },
+  "backup_cli": {
+    "14": {
+      "status": "PASS",
+      "scope": "New disposable databases and restricted role; actual CLI/pg_dump/pg_restore; no deployed service changes",
+      "checks": [
+        {
+          "check": "restricted-export-role",
+          "status": "PASS"
+        },
+        {
+          "check": "migrate-private-source",
+          "status": "PASS",
+          "exit_code": 0,
+          "seconds": 1.2617774439999607
+        },
+        {
+          "check": "populated-application-and-extra-schema",
+          "status": "PASS"
+        },
+        {
+          "check": "concurrent-writer-committed",
+          "status": "PASS"
+        },
+        {
+          "check": "create-snapshot-backup",
+          "status": "PASS",
+          "exit_code": 0,
+          "seconds": 1.9268170259999806
+        },
+        {
+          "check": "sealed-receipt-never-authorizes-activation",
+          "status": "PASS"
+        },
+        {
+          "check": "snapshot-catalog-covers-every-table",
+          "status": "PASS"
+        },
+        {
+          "check": "large-object-and-sequence-inventory",
+          "status": "PASS"
+        },
+        {
+          "check": "ciphertext-and-independent-receipt",
+          "status": "PASS"
+        },
+        {
+          "check": "stage-approved-backup",
+          "status": "PASS",
+          "exit_code": 0,
+          "seconds": 0.014505422000013368
+        },
+        {
+          "check": "staging-is-authenticated-only",
+          "status": "PASS"
+        },
+        {
+          "check": "staged-dump-digest",
+          "status": "PASS"
+        },
+        {
+          "check": "restore-new-private-database",
+          "status": "PASS",
+          "exit_code": 0,
+          "seconds": 1.1489639110000098
+        },
+        {
+          "check": "every-restored-row-and-value-matches-snapshot",
+          "status": "PASS"
+        },
+        {
+          "check": "concurrent-row-excluded-from-restored-snapshot",
+          "status": "PASS"
+        },
+        {
+          "check": "restored-large-object-bytes",
+          "status": "PASS"
+        },
+        {
+          "check": "restored-sequence-high-water",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-existing-backup",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 1.1631558950000453
+        },
+        {
+          "check": "reject-existing-stage",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 0.012382188999993105
+        },
+        {
+          "check": "reject-wrong-key",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 0.00931030499998542
+        },
+        {
+          "check": "wrong-key-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-wrong-context",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 0.009523986000033346
+        },
+        {
+          "check": "wrong-context-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-wrong-digest",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 0.010314881999988756
+        },
+        {
+          "check": "wrong-digest-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-tampering-even-with-new-digest",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 0.010529464000001099
+        },
+        {
+          "check": "tampered-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-non-dump-tool",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 1.1643545599999925
+        },
+        {
+          "check": "reject-non-dump-tool-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-unsupported-partition-coverage",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 1.2070123930000136
+        },
+        {
+          "check": "reject-unsupported-partition-coverage-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-row-security-partial-visibility",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 1.2699873000000252
+        },
+        {
+          "check": "reject-row-security-partial-visibility-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "source-logical-data-unchanged-apart-from-explicit-fixture-write",
+          "status": "PASS"
+        },
+        {
+          "check": "config-and-backup-bytes-preserved",
+          "status": "PASS"
+        },
+        {
+          "check": "private-tool-workspaces-cleaned",
+          "status": "PASS"
+        }
+      ],
+      "tls_tested": false,
+      "receipt": {
+        "schema_version": 1,
+        "status": "sealed_postgresql_backup",
+        "algorithm": "AES-256-GCM",
+        "recovery_context": "fixture/14f15f4dfea7498e",
+        "sealed_sha256": "2630145064f5509786b785f96656d0d633bfcdbf24535149e48beb64d1e0aa16",
+        "package_sha256": "bad7d6737c0b9bd79c2df406f58ecc7857314fc6d1f9565d90b0fb22aacda7a9",
+        "production_activation_authorized": false,
+        "manifest": {
+          "format_version": 1,
+          "kind": "postgresql-custom-logical-backup",
+          "created_at": "2026-11-23T14:09:36.992914064Z",
+          "server_version_num": 140025,
+          "database": "aegis_backup_source_14f15f4dfea7498e",
+          "application_schema_version": 103,
+          "pg_dump_version": "14.25",
+          "pg_dump_sha256": "d47a07e5ee94eed4be72a585998ccdd76820c8a7a3aec432aa5c49911fd8f770",
+          "dump_sha256": "febc17d20d667dbcc831d9260fd2d89bd70c70e649f8052e9df2d01b7db77d24",
+          "dump_bytes": 910705,
+          "tables": [
+            {
+              "schema": "pgfixture",
+              "name": "payload",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "access_vendor_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "acl_compiler_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "acl_policies",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "active_directory_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "active_directory_group_cache",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "active_directory_health_checks",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "address_policy_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "address_policy_ownership",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "admin_principals",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "admin_sessions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "admin_webauthn_challenges",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "admin_webauthn_credentials",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "admin_webauthn_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "ai_recommendations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "alerts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "api_tokens",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "aruba_family_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "audit_logs",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "bandwidth_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_address_lease_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_accounts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_bundles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_catalog_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_concurrency_policies",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_plans",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_subscriptions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_dhcp_security_bindings",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_dhcp_security_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_governance_cases",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_governance_self_service_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_l2tp_wholesale_bindings",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_l2tp_wholesale_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_qos_service_flow_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_qos_service_flows",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_quota_balance_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_quota_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_quota_rating_rules",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_quota_reset_policies",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_quota_wallets",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_self_service_requests",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_service_activation_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_service_activation_transactions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_subscriber_address_leases",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_subscriber_service_legs",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_subscriber_sessions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_subscriber_state_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_subscribers",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_topup_grants",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_vendor_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "certificate_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "certificate_lifecycle_inventory",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "cisco_family_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "cloud_controller_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "config_revisions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "config_staging",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "controller_estate_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "cwa_portal_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "database_backend_events",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "device_certificates",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "device_inventory",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "dhcp_lease_history",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "docsis_policy_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "docsis_policy_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_fast_pwd_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_machine_user_correlations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_machine_user_session_state",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_method_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_sim_aka_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_teap_chain_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "enforcement_drift_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "enforcement_transaction_steps",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "enforcement_transactions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "external_vendor_intake_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "fortinet_paloalto_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "guest_registrations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "ha_history",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "identity_source_cache",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "identity_source_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "identity_sources",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "integration_history",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "juniper_extreme_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "local_users",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "long_tail_namespace_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mab_endpoints",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mab_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mfa_challenges",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mfa_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mfa_recovery_codes",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mfa_totp_secrets",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mikrotik_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_charging_correlation_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_charging_correlation_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_grouped_avp_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_grouped_avp_scopes",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_policy_control_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_policy_control_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_session_state_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_session_state_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "nas_client_capability_templates",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "nas_client_enrollments",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "nas_client_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "nas_session_ownership",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "network_apply_history",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "nokia_alu_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "passpoint_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_engine_evaluations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_rules",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "policy_set_activation_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_set_approvals",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_set_simulations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_set_versions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_simulation_analyses",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "portal_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "pppoe_access_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "ppsk_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "qos_scheduler_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radacct",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_charging_export_records",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_charging_exports",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_charging_records",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_ingest_spool",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_ingest_spool_attempts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_ip_assignments",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_service_correlations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_spool",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_spool_attempts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_clients",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_dac_handoff_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_dac_handoff_leases",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_fallback_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_outbound_dac_attempts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_outbound_dac_queue",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_outbound_dac_queue_attempts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_outbound_dac_requests",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_packet_hardening_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_sql_accounting_reconcile_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radpostauth",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "rate_compiler_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "rf_planning_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "roles",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "route_policy_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "route_policy_ownership",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "ruckus_icx_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "runtime_firewall_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "runtime_firewall_snapshots",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "runtime_qos_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "runtime_qos_snapshots",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "runtime_status",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "schema_version",
+              "rows": 103
+            },
+            {
+              "schema": "public",
+              "name": "sessions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "subscriber_route_export_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "subscriber_route_export_snapshots",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "subscriber_service_accounting",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "subscriber_service_chains",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "subscriber_service_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "supplicant_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "supplicant_profile_deliveries",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "switching_vendor_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tacacs_accounting_records",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tacacs_authorization_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tacacs_command_sets",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tacacs_protocol_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tenant_isolation_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tenant_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tenant_resource_bindings",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "translation_policy_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "translation_policy_ownership",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "upstream_aaa_history",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vendor_identity_assignments",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vendor_identity_migrations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vendor_mapping_certification_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vendor_observability",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vlan_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vlan_lifecycle_snapshots",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vlan_policy_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vouchers",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "wimax_service_flow_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "wimax_service_flow_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "wireless_roaming_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "wireless_security_lifecycle_events",
+              "rows": 0
+            }
+          ],
+          "large_objects": 1,
+          "sequences": 166
+        }
+      },
+      "table_digests": {
+        "pgfixture.payload": {
+          "rows": 1,
+          "sha256": "dee5df2fb33e74755115b06a314802706433e3fc4aba09141e2b038560472ce2"
+        },
+        "public.access_vendor_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.acl_compiler_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.acl_policies": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.active_directory_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.active_directory_group_cache": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.active_directory_health_checks": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.address_policy_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.address_policy_ownership": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.admin_principals": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.admin_sessions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.admin_webauthn_challenges": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.admin_webauthn_credentials": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.admin_webauthn_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.ai_recommendations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.alerts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.api_tokens": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.aruba_family_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.audit_logs": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.bandwidth_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_address_lease_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_accounts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_bundles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_catalog_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_concurrency_policies": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_plans": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_subscriptions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_dhcp_security_bindings": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_dhcp_security_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_governance_cases": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_governance_self_service_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_l2tp_wholesale_bindings": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_l2tp_wholesale_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_qos_service_flow_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_qos_service_flows": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_quota_balance_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_quota_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_quota_rating_rules": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_quota_reset_policies": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_quota_wallets": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_self_service_requests": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_service_activation_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_service_activation_transactions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_subscriber_address_leases": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_subscriber_service_legs": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_subscriber_sessions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_subscriber_state_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_subscribers": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_topup_grants": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_vendor_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.certificate_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.certificate_lifecycle_inventory": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.cisco_family_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.cloud_controller_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.config_revisions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.config_staging": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.controller_estate_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.cwa_portal_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.database_backend_events": {
+          "rows": 1,
+          "sha256": "2b2ebe5bbdc056da8feecc4a8a08e0300cf0296cbc5ce1954c84e5fb97e9fe2f"
+        },
+        "public.device_certificates": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.device_inventory": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.dhcp_lease_history": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.docsis_policy_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.docsis_policy_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_fast_pwd_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_machine_user_correlations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_machine_user_session_state": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_method_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_sim_aka_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_teap_chain_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.enforcement_drift_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.enforcement_transaction_steps": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.enforcement_transactions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.external_vendor_intake_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.fortinet_paloalto_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.guest_registrations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.ha_history": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.identity_source_cache": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.identity_source_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.identity_sources": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.integration_history": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.juniper_extreme_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.local_users": {
+          "rows": 1,
+          "sha256": "864cbf90944a69e2f7a5e99e8080cfef4c0ce637dc07009b45dbf963a4b10ac7"
+        },
+        "public.long_tail_namespace_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mab_endpoints": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mab_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mfa_challenges": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mfa_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mfa_recovery_codes": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mfa_totp_secrets": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mikrotik_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_charging_correlation_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_charging_correlation_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_grouped_avp_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_grouped_avp_scopes": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_policy_control_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_policy_control_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_session_state_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_session_state_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.nas_client_capability_templates": {
+          "rows": 1,
+          "sha256": "a5d8421531bd54bf480971e3f1951a93c88b94ff465b0557c36b9875e459c7c3"
+        },
+        "public.nas_client_enrollments": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.nas_client_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.nas_session_ownership": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.network_apply_history": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.nokia_alu_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.passpoint_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_engine_evaluations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_rules": {
+          "rows": 1,
+          "sha256": "68b46a4bdfb43b31950afaf376647b0c762f6f76eb94b522ae44fb96c24837d5"
+        },
+        "public.policy_set_activation_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_set_approvals": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_set_simulations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_set_versions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_simulation_analyses": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.portal_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.pppoe_access_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.ppsk_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.qos_scheduler_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radacct": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_charging_export_records": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_charging_exports": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_charging_records": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_ingest_spool": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_ingest_spool_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_ip_assignments": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_service_correlations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_spool": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_spool_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_clients": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_dac_handoff_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_dac_handoff_leases": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_fallback_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_outbound_dac_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_outbound_dac_queue": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_outbound_dac_queue_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_outbound_dac_requests": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_packet_hardening_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_sql_accounting_reconcile_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radpostauth": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.rate_compiler_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.rf_planning_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.roles": {
+          "rows": 1,
+          "sha256": "6e41ff2141037a8fe57cef939bcd7ec99fb05de90cd057e45bf9e615eb5f6dfe"
+        },
+        "public.route_policy_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.route_policy_ownership": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.ruckus_icx_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.runtime_firewall_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.runtime_firewall_snapshots": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.runtime_qos_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.runtime_qos_snapshots": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.runtime_status": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.schema_version": {
+          "rows": 103,
+          "sha256": "3fa550ae4d61628b46fc50049f078c6459763ae6055165148afb5345d5d20b6c"
+        },
+        "public.sessions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.subscriber_route_export_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.subscriber_route_export_snapshots": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.subscriber_service_accounting": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.subscriber_service_chains": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.subscriber_service_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.supplicant_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.supplicant_profile_deliveries": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.switching_vendor_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tacacs_accounting_records": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tacacs_authorization_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tacacs_command_sets": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tacacs_protocol_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tenant_isolation_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tenant_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tenant_resource_bindings": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.translation_policy_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.translation_policy_ownership": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.upstream_aaa_history": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vendor_identity_assignments": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vendor_identity_migrations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vendor_mapping_certification_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vendor_observability": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vlan_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vlan_lifecycle_snapshots": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vlan_policy_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vouchers": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.wimax_service_flow_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.wimax_service_flow_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.wireless_roaming_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.wireless_security_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "seconds": 10.969916885999965,
+      "counts": {
+        "PASS": 36,
+        "FAIL": 0
+      }
+    },
+    "18": {
+      "status": "PASS",
+      "scope": "New disposable databases and restricted role; actual CLI/pg_dump/pg_restore; no deployed service changes",
+      "checks": [
+        {
+          "check": "restricted-export-role",
+          "status": "PASS"
+        },
+        {
+          "check": "migrate-private-source",
+          "status": "PASS",
+          "exit_code": 0,
+          "seconds": 0.6577575390000163
+        },
+        {
+          "check": "populated-application-and-extra-schema",
+          "status": "PASS"
+        },
+        {
+          "check": "concurrent-writer-committed",
+          "status": "PASS"
+        },
+        {
+          "check": "create-snapshot-backup",
+          "status": "PASS",
+          "exit_code": 0,
+          "seconds": 1.3599363730000107
+        },
+        {
+          "check": "sealed-receipt-never-authorizes-activation",
+          "status": "PASS"
+        },
+        {
+          "check": "snapshot-catalog-covers-every-table",
+          "status": "PASS"
+        },
+        {
+          "check": "large-object-and-sequence-inventory",
+          "status": "PASS"
+        },
+        {
+          "check": "ciphertext-and-independent-receipt",
+          "status": "PASS"
+        },
+        {
+          "check": "stage-approved-backup",
+          "status": "PASS",
+          "exit_code": 0,
+          "seconds": 0.01265480199998592
+        },
+        {
+          "check": "staging-is-authenticated-only",
+          "status": "PASS"
+        },
+        {
+          "check": "staged-dump-digest",
+          "status": "PASS"
+        },
+        {
+          "check": "restore-new-private-database",
+          "status": "PASS",
+          "exit_code": 0,
+          "seconds": 0.5777249740000059
+        },
+        {
+          "check": "every-restored-row-and-value-matches-snapshot",
+          "status": "PASS"
+        },
+        {
+          "check": "concurrent-row-excluded-from-restored-snapshot",
+          "status": "PASS"
+        },
+        {
+          "check": "restored-large-object-bytes",
+          "status": "PASS"
+        },
+        {
+          "check": "restored-sequence-high-water",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-existing-backup",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 1.0181126779999943
+        },
+        {
+          "check": "reject-existing-stage",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 0.010692860000006021
+        },
+        {
+          "check": "reject-wrong-key",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 0.0075447420000216425
+        },
+        {
+          "check": "wrong-key-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-wrong-context",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 0.007516398999996454
+        },
+        {
+          "check": "wrong-context-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-wrong-digest",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 0.008402270000004819
+        },
+        {
+          "check": "wrong-digest-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-tampering-even-with-new-digest",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 0.007650900000015781
+        },
+        {
+          "check": "tampered-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-non-dump-tool",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 1.0145343469999943
+        },
+        {
+          "check": "reject-non-dump-tool-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-unsupported-partition-coverage",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 1.0222752280000122
+        },
+        {
+          "check": "reject-unsupported-partition-coverage-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "reject-row-security-partial-visibility",
+          "status": "PASS",
+          "exit_code": 1,
+          "seconds": 1.0675561980000055
+        },
+        {
+          "check": "reject-row-security-partial-visibility-no-output",
+          "status": "PASS"
+        },
+        {
+          "check": "source-logical-data-unchanged-apart-from-explicit-fixture-write",
+          "status": "PASS"
+        },
+        {
+          "check": "config-and-backup-bytes-preserved",
+          "status": "PASS"
+        },
+        {
+          "check": "private-tool-workspaces-cleaned",
+          "status": "PASS"
+        }
+      ],
+      "tls_tested": false,
+      "receipt": {
+        "schema_version": 1,
+        "status": "sealed_postgresql_backup",
+        "algorithm": "AES-256-GCM",
+        "recovery_context": "fixture/c348221f63a54f24",
+        "sealed_sha256": "bec2bb28c70c8d7d0b15fc0bf35ff9b89fa5a0defd13bb23052258f160ae782f",
+        "package_sha256": "f8d07eea1210022612d664d667a4f12d652477220c3563d800abae612a4d36f8",
+        "production_activation_authorized": false,
+        "manifest": {
+          "format_version": 1,
+          "kind": "postgresql-custom-logical-backup",
+          "created_at": "2026-11-23T14:08:15.14661278Z",
+          "server_version_num": 180007,
+          "database": "aegis_backup_source_c348221f63a54f24",
+          "application_schema_version": 103,
+          "pg_dump_version": "18.7",
+          "pg_dump_sha256": "4edcf164842528bd881d9bed1da5945bd4698a11213bc1cb8f33ba43de19369d",
+          "dump_sha256": "f19a2a3b8884fb4210c0988b2a73e1cca51112ea65b43aa7de6290645dca35ec",
+          "dump_bytes": 928833,
+          "tables": [
+            {
+              "schema": "pgfixture",
+              "name": "payload",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "access_vendor_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "acl_compiler_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "acl_policies",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "active_directory_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "active_directory_group_cache",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "active_directory_health_checks",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "address_policy_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "address_policy_ownership",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "admin_principals",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "admin_sessions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "admin_webauthn_challenges",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "admin_webauthn_credentials",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "admin_webauthn_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "ai_recommendations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "alerts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "api_tokens",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "aruba_family_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "audit_logs",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "bandwidth_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_address_lease_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_accounts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_bundles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_catalog_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_concurrency_policies",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_plans",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_commercial_subscriptions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_dhcp_security_bindings",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_dhcp_security_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_governance_cases",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_governance_self_service_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_l2tp_wholesale_bindings",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_l2tp_wholesale_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_qos_service_flow_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_qos_service_flows",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_quota_balance_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_quota_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_quota_rating_rules",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_quota_reset_policies",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_quota_wallets",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_self_service_requests",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_service_activation_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_service_activation_transactions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_subscriber_address_leases",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_subscriber_service_legs",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_subscriber_sessions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_subscriber_state_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_subscribers",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_topup_grants",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "broadband_vendor_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "certificate_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "certificate_lifecycle_inventory",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "cisco_family_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "cloud_controller_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "config_revisions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "config_staging",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "controller_estate_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "cwa_portal_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "database_backend_events",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "device_certificates",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "device_inventory",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "dhcp_lease_history",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "docsis_policy_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "docsis_policy_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_fast_pwd_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_machine_user_correlations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_machine_user_session_state",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_method_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_sim_aka_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "eap_teap_chain_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "enforcement_drift_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "enforcement_transaction_steps",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "enforcement_transactions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "external_vendor_intake_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "fortinet_paloalto_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "guest_registrations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "ha_history",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "identity_source_cache",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "identity_source_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "identity_sources",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "integration_history",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "juniper_extreme_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "local_users",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "long_tail_namespace_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mab_endpoints",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mab_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mfa_challenges",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mfa_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mfa_recovery_codes",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mfa_totp_secrets",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mikrotik_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_charging_correlation_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_charging_correlation_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_grouped_avp_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_grouped_avp_scopes",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_policy_control_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_policy_control_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_session_state_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "mobile_session_state_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "nas_client_capability_templates",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "nas_client_enrollments",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "nas_client_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "nas_session_ownership",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "network_apply_history",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "nokia_alu_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "passpoint_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_engine_evaluations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_rules",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "policy_set_activation_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_set_approvals",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_set_simulations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_set_versions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "policy_simulation_analyses",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "portal_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "pppoe_access_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "ppsk_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "qos_scheduler_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radacct",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_charging_export_records",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_charging_exports",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_charging_records",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_ingest_spool",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_ingest_spool_attempts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_ip_assignments",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_service_correlations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_spool",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_accounting_spool_attempts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_clients",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_dac_handoff_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_dac_handoff_leases",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_fallback_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_outbound_dac_attempts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_outbound_dac_queue",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_outbound_dac_queue_attempts",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_outbound_dac_requests",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_packet_hardening_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radius_sql_accounting_reconcile_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "radpostauth",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "rate_compiler_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "rf_planning_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "roles",
+              "rows": 1
+            },
+            {
+              "schema": "public",
+              "name": "route_policy_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "route_policy_ownership",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "ruckus_icx_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "runtime_firewall_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "runtime_firewall_snapshots",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "runtime_qos_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "runtime_qos_snapshots",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "runtime_status",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "schema_version",
+              "rows": 103
+            },
+            {
+              "schema": "public",
+              "name": "sessions",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "subscriber_route_export_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "subscriber_route_export_snapshots",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "subscriber_service_accounting",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "subscriber_service_chains",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "subscriber_service_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "supplicant_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "supplicant_profile_deliveries",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "switching_vendor_pack_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tacacs_accounting_records",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tacacs_authorization_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tacacs_command_sets",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tacacs_protocol_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tenant_isolation_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tenant_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "tenant_resource_bindings",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "translation_policy_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "translation_policy_ownership",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "upstream_aaa_history",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vendor_identity_assignments",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vendor_identity_migrations",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vendor_mapping_certification_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vendor_observability",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vlan_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vlan_lifecycle_snapshots",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vlan_policy_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "vouchers",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "wimax_service_flow_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "wimax_service_flow_profiles",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "wireless_roaming_lifecycle_events",
+              "rows": 0
+            },
+            {
+              "schema": "public",
+              "name": "wireless_security_lifecycle_events",
+              "rows": 0
+            }
+          ],
+          "large_objects": 1,
+          "sequences": 166
+        }
+      },
+      "table_digests": {
+        "pgfixture.payload": {
+          "rows": 1,
+          "sha256": "dee5df2fb33e74755115b06a314802706433e3fc4aba09141e2b038560472ce2"
+        },
+        "public.access_vendor_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.acl_compiler_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.acl_policies": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.active_directory_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.active_directory_group_cache": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.active_directory_health_checks": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.address_policy_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.address_policy_ownership": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.admin_principals": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.admin_sessions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.admin_webauthn_challenges": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.admin_webauthn_credentials": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.admin_webauthn_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.ai_recommendations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.alerts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.api_tokens": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.aruba_family_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.audit_logs": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.bandwidth_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_address_lease_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_accounts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_bundles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_catalog_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_concurrency_policies": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_plans": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_commercial_subscriptions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_dhcp_security_bindings": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_dhcp_security_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_governance_cases": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_governance_self_service_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_l2tp_wholesale_bindings": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_l2tp_wholesale_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_qos_service_flow_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_qos_service_flows": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_quota_balance_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_quota_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_quota_rating_rules": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_quota_reset_policies": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_quota_wallets": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_self_service_requests": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_service_activation_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_service_activation_transactions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_subscriber_address_leases": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_subscriber_service_legs": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_subscriber_sessions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_subscriber_state_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_subscribers": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_topup_grants": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.broadband_vendor_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.certificate_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.certificate_lifecycle_inventory": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.cisco_family_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.cloud_controller_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.config_revisions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.config_staging": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.controller_estate_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.cwa_portal_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.database_backend_events": {
+          "rows": 1,
+          "sha256": "7e5abc59e828b05f9753d71ed9e6c02f973c57fcd3ef1742e31e9ab2540f5a44"
+        },
+        "public.device_certificates": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.device_inventory": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.dhcp_lease_history": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.docsis_policy_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.docsis_policy_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_fast_pwd_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_machine_user_correlations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_machine_user_session_state": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_method_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_sim_aka_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.eap_teap_chain_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.enforcement_drift_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.enforcement_transaction_steps": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.enforcement_transactions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.external_vendor_intake_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.fortinet_paloalto_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.guest_registrations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.ha_history": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.identity_source_cache": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.identity_source_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.identity_sources": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.integration_history": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.juniper_extreme_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.local_users": {
+          "rows": 1,
+          "sha256": "e74d67a8f56181bf67a4b3d37537312e0cd089f19409dbf3523886d6982e9b2d"
+        },
+        "public.long_tail_namespace_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mab_endpoints": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mab_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mfa_challenges": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mfa_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mfa_recovery_codes": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mfa_totp_secrets": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mikrotik_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_charging_correlation_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_charging_correlation_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_grouped_avp_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_grouped_avp_scopes": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_policy_control_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_policy_control_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_session_state_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.mobile_session_state_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.nas_client_capability_templates": {
+          "rows": 1,
+          "sha256": "7e169585f97308033c1ced2afca32dba2b150c643a5ca02650136a6d5d3fca2e"
+        },
+        "public.nas_client_enrollments": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.nas_client_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.nas_session_ownership": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.network_apply_history": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.nokia_alu_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.passpoint_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_engine_evaluations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_rules": {
+          "rows": 1,
+          "sha256": "0e3e2c1a5c815f301f65be5e4150ab0fb9380dd20129981ffd1941cf880e6451"
+        },
+        "public.policy_set_activation_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_set_approvals": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_set_simulations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_set_versions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.policy_simulation_analyses": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.portal_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.pppoe_access_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.ppsk_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.qos_scheduler_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radacct": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_charging_export_records": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_charging_exports": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_charging_records": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_ingest_spool": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_ingest_spool_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_ip_assignments": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_service_correlations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_spool": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_accounting_spool_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_clients": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_dac_handoff_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_dac_handoff_leases": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_fallback_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_outbound_dac_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_outbound_dac_queue": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_outbound_dac_queue_attempts": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_outbound_dac_requests": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_packet_hardening_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radius_sql_accounting_reconcile_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.radpostauth": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.rate_compiler_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.rf_planning_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.roles": {
+          "rows": 1,
+          "sha256": "7a995863801584f51d8a3cc06402af16318c7c46d3940562ae3b7f8d561bf2be"
+        },
+        "public.route_policy_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.route_policy_ownership": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.ruckus_icx_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.runtime_firewall_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.runtime_firewall_snapshots": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.runtime_qos_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.runtime_qos_snapshots": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.runtime_status": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.schema_version": {
+          "rows": 103,
+          "sha256": "79c7181a496137a2c11098f2b37f264bc41178dbf7276495d2731f1d35c9426f"
+        },
+        "public.sessions": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.subscriber_route_export_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.subscriber_route_export_snapshots": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.subscriber_service_accounting": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.subscriber_service_chains": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.subscriber_service_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.supplicant_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.supplicant_profile_deliveries": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.switching_vendor_pack_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tacacs_accounting_records": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tacacs_authorization_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tacacs_command_sets": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tacacs_protocol_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tenant_isolation_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tenant_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.tenant_resource_bindings": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.translation_policy_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.translation_policy_ownership": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.upstream_aaa_history": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vendor_identity_assignments": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vendor_identity_migrations": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vendor_mapping_certification_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vendor_observability": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vlan_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vlan_lifecycle_snapshots": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vlan_policy_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.vouchers": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.wimax_service_flow_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.wimax_service_flow_profiles": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.wireless_roaming_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "public.wireless_security_lifecycle_events": {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "seconds": 7.222395748999986,
+      "counts": {
+        "PASS": 36,
+        "FAIL": 0
+      }
+    }
+  },
+  "radius_accounting": {
+    "passed": 117,
+    "failed": 0
+  },
+  "legacy_and_sealed_cli": {
+    "recovery-cli": {
+      "PASS": 24,
+      "FAIL": 0,
+      "SKIPPED": 0
+    },
+    "legacy-backup-cli": {
+      "PASS": 37,
+      "FAIL": 0,
+      "SKIPPED": 0
+    }
+  },
+  "dependency_gate": {
+    "blockers": [
+      "4 dependency vulnerability findings violate policy"
+    ],
+    "feature_id": "NAS-0116",
+    "findings": [
+      {
+        "ecosystem": "Go",
+        "fixed_version": "",
+        "id": "GO-2026-6909",
+        "target": {
+          "CGO_ENABLED": "0",
+          "GOARCH": "amd64",
+          "GOOS": "linux"
+        },
+        "trace": [
+          {
+            "module": "github.com/crewjam/saml",
+            "version": "v0.5.1"
+          }
+        ]
+      },
+      {
+        "ecosystem": "Go",
+        "fixed_version": "",
+        "id": "GO-2026-6909",
+        "target": {
+          "CGO_ENABLED": "0",
+          "GOARCH": "amd64",
+          "GOOS": "linux"
+        },
+        "trace": [
+          {
+            "module": "github.com/crewjam/saml",
+            "package": "github.com/crewjam/saml",
+            "version": "v0.5.1"
+          }
+        ]
+      },
+      {
+        "ecosystem": "Go",
+        "fixed_version": "",
+        "id": "GO-2026-6909",
+        "target": {
+          "CGO_ENABLED": "0",
+          "GOARCH": "arm64",
+          "GOOS": "linux"
+        },
+        "trace": [
+          {
+            "module": "github.com/crewjam/saml",
+            "version": "v0.5.1"
+          }
+        ]
+      },
+      {
+        "ecosystem": "Go",
+        "fixed_version": "",
+        "id": "GO-2026-6909",
+        "target": {
+          "CGO_ENABLED": "0",
+          "GOARCH": "arm64",
+          "GOOS": "linux"
+        },
+        "trace": [
+          {
+            "module": "github.com/crewjam/saml",
+            "package": "github.com/crewjam/saml",
+            "version": "v0.5.1"
+          }
+        ]
+      }
+    ],
+    "schema_version": 1,
+    "signature_verified": false,
+    "status": "blocked"
+  },
+  "dependency_inventory": {
+    "go": 65,
+    "npm": 184
+  },
+  "source": {
+    "commit": "daab950d7990742613a037bc70d38375ae2f75d2",
+    "dirty": false,
+    "inputs": {
+      "go.mod": "51c40363553d40f093bb45155ce71b636057bc39f9ef3b08094054eec1a4d51d",
+      "go.sum": "f74e747c85e85c5c460750afd797347444ba7695d8952ce5069295709471ca21",
+      "go.work": "26babfe3edfae2633bd8596f5f4f1e6c52acd4d9b0c156722295b3837b82d5d5",
+      "go.work.sum": "062423b9681aeca2493afd2efdd975bfd327ab014b858093e17e3b5d0df53b4c",
+      "web/admin-ui/package-lock.json": "dc6df278e221575ae5c860c3b3acccd392cd973204ff65df36a09b8a542f547b",
+      "web/admin-ui/package.json": "b51096166fd9ba36db02522d8b589244688d3d1a6ff6e024dadc6da3a49e5632"
+    },
+    "tree_sha256": "82fdf6b3820aa7a611bcde57f8f8edd0703fed9330727759e70c818953908f18"
+  },
+  "arm64_build": {
+    "exit_code": 0,
+    "seconds": 256.37174540001433,
+    "scope": "Cross-compile only; not ARM hardware execution or release admission",
+    "binaries": [
+      {
+        "name": "aegis-admin",
+        "bytes": 30178280,
+        "sha256": "0236c28a5a998da12043a8244fdb8e9d0721eb6361d53d94761e84f0516518db"
+      },
+      {
+        "name": "aegis-admin-api",
+        "bytes": 49904484,
+        "sha256": "e7e664d311fec648db695f05e9a20f9afb7c47c815c3f49d43d3f4b7a0e20361"
+      },
+      {
+        "name": "aegis-ai-lite",
+        "bytes": 31808044,
+        "sha256": "e157c193f32f63a75fd55d62f332ebec80ebf00de8eb7944ba1086a33fff9885"
+      },
+      {
+        "name": "aegis-attribute-registry-gen",
+        "bytes": 3819848,
+        "sha256": "ab7c53841e64cbf93dc39120a6fd1e91d45845d2df0857cfd6e6aa660a13eed5"
+      },
+      {
+        "name": "aegis-gateway",
+        "bytes": 32763644,
+        "sha256": "9c4e199b9ceff46060ede416100380c3b97f2e0b9a06a060d42e54a7b030d73e"
+      },
+      {
+        "name": "aegis-policy",
+        "bytes": 31379820,
+        "sha256": "56e58239040f7ef3edba4582714b4fde3b004d945c27b73d744ea09b7c34a7e3"
+      },
+      {
+        "name": "aegis-portal",
+        "bytes": 34287713,
+        "sha256": "5aed44d2c651469be58d11a9303e030b3c80b40b441a4edb1d6591516aea9a2f"
+      },
+      {
+        "name": "aegis-radius",
+        "bytes": 33844944,
+        "sha256": "eec5b9ebe2f6d9c73696c7da254a0f96e79e5f3b04615b906c0faa5d3c7a197f"
+      },
+      {
+        "name": "aegis-session",
+        "bytes": 32755316,
+        "sha256": "2cc5f2e5b1152497efec16dc8bcefd8dc3cec882900fd9c7ed81b693ccf0e44c"
+      },
+      {
+        "name": "aegis-telemetry",
+        "bytes": 33190037,
+        "sha256": "1dd341493b40a38095c8e6220a375ac805c8343d70abe8dad1308619dfe3e74a"
+      }
+    ]
+  },
+  "trusted_signing": "SKIPPED; manual-main restriction and failed prerequisite gate",
+  "release_candidate_build": "SKIPPED after failed dependency gate; ordinary Go/frontend and separate ARM64 cross-build passed",
+  "release": "BLOCKED",
+  "nas0008": "Partial",
+  "nas0116": "Partial",
+  "roadmap": {
+    "Complete": 90,
+    "Partial": 21,
+    "Missing": 24
+  },
+  "old_reports_preserved": 190
+}
