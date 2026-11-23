@@ -2,6 +2,12 @@
 
 **Collector implementation/tests: PASS. Full package/image clearance: BLOCKED. NAS-0116: Partial.**
 
+Final update: regression CI and PostgreSQL passed on `e42e770c99021e5f4d8ea1ec18b935c426725a17`;
+the dependency security workflow remains FAIL / BLOCKED for GO-2026-6909.
+See [final validation](2026-11-23-snap-security-github-final.md) for compiler remediation,
+current full-suite counts and retained failed attempts. Preparation entries
+below describe their earlier observation point.
+
 Implemented mounted-snap evidence collection tied to the read-only squashfs mount,
 loop backing blob and independent digest. The native Syft/Grype path reads shipped
 snap package manifests. The Trivy path supports conventional package databases.

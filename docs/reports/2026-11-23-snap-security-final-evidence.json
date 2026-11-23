@@ -1,0 +1,2230 @@
+{
+  "scope": "Initial failed and final hosted logs/artifacts, current Windows regression, runtime static analysis and publication evidence; no fixture databases or active credentials",
+  "records": [
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifact-metadata.json",
+      "bytes": 957,
+      "sha256": "f9329a66dc75288a1dab887fefdcc5bfeafabcd22f64383a84d66fa1ae399b8e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifact-supply-chain-evidence.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifact-supply-chain-evidence.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifact-supply-chain-evidence.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/evidence.json",
+      "bytes": 3548,
+      "sha256": "bf5cf6324047d0c48a1ddc4d6b5001f819a7489b2c7e047f35dc270f323af306"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/gate.json",
+      "bytes": 2908,
+      "sha256": "6aa1fde34b0dcfaafeb4dfa0ad804c032d702224cdbaf2f0c6063054d7e77767"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/go-mod-verify.json",
+      "bytes": 21,
+      "sha256": "b4537ed75f533f993f371954de47e42a793b8e5b0587577de7e27fb3e50696bd"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/go-mod-verify.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/go-sbom.json",
+      "bytes": 57433,
+      "sha256": "a34b7e105391f0ae35397b353712b60fa3079ceb80767b67953542e8e147b8a3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/go-sbom.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/go-vulnerabilities-arm64.json",
+      "bytes": 742493,
+      "sha256": "0e9a636742acbd28bd93e8a9ef659a728529279949377c4d92f7414a48550d08"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/go-vulnerabilities-arm64.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/go-vulnerabilities.json",
+      "bytes": 742493,
+      "sha256": "1482b04f740be5ce953f45abb9f8afcf4b96670be850a7f76f200b3abb9bff1a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/go-vulnerabilities.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/npm-sbom.json",
+      "bytes": 196364,
+      "sha256": "ba3d5115cd4ad0968fa869e610e0878a1b91bc5235ad4c291cfcd178aa9e81ad"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/npm-sbom.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/npm-vulnerabilities.json",
+      "bytes": 364,
+      "sha256": "aafe24e4e7e1056107a69edf1ebfe4945e27d6b395d74b490594a94ad0c5140a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/artifacts/supply-chain-evidence/security/npm-vulnerabilities.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/logs.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/logs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091343/logs.stdout",
+      "bytes": 103965,
+      "sha256": "8977e50d7bf599f1ed733917931c493d76c5a336599e3645318982b1c21348c7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifact-metadata.json",
+      "bytes": 952,
+      "sha256": "a4cd3056484e1e7f5967f79863c1cf339360dafc660b97499fbabff442ca8fa2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifact-regression-linux.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifact-regression-linux.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifact-regression-linux.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/backup-default-selected-config.stderr",
+      "bytes": 100,
+      "sha256": "12d3dd8810884747cc9cc494f87a7ea918d01d8b9acb2cd2fe5e83f879813320"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/backup-default-selected-config.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-backup-overwrite.stderr",
+      "bytes": 433,
+      "sha256": "06626c7c661a8fbe29781d3a261cc562cc9d2e14ba0aa2d7449e5009e1cff261"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-backup-overwrite.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-database-path-change.stderr",
+      "bytes": 353,
+      "sha256": "c004183777e8e8a777a2f311d65fd5cc576a4ae6e9c03be9595a296837f41f42"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-database-path-change.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-incomplete-manifest.stderr",
+      "bytes": 369,
+      "sha256": "03a086d12086621244aea960b64e26f8b346f5ff65768c0f4877764d7c199f51"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-incomplete-manifest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-invalid-database.stderr",
+      "bytes": 349,
+      "sha256": "f1217c8865047f56bbb9d63b79d67237e09e22e4fe1adf0da1ce6cf01ae03061"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-invalid-database.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-live-wal-restore.stderr",
+      "bytes": 429,
+      "sha256": "e102952a9a45b038bb719137796de878d1db606b1083840ab40e0fa538622b5b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-live-wal-restore.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-postgres-backup.stderr",
+      "bytes": 403,
+      "sha256": "9c6f3681cae3c7a077dfd96a3a596af18068360c5cb0ae2ca5ce375a96d8ccc5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-postgres-backup.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-postgres-restore.stderr",
+      "bytes": 405,
+      "sha256": "04ba5cd537d6b7ddbb44277545d2a230c4241dba2943e0e79532af44b72ba58d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-postgres-restore.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-user-declined-restore.stderr",
+      "bytes": 331,
+      "sha256": "207f69570e445187379e2f5c60d2771872e66de8da9ab21b62881cc3bac38dad"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/reject-user-declined-restore.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/restore-offline-fixture.stderr",
+      "bytes": 218,
+      "sha256": "913e876ad6ab7dee88614abbcbdbd276032e070e97f1222bbfbb2048a1b1f443"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/restore-offline-fixture.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/result.json",
+      "bytes": 4334,
+      "sha256": "0efa0356a1845513156944094fdd2135e225c5804553bf5152385934ddd87287"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/validate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/legacy-backup-cli/validate.stdout",
+      "bytes": 24,
+      "sha256": "5970107f973f809227a732b9e0fe537ad1c511761785b6547b8f92ede490e64e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/create-snapshot.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/create-snapshot.stdout",
+      "bytes": 360,
+      "sha256": "c9a25562f28ac68ff9221665082fc17c4c4a8f9d1b284d3dd4dd51734866503c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/extract-snapshot.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/extract-snapshot.stdout",
+      "bytes": 1579,
+      "sha256": "3696c5dd6175e0a0aeab72541c352f675a9d19c787f030be6cd4056d372cff71"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/migrate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/migrate.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-extraction-overwrite.stderr",
+      "bytes": 910,
+      "sha256": "e34dbac21449c7707e46f33c8472972a37a4f4177794b6a5d5fd1b1a4aac6585"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-extraction-overwrite.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-overwrite.stderr",
+      "bytes": 560,
+      "sha256": "5397d27a54bb6a282de85b0aa2c29b6993c8afb5f796456d08853473995138ab"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-overwrite.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-tampered.stderr",
+      "bytes": 712,
+      "sha256": "5ca769a324c20254b8c23219bbec99af1b3aceb72e349977625290d9491c3ecc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-tampered.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-wrong-context.stderr",
+      "bytes": 712,
+      "sha256": "5ca769a324c20254b8c23219bbec99af1b3aceb72e349977625290d9491c3ecc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-wrong-context.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-wrong-digest.stderr",
+      "bytes": 754,
+      "sha256": "86cba86fc3b2975c4ec617b2a0c738f4600463a259cd658fce2c8215a86e5826"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-wrong-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-wrong-key.stderr",
+      "bytes": 712,
+      "sha256": "5ca769a324c20254b8c23219bbec99af1b3aceb72e349977625290d9491c3ecc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/reject-wrong-key.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/result.json",
+      "bytes": 3408,
+      "sha256": "2bde850734dbf6955d29487b7399320ba56697265b7452b88e0591b82b374dda"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/validate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/recovery-cli/validate.stdout",
+      "bytes": 24,
+      "sha256": "5970107f973f809227a732b9e0fe537ad1c511761785b6547b8f92ede490e64e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/regression/go.jsonl",
+      "bytes": 1372063,
+      "sha256": "4bb682bfbae4937ede2f78ad7047c98fdad744366c9eb1c0d16bc32fd0eced75"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/artifacts/regression-linux/regression/python.log",
+      "bytes": 23235,
+      "sha256": "58a35a0137e9111a17d83a0a6dc16e2e980c17f535e1bf517e5c4a8e2ae98b62"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/logs.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/logs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091405/logs.stdout",
+      "bytes": 1904362,
+      "sha256": "f5c4c7ee68afb62c0b1e5452d6e61d73956a1e71c5dd46ea95f7df5efba12ccf"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifact-metadata.json",
+      "bytes": 2773,
+      "sha256": "d84fd8c2e7acb9e10bcdd6f9266d95991caabdab00b3d499a05e0e22955e7ec5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifact-postgres-runtime-14.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifact-postgres-runtime-14.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifact-postgres-runtime-14.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifact-postgres-runtime-18.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifact-postgres-runtime-18.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifact-postgres-runtime-18.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifact-radius-postgresql-accounting.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifact-radius-postgresql-accounting.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifact-radius-postgresql-accounting.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/convert-private-schema.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/convert-private-schema.stdout",
+      "bytes": 52709,
+      "sha256": "2cb909d282fd37fe73b747065306a432177a8ce1f6cc30b50082520e37056378"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/migrate-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/migrate-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/reject-existing-schema.stderr",
+      "bytes": 692,
+      "sha256": "cc9236c5e62ce4c02d3ff0ae4f4241045c5d591be778f709a264987f7dd17a98"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/reject-existing-schema.stdout",
+      "bytes": 454,
+      "sha256": "385444d65e4b216b09094aac89a8bb3a8b0dcdfd885e93752c6e5a89e70cf479"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/reject-implicit-precision-loss.stderr",
+      "bytes": 760,
+      "sha256": "25e3b4b5168bb75b8b0e2a66fed1ea97f92619758f10a6f9d83cb49de7d5cf49"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/reject-implicit-precision-loss.stdout",
+      "bytes": 4082,
+      "sha256": "02cca0a6e959141985114afa9edda540bf233028fad9d2c7f92cccdfd0fe94e3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/reject-public-schema.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/reject-public-schema.stdout",
+      "bytes": 351,
+      "sha256": "ea8b5d91dda60ef52b6946ce7195c2d01e743dd128cb9af0cbb79e038c55f016"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/reject-sqlite-target.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/reject-sqlite-target.stdout",
+      "bytes": 392,
+      "sha256": "1c3e85ef7ac50d08f786b9e1fc8bd47a6d056d3604c6e1c37a1f7396bb5be2ee"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/database-conversion/result.json",
+      "bytes": 57112,
+      "sha256": "aaaacc1422564bb8e81dd260434fffd5b66c588c1abb862ccf199a5d5b831d62"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-14/postgres/results.jsonl",
+      "bytes": 184298,
+      "sha256": "971c2970846765101b709f2b4bad21a230de755bdee3becaa8bf1c2d25eed434"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/convert-private-schema.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/convert-private-schema.stdout",
+      "bytes": 52709,
+      "sha256": "b0237768d7b256a77b01a67ae13a6cce6018771ea3a9d58a4ea8e61a133d00a8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/migrate-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/migrate-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/reject-existing-schema.stderr",
+      "bytes": 692,
+      "sha256": "cc9236c5e62ce4c02d3ff0ae4f4241045c5d591be778f709a264987f7dd17a98"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/reject-existing-schema.stdout",
+      "bytes": 454,
+      "sha256": "bf290eec155b86a7cc7199d7ffb1ab6973085690d4c1b438644915f5d7fc721b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/reject-implicit-precision-loss.stderr",
+      "bytes": 760,
+      "sha256": "25e3b4b5168bb75b8b0e2a66fed1ea97f92619758f10a6f9d83cb49de7d5cf49"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/reject-implicit-precision-loss.stdout",
+      "bytes": 4082,
+      "sha256": "6ee6c7fc997495e1ad0f2ba37e7d67bfdb1c1b91133e20e14bb4cbb19d910789"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/reject-public-schema.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/reject-public-schema.stdout",
+      "bytes": 351,
+      "sha256": "ea8b5d91dda60ef52b6946ce7195c2d01e743dd128cb9af0cbb79e038c55f016"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/reject-sqlite-target.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/reject-sqlite-target.stdout",
+      "bytes": 392,
+      "sha256": "11606dfb096eb1eb0f967699ce03ac779059ceca70577826d8f1b542c697ec48"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/database-conversion/result.json",
+      "bytes": 57104,
+      "sha256": "d0740007fdb0d79fde43e265aebbe36be657b308bebe09f2cfdb2dc787bfc949"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/postgres-runtime-18/postgres/results.jsonl",
+      "bytes": 184320,
+      "sha256": "796076a74e86cec6884ec88fb1e600618d5b68ab12bf14abbd6c922fabd33c83"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/accounting-off-reconcile.log",
+      "bytes": 361,
+      "sha256": "f3fe8aca55c912ac6d9a8fb3e716e9a94d339daebd2658f7f78951da18fdaae3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/accounting-off.log",
+      "bytes": 482,
+      "sha256": "fa593b27044d53f0f2c6e2d1d5810fa5ef6024543522bc228c3f5b7ee49c8b33"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/accounting-on-reconcile.log",
+      "bytes": 361,
+      "sha256": "493924f2e53165d42d10f02fcf9c90057d327b8349e17eaac6541453c00da47b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/accounting-on.log",
+      "bytes": 477,
+      "sha256": "2b92f03c76bd37ab77c0d9370ffcc5f8b7c58fadb829298b4e9cfe84e79c84f8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/class-namespace-read.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/class-namespace-reconcile.log",
+      "bytes": 361,
+      "sha256": "7b8ea263ba1b5e27d85235dc17d2dbbb7f2a8fcd0f84f17d4a52124f297332ac"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/class-session-first-nas.log",
+      "bytes": 595,
+      "sha256": "3043eee4aa65770db720610e9ddfab8d7541a8cd5abbffe6b3e227903798e298"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/class-session-second-nas.log",
+      "bytes": 597,
+      "sha256": "b33159212e7994f0e7de189adb3a0d6a8e5cfda5a98f008a41b627b27a16be03"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/database-outage-reject.log",
+      "bytes": 345,
+      "sha256": "93634f465e856335517f21290870ed25884ef4882191424df194737bbb3c797a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/database-reconnected.log",
+      "bytes": 328,
+      "sha256": "2d3bb9b2088001a4c7c58a42d34b6751e2d956350bd7349d3da74dfef70cc66e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/duplicate-interim.log",
+      "bytes": 518,
+      "sha256": "63372c2e493562a7972dcaa2afd9d18004afe76cf5d5ee0d255724eac8e6d9a6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/duplicate-reconcile.log",
+      "bytes": 361,
+      "sha256": "6f2b9377f86f240c0d49edb6483a69de3dce415561db9f101aefbd796e5a3ff5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/duplicate-stop.log",
+      "bytes": 546,
+      "sha256": "c4a5366aa70413d3218bb296616f7280f6b80822f5fde1f3736aaac03c6874aa"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/escaped-username.log",
+      "bytes": 536,
+      "sha256": "da8fa6d7ffb06301822285cc8afe82fd32613d941f093f35ed2002f988c5cba0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/escaping-after-off.log",
+      "bytes": 2045,
+      "sha256": "6d574fbfbbecf2e9057395fa9debf4f218d82a16a1d0420e4ad2d17065739dbc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/escaping-snapshot.log",
+      "bytes": 1798,
+      "sha256": "4404b9da94cca627cec853ff977f3e9431a6f8289c59cf0db588542810efcf9e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/fixture-role.log",
+      "bytes": 16,
+      "sha256": "311e3b961e20b7bd42c4ea9130cf1abf6d604d467ec8bd942bc863b33f8489c6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/future-after-on.log",
+      "bytes": 2023,
+      "sha256": "237faf37c7629d441aa9f3646a6476d2849fec78e7a524c67911d6c1f2ed3765"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/future-session-read.log",
+      "bytes": 1990,
+      "sha256": "441f78d6dce549ab67be4cf74d70c512f65365f8d0a4cf2a09b53130a855bfd2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/future-session.log",
+      "bytes": 509,
+      "sha256": "c0d6c510c2b7671f216a68f699d4a20a5580f8044a932d78223464bba30e9bab"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/initdb.log",
+      "bytes": 875,
+      "sha256": "160609ea8be3437564cc79a342606d8b3a401c76a79973afbc2f20361a9ab186"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/interim-packet.log",
+      "bytes": 518,
+      "sha256": "0bf3997266550df2ef714b581bcb9138c18c90eb001ec718642f4c77695d5d01"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/interim-reconcile.log",
+      "bytes": 361,
+      "sha256": "13ec7a8a8fb5fad6e845848a4878c85735d9eb93f0ccb7dbe9adf9e295c3e48a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/interim-session-read.log",
+      "bytes": 786,
+      "sha256": "61ba1340f9d98d795563c3baa03623b0131470096183dcc4a33a844ddd64a1c7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/interim-without-start.log",
+      "bytes": 520,
+      "sha256": "2c37fc443203f68ef95c15aa468607c7cedca65e8bd2704703f2090efc9bc669"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/ipv6-assignment.log",
+      "bytes": 624,
+      "sha256": "2c356579a285b21104844ed1f797ef3552b83515008604d02a9ac6451b4ea452"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/ipv6-read.log",
+      "bytes": 2028,
+      "sha256": "6d859dc95a57c18eca804d4a9de025f4d9011e7112ab072e09b0d27b01e57493"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/ipv6-reconcile.log",
+      "bytes": 361,
+      "sha256": "e5534766d01061891002a9eb617ac75154e3e2fa0b04f9b971607428e103281c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/late-interim-after-stop.log",
+      "bytes": 518,
+      "sha256": "b71d05b1927bcf08c950481c05c02780f97ef0fb758a8aca96c51e8159ef78ad"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/late-start-after-stop.log",
+      "bytes": 504,
+      "sha256": "fc9ef0795d25eabb5263adc29f02c12a6339c2480faf6f87272f8c24e4969c07"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/ledger-after-duplicate.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/ledger-after-terminal-duplicates.log",
+      "bytes": 2,
+      "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/ledger-before-duplicate.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/ledger-before-terminal-duplicates.log",
+      "bytes": 2,
+      "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/missing-all-reconcile.log",
+      "bytes": 361,
+      "sha256": "0b657ddc6f639b88c87aaa955c0709477204d6e6c0117e0a963f73f5e025995f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/missing-all-session.log",
+      "bytes": 807,
+      "sha256": "bd2eced69abe8df6ca1da7635f0cfdc1bfae4bd6455a7961db404d9793f9ac89"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/missing-session-dropped.log",
+      "bytes": 430,
+      "sha256": "e8442d2d0d9a3f83e7ebd99eca965c47f5b3488b10d30920774908296b4ca47a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/missing-status-dropped.log",
+      "bytes": 442,
+      "sha256": "00d1487aefb549d28239eb116e96c3980457a5556ceae7269b1dee77fe0ce39a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/namespace-read.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/namespace-reconcile.log",
+      "bytes": 361,
+      "sha256": "80fb83c25cecf64c917773920139e58ece32a8671f26af7fc2b6121b6ec12d9f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/nas-off-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/older-stop-after-interim.log",
+      "bytes": 509,
+      "sha256": "0d5698f501448dcecda1ce7f1f23ced9c3730240948d87bb8a0c7e33e2d84ac0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/older-stop-reconcile.log",
+      "bytes": 361,
+      "sha256": "e6448612268b3a8d6f10a70f42eb6411ffe2ed531e936ab1657378ae94a7035c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/older-stop-snapshot.log",
+      "bytes": 2029,
+      "sha256": "de3247ba61628fd4187438e57fbe687a8185ac2041d2d35be3e5c375f8dd7ae7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/outage-not-acknowledged.log",
+      "bytes": 468,
+      "sha256": "dfdd38eebbaface8aa14e0a7236da9e9a97620017c2a82d3ee32615258658ed6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/outage-retry-persisted.log",
+      "bytes": 509,
+      "sha256": "caea158c24ca8dc9e60905a4778ec8c845d452d1941132171ef2534f0922cec7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/outage-retry-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/outage-retry-reconciled.log",
+      "bytes": 360,
+      "sha256": "b3c9fd56803869419e6898fde82b250b8d55bc8260e4e13672605bd50dca7dda"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/postauth-accept-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/postauth-password-read.log",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/postauth-reject-packet.log",
+      "bytes": 385,
+      "sha256": "1ceeb717c7773861201c51d23037fa9b3d6354ce099cb8908f1f53de61379766"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/postauth-reject-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/postgres-outage.log",
+      "bytes": 56,
+      "sha256": "ca19178a35ab4153b75b494963b66ce8243e1b94c173107c87b44d09db23652d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/postgres-recovery.log",
+      "bytes": 52,
+      "sha256": "66afd0411ccc09366e99fdd99b85f21899c8d2d064f5835126859618802153ad"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/postgres-reload-auth.log",
+      "bytes": 16,
+      "sha256": "c18211c156be97e3dbe9f09b7913b878f268dba8641bfe42e6656f1ba40bee5d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/postgres-start.log",
+      "bytes": 52,
+      "sha256": "66afd0411ccc09366e99fdd99b85f21899c8d2d064f5835126859618802153ad"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/postgres-stop.log",
+      "bytes": 56,
+      "sha256": "ca19178a35ab4153b75b494963b66ce8243e1b94c173107c87b44d09db23652d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/postgres.log",
+      "bytes": 2435,
+      "sha256": "eaba72ee2737b3f6db7450ef0086753aa617233d4a314a9f4bf93f2fe32b5415"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/radius-valid.log",
+      "bytes": 398061,
+      "sha256": "5967e9e95e142940565dd1b11550b1c30e0d8ae3f60aaa6f6977505487f78224"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/radius-wrong-host.log",
+      "bytes": 25558,
+      "sha256": "cb04591fff043a66a4a0fbe6e8d6b9d248039014199a90d921cfd828e7b2b0d1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/radius-wrong-root.log",
+      "bytes": 25667,
+      "sha256": "040dbd6fa36b25ced72afa31e11fea1fa298cabf2100ebff5ba686f8b241dbbe"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/reordered-interim.log",
+      "bytes": 515,
+      "sha256": "b63c7bd8bb642dceb7eebc0849d77f34c718a2fec1b9bebe5cef6fc5477f9112"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/reordered-snapshot.log",
+      "bytes": 2009,
+      "sha256": "9400e6c8530068ce17a9d42c5f56b514570c4ab630bef1f4a3c986d8101a5425"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/result.json",
+      "bytes": 14906,
+      "sha256": "2f23e76a2406863ddeb100ae77875d44e20cd3c63fbd572e11cbffb7d979251c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/role-privilege-read.log",
+      "bytes": 5,
+      "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/same-session-first-nas.log",
+      "bytes": 509,
+      "sha256": "21abf5f24007ca9f53cc140e9d0d26a8486910c7cf04ab98c0cfa95189c51fd3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/same-session-second-nas.log",
+      "bytes": 509,
+      "sha256": "0d9f9bea07360ed8bdd24c5f5f9ec2948fd09e0eff321cd642477861d2907730"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/server-certificate.log",
+      "bytes": 978,
+      "sha256": "59bc1faaff6bfd3e489105095974bb4d9554890ed385b9330da576f4c3232280"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/start-packet.log",
+      "bytes": 534,
+      "sha256": "43240d5f86e9c82ce848256d0001f6445f9acf3b43914700b3cd9e97c3b70658"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/start-reconcile.log",
+      "bytes": 361,
+      "sha256": "f17890920dd3607653f11be513b456fcbac108a11cec8610780042e17cad87f2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/start-session-read.log",
+      "bytes": 774,
+      "sha256": "943308b79d5ba2622ba0f0f39ac18d057fb4cc61857060ba444e9e46080ab6c0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/start-snapshot.log",
+      "bytes": 1988,
+      "sha256": "4fc0b256ffc82b3c129faff62a13ced23edca8ed2a6a10ce6b87a069c0847080"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/stop-packet.log",
+      "bytes": 546,
+      "sha256": "335882a44bb4c705c2f101a88c23851d2d17f2d591bb8380fd27ef2bca21cec5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/stop-reconcile.log",
+      "bytes": 361,
+      "sha256": "86ded0a52b2f6ccad621cf88e296180d37770ea8c6c8908dbac0cec1f5bbfed9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/stop-session-read.log",
+      "bytes": 820,
+      "sha256": "a03066452e7b2c435b290c19c8b0a424138d3ed922f44827a275532bbb93b452"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/stop-without-start.log",
+      "bytes": 507,
+      "sha256": "17981e46fa50066bfd220e119716e821062d8505e5cad9707979c3474be288b6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/terminal-duplicates-reconcile.log",
+      "bytes": 361,
+      "sha256": "6d4b5c5c7c1f6a898b5155878e890ae4c64ff4afbe85eb00ca0c92bd0ccb31b6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/terminal-snapshot.log",
+      "bytes": 2043,
+      "sha256": "1c07d6f83a67a996b59f2089d75bb05885fac536fa57050f61a155adc567c750"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/timestamp-fallback-read.log",
+      "bytes": 11,
+      "sha256": "cc1b50ab1c1fefbc90c4400a95c0c9cbe633a8b6b61bed92cb542bdd1fd271be"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/timestamp-fallback.log",
+      "bytes": 488,
+      "sha256": "41c84f3493bb3e5d6ae96e04b45746098ebfb0423a2908ec5c06358ed50d4854"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/unsigned-maximum.log",
+      "bytes": 537,
+      "sha256": "e5246aad0eab2154e61fa04276e998db8007c0d13879e4375c3d24c25d06ba87"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/unsigned-reconcile.log",
+      "bytes": 361,
+      "sha256": "07938b88a999c3ad745ce26d74706d10fa6f263e98e569d33e85750b4c19a0ae"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/unsigned-session.log",
+      "bytes": 837,
+      "sha256": "a299da92de287147f2a558858576e93d4ba07b061338306c66f0bd5f1f278ebb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/unsigned-snapshot.log",
+      "bytes": 2091,
+      "sha256": "a8b6cdf2d4b610526cfd318c70ba5eb4ba727ba9deea6b60ab1c23ea304daed9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/unsupported-status-dropped.log",
+      "bytes": 429,
+      "sha256": "534409a83a118c052e0411859a081617ed2674af72ad61f082910c2d9ce82285"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/untrusted-certificate.log",
+      "bytes": 3106,
+      "sha256": "e5f2a4d663074fbb0f9bf0bbe32b65eebb488732c8bb6956f62436e91a1aa8bf"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/valid-generate.log",
+      "bytes": 105,
+      "sha256": "f9923613ac63dc57486f34dc0b486af6d4fba3a0be6132a5b3aca4c184d8c7ef"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/valid-tls-packet.log",
+      "bytes": 332,
+      "sha256": "91fa86ac670b5b2514bdf57316c06ad56ea68e794c0a754f15db0977f3232629"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/wrong-host-generate.log",
+      "bytes": 105,
+      "sha256": "920402d32fe17d4b0169f0c2d5569ce34762967e63dff370fb2babcf37fed35e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/artifacts/radius-postgresql-accounting/wrong-root-generate.log",
+      "bytes": 105,
+      "sha256": "920402d32fe17d4b0169f0c2d5569ce34762967e63dff370fb2babcf37fed35e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/logs.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/logs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45151091409/logs.stdout",
+      "bytes": 839234,
+      "sha256": "763bbe7b5b577e538ceebe12214c66167e0850868e21f7605b8ecda28f3f811d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifact-browser-regression.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifact-browser-regression.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifact-browser-regression.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifact-metadata.json",
+      "bytes": 1855,
+      "sha256": "96c8c06d096acd450e97ad1029a2996d6552b3743020e7337adc71688ff15a4e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifact-regression-linux.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifact-regression-linux.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifact-regression-linux.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/browser-regression/results.json",
+      "bytes": 50844,
+      "sha256": "34e01a080e8f4777dbc339e0a11cdc0a081d0ce22440a3686eda1b27f654aee9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/backup-default-selected-config.stderr",
+      "bytes": 100,
+      "sha256": "12d3dd8810884747cc9cc494f87a7ea918d01d8b9acb2cd2fe5e83f879813320"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/backup-default-selected-config.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-backup-overwrite.stderr",
+      "bytes": 433,
+      "sha256": "06626c7c661a8fbe29781d3a261cc562cc9d2e14ba0aa2d7449e5009e1cff261"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-backup-overwrite.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-database-path-change.stderr",
+      "bytes": 353,
+      "sha256": "c004183777e8e8a777a2f311d65fd5cc576a4ae6e9c03be9595a296837f41f42"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-database-path-change.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-incomplete-manifest.stderr",
+      "bytes": 369,
+      "sha256": "03a086d12086621244aea960b64e26f8b346f5ff65768c0f4877764d7c199f51"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-incomplete-manifest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-invalid-database.stderr",
+      "bytes": 349,
+      "sha256": "f1217c8865047f56bbb9d63b79d67237e09e22e4fe1adf0da1ce6cf01ae03061"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-invalid-database.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-live-wal-restore.stderr",
+      "bytes": 429,
+      "sha256": "e102952a9a45b038bb719137796de878d1db606b1083840ab40e0fa538622b5b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-live-wal-restore.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-postgres-backup.stderr",
+      "bytes": 403,
+      "sha256": "9c6f3681cae3c7a077dfd96a3a596af18068360c5cb0ae2ca5ce375a96d8ccc5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-postgres-backup.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-postgres-restore.stderr",
+      "bytes": 405,
+      "sha256": "04ba5cd537d6b7ddbb44277545d2a230c4241dba2943e0e79532af44b72ba58d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-postgres-restore.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-user-declined-restore.stderr",
+      "bytes": 331,
+      "sha256": "207f69570e445187379e2f5c60d2771872e66de8da9ab21b62881cc3bac38dad"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/reject-user-declined-restore.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/restore-offline-fixture.stderr",
+      "bytes": 218,
+      "sha256": "913e876ad6ab7dee88614abbcbdbd276032e070e97f1222bbfbb2048a1b1f443"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/restore-offline-fixture.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/result.json",
+      "bytes": 4336,
+      "sha256": "e285bd61038254e20462fe5e24bdbf929908ad669c9904cdf0efbd553a9a8701"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/validate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/legacy-backup-cli/validate.stdout",
+      "bytes": 24,
+      "sha256": "5970107f973f809227a732b9e0fe537ad1c511761785b6547b8f92ede490e64e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/create-snapshot.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/create-snapshot.stdout",
+      "bytes": 360,
+      "sha256": "e67eb846d856480300dbd3757fe91d747e0e709cb61ac2372ca8b7a505297258"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/extract-snapshot.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/extract-snapshot.stdout",
+      "bytes": 1579,
+      "sha256": "8282684667da6f8964408897f482d17f12238f694e7f6c8649f7db50c6365ceb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/migrate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/migrate.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-extraction-overwrite.stderr",
+      "bytes": 910,
+      "sha256": "e34dbac21449c7707e46f33c8472972a37a4f4177794b6a5d5fd1b1a4aac6585"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-extraction-overwrite.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-overwrite.stderr",
+      "bytes": 560,
+      "sha256": "5397d27a54bb6a282de85b0aa2c29b6993c8afb5f796456d08853473995138ab"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-overwrite.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-tampered.stderr",
+      "bytes": 712,
+      "sha256": "5ca769a324c20254b8c23219bbec99af1b3aceb72e349977625290d9491c3ecc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-tampered.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-wrong-context.stderr",
+      "bytes": 712,
+      "sha256": "5ca769a324c20254b8c23219bbec99af1b3aceb72e349977625290d9491c3ecc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-wrong-context.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-wrong-digest.stderr",
+      "bytes": 754,
+      "sha256": "86cba86fc3b2975c4ec617b2a0c738f4600463a259cd658fce2c8215a86e5826"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-wrong-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-wrong-key.stderr",
+      "bytes": 712,
+      "sha256": "5ca769a324c20254b8c23219bbec99af1b3aceb72e349977625290d9491c3ecc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/reject-wrong-key.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/result.json",
+      "bytes": 3407,
+      "sha256": "9ed683ac24fa50ce3b7039218ab8dcd7eaef34eb0ca94e12d8216f71b2ba5c38"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/validate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/recovery-cli/validate.stdout",
+      "bytes": 24,
+      "sha256": "5970107f973f809227a732b9e0fe537ad1c511761785b6547b8f92ede490e64e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/regression/go.jsonl",
+      "bytes": 1372117,
+      "sha256": "e9551cb6b8911135fae1b6f7ca2797dffff2f287e0a8e0a1ec6c45aa009b3cb4"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/artifacts/regression-linux/regression/python.log",
+      "bytes": 23235,
+      "sha256": "d94f27a4d2b5dc302b4668134a52443b02aa2cef2d920f6d9e40d121d6237364"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/logs.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/logs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083553/logs.stdout",
+      "bytes": 1954825,
+      "sha256": "1bc61b21e4251342c75fe32033ea5e4df7b92a8319781ff2e817456ae4381834"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifact-metadata.json",
+      "bytes": 2773,
+      "sha256": "e0a5db852b3990e330861ae86b6640a56b20f34424270c8ff606bfbf1652bc00"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifact-postgres-runtime-14.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifact-postgres-runtime-14.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifact-postgres-runtime-14.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifact-postgres-runtime-18.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifact-postgres-runtime-18.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifact-postgres-runtime-18.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifact-radius-postgresql-accounting.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifact-radius-postgresql-accounting.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifact-radius-postgresql-accounting.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/convert-private-schema.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/convert-private-schema.stdout",
+      "bytes": 52709,
+      "sha256": "7eb259fe01a08592926b30d2089494798ecc4a7e04b4d0c9c296640b1949c06c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/migrate-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/migrate-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/reject-existing-schema.stderr",
+      "bytes": 692,
+      "sha256": "cc9236c5e62ce4c02d3ff0ae4f4241045c5d591be778f709a264987f7dd17a98"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/reject-existing-schema.stdout",
+      "bytes": 454,
+      "sha256": "3f1764158c8c9c60572285239dbfa05a0f3882ebd3c457fa82697e3ff8c31335"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/reject-implicit-precision-loss.stderr",
+      "bytes": 760,
+      "sha256": "25e3b4b5168bb75b8b0e2a66fed1ea97f92619758f10a6f9d83cb49de7d5cf49"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/reject-implicit-precision-loss.stdout",
+      "bytes": 4082,
+      "sha256": "fd67c4eb44f38b8874a7bc761dc9e1e00c922f04f4ba31dc07bee10ab1e97f87"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/reject-public-schema.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/reject-public-schema.stdout",
+      "bytes": 351,
+      "sha256": "ea8b5d91dda60ef52b6946ce7195c2d01e743dd128cb9af0cbb79e038c55f016"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/reject-sqlite-target.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/reject-sqlite-target.stdout",
+      "bytes": 392,
+      "sha256": "5fdf934b0990756df8cf618d2da0096e4612bd6c919968cae8aa458b06ec83d9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/database-conversion/result.json",
+      "bytes": 57111,
+      "sha256": "7bdbe608b81efc39a30b40dafb9d3d81ca1f7c2c3508ab16204987a059aeda13"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-14/postgres/results.jsonl",
+      "bytes": 184336,
+      "sha256": "b08f467f2296c1c7300df83c8e7aa4d678944d177cf33593e2f235977ba6b43c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/convert-private-schema.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/convert-private-schema.stdout",
+      "bytes": 52709,
+      "sha256": "5f90c7c532296572dd3d2830bc59f5a4cd58ecbc1cbbfecf9a1d2ec78e381cfc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/migrate-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/migrate-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/reject-existing-schema.stderr",
+      "bytes": 692,
+      "sha256": "cc9236c5e62ce4c02d3ff0ae4f4241045c5d591be778f709a264987f7dd17a98"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/reject-existing-schema.stdout",
+      "bytes": 454,
+      "sha256": "d5c69e17c485799b63676a759b9605ee07fd2445bb4baa48ba610e95c71cb6bc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/reject-implicit-precision-loss.stderr",
+      "bytes": 760,
+      "sha256": "25e3b4b5168bb75b8b0e2a66fed1ea97f92619758f10a6f9d83cb49de7d5cf49"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/reject-implicit-precision-loss.stdout",
+      "bytes": 4082,
+      "sha256": "a75167d9c5c29ff67dd0364bc9046e419d1fafe498bc7b887da962460f32906d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/reject-public-schema.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/reject-public-schema.stdout",
+      "bytes": 351,
+      "sha256": "ea8b5d91dda60ef52b6946ce7195c2d01e743dd128cb9af0cbb79e038c55f016"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/reject-sqlite-target.stderr",
+      "bytes": 766,
+      "sha256": "9640be009126f2b0e064c83c5aa24ac235f1f677947a51404e02199c8bd561c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/reject-sqlite-target.stdout",
+      "bytes": 392,
+      "sha256": "ae0bc29880b00dc7139a0bbc58148b2d01091c4c87db852aad4338793ad22031"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/database-conversion/result.json",
+      "bytes": 57111,
+      "sha256": "eb2feb9aa58d87caecb2a1b7f2e5957b224dfe368bc7492465825158124b1f91"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/postgres-runtime-18/postgres/results.jsonl",
+      "bytes": 184307,
+      "sha256": "18eac70703d531916eaf91085864cad9793baa57f5c3327ffb13a7796bd0edee"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/accounting-off-reconcile.log",
+      "bytes": 361,
+      "sha256": "4f567da86a1cb771f7d53b62a11db5ec2eea1dd2ea0c83266ea0b38198a25c98"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/accounting-off.log",
+      "bytes": 480,
+      "sha256": "d659e08324e348f424766f96405c41e57215f5b736dfb37e9e0b131f4ade4c29"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/accounting-on-reconcile.log",
+      "bytes": 361,
+      "sha256": "2b129d88bbf7dd67cb8bd9989429b472ab57f89dbe8421a01b26cb6c10f320ab"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/accounting-on.log",
+      "bytes": 479,
+      "sha256": "c194cdbeaaa2877f0c555d7fe035e4c76795072f36579273747e3674cdd689f9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/class-namespace-read.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/class-namespace-reconcile.log",
+      "bytes": 361,
+      "sha256": "0df0705819506660db48ce512699b5aae65096796f57d3a5d4e3c9d1c989997b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/class-session-first-nas.log",
+      "bytes": 597,
+      "sha256": "a36e244f9eada146094a93219c930a8f114c61a3001c345715cc9b8a09c18b7a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/class-session-second-nas.log",
+      "bytes": 595,
+      "sha256": "574851df20bec5cdcc17813ec4977a94e660c6ef4d31840c063e447b3f23dcc1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/database-outage-reject.log",
+      "bytes": 343,
+      "sha256": "9080ad3e0ba5725fa2c109818c036bcbb6bf80e7f106a3e2f4b0ccbdcf7a58e8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/database-reconnected.log",
+      "bytes": 332,
+      "sha256": "1dbabd7cbf087b7c1786b866686266b29b69b138f13976583a1cc0d2b1df63be"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/duplicate-interim.log",
+      "bytes": 518,
+      "sha256": "abfd5e3bad60db83c03f57ce159c7b675f699a7b2ef02d3b79d5a49b99a43dd3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/duplicate-reconcile.log",
+      "bytes": 361,
+      "sha256": "b8e181fc0f4ede9d6b3eb171e98a084315c4e689f845d2ab840a8589fd8b7673"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/duplicate-stop.log",
+      "bytes": 546,
+      "sha256": "22572d5c6c62d3f3622e1d0ec02b9337cf5c267498b1fa27346458e258c250ca"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/escaped-username.log",
+      "bytes": 534,
+      "sha256": "bd23a6f109ecf7f256ed567be55951ba44011882d7aaa71c25d84cec1f80c98c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/escaping-after-off.log",
+      "bytes": 2045,
+      "sha256": "52916ce6226e56dc0883076d9e036dd3bbebd86cfc1725fbd5688d80af62ee0d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/escaping-snapshot.log",
+      "bytes": 1798,
+      "sha256": "69f699f9a5b4df79845d97a31dccb49d07725d42ed06dbf9f521ac62e86267e6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/fixture-role.log",
+      "bytes": 16,
+      "sha256": "311e3b961e20b7bd42c4ea9130cf1abf6d604d467ec8bd942bc863b33f8489c6"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/future-after-on.log",
+      "bytes": 2022,
+      "sha256": "96e4d5f1f4343181075b2fc3aed3677ae17ef8bf232b60deca6f1d2c3f9bf69b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/future-session-read.log",
+      "bytes": 1988,
+      "sha256": "ac64f264119b0e6c54d66694f0403346c23dbc52c27e0e5c901805dce836b4ec"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/future-session.log",
+      "bytes": 507,
+      "sha256": "3fc669d3fcff8545d026c7c6157479aef253fbf66ed31fb3995be1756f15d5e4"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/initdb.log",
+      "bytes": 875,
+      "sha256": "160609ea8be3437564cc79a342606d8b3a401c76a79973afbc2f20361a9ab186"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/interim-packet.log",
+      "bytes": 516,
+      "sha256": "b5d383e9c5d8770a5f63d1f44bf31a43ee5964415e178c8550ae65ed0e25fa15"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/interim-reconcile.log",
+      "bytes": 361,
+      "sha256": "5ac148b32f21dc4698f53777639917095d325cbb27ede4b5079efbc506152dbe"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/interim-session-read.log",
+      "bytes": 787,
+      "sha256": "49bc78f5ea3370aadcaa53991ea0c3a850021d4e3e3849eaf871164f13672399"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/interim-without-start.log",
+      "bytes": 520,
+      "sha256": "25f5e459242873285add2189eadd6633bc54f8b9c74c4696f21e4da7621ca437"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/ipv6-assignment.log",
+      "bytes": 622,
+      "sha256": "44b4a71700697d300c63d97c5e6eec815ed79f9e33d5103b4edc33366368565e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/ipv6-read.log",
+      "bytes": 2028,
+      "sha256": "e39330eb594343cb7f82f611216e2db0b76708c8df2131497dec31c4fe8052a9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/ipv6-reconcile.log",
+      "bytes": 361,
+      "sha256": "d8c404dba8487800eb1b1d3057d61146bf0b676e79aa5b48839dab5c8d5a20ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/late-interim-after-stop.log",
+      "bytes": 518,
+      "sha256": "735940397186571cde264b60d39aa954270bbf3905a01e14345ffa28551eaa79"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/late-start-after-stop.log",
+      "bytes": 502,
+      "sha256": "75b27dfa4b502a367e15de1f0b3ab4ea62140b2f247b5201cd4872eb85b6c3d0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/ledger-after-duplicate.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/ledger-after-terminal-duplicates.log",
+      "bytes": 2,
+      "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/ledger-before-duplicate.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/ledger-before-terminal-duplicates.log",
+      "bytes": 2,
+      "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/missing-all-reconcile.log",
+      "bytes": 361,
+      "sha256": "3e03265e79f77d996a25a28ce78cf2d8aa183c23ae1a35336d213e5375221b0e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/missing-all-session.log",
+      "bytes": 807,
+      "sha256": "60d9c1e8c00e0fa22ae57ee968e57590f388e69f943d2da76984fb9393d3ac2f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/missing-session-dropped.log",
+      "bytes": 430,
+      "sha256": "acbeea88c35a5541c372b297d868a9f435c20926b1729732101aaccbca89addd"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/missing-status-dropped.log",
+      "bytes": 442,
+      "sha256": "acdc31fb4af9192045eb9d3a652fb0d2f0cf3fec8a26473be4c621974fe66a19"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/namespace-read.log",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/namespace-reconcile.log",
+      "bytes": 361,
+      "sha256": "e5fe766019ccf6bd6cda9d04a433aea1fe608f4d9bd9bcfcd1375c66f958ef2e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/nas-off-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/older-stop-after-interim.log",
+      "bytes": 507,
+      "sha256": "7e6a748c67d8a91963685ad84f481ab9b59ef07c17fbcc6ba7d8f2e1019f8d01"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/older-stop-reconcile.log",
+      "bytes": 361,
+      "sha256": "24e3ca45995e622388139d2f26f40e607c479dd9e53332f395a3d7996515b8cb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/older-stop-snapshot.log",
+      "bytes": 2029,
+      "sha256": "5ad8cefc8b2b1d4303c7ea6d437eedf068fb0b345eb98b00e6c5a8ce2a289900"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/outage-not-acknowledged.log",
+      "bytes": 466,
+      "sha256": "fe8486300882e083d57eccde1becd802fe6de0d5752864bbaf3f1fce5006573c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/outage-retry-persisted.log",
+      "bytes": 509,
+      "sha256": "62d899d0b240718ac5236c0dc4caf9ebaf8e6301286dc5d29079093fe249a2e0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/outage-retry-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/outage-retry-reconciled.log",
+      "bytes": 361,
+      "sha256": "3392cc41ca3de9c1fada54ca45dbb923a88aafd06b3d36546dabc29a11cc0a5b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/postauth-accept-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/postauth-password-read.log",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/postauth-reject-packet.log",
+      "bytes": 387,
+      "sha256": "b90d20665c12f56ef107194fbab388e5ab858d45d4ddd3a12fd7d6237b369d31"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/postauth-reject-read.log",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/postgres-outage.log",
+      "bytes": 56,
+      "sha256": "ca19178a35ab4153b75b494963b66ce8243e1b94c173107c87b44d09db23652d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/postgres-recovery.log",
+      "bytes": 52,
+      "sha256": "66afd0411ccc09366e99fdd99b85f21899c8d2d064f5835126859618802153ad"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/postgres-reload-auth.log",
+      "bytes": 16,
+      "sha256": "c18211c156be97e3dbe9f09b7913b878f268dba8641bfe42e6656f1ba40bee5d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/postgres-start.log",
+      "bytes": 52,
+      "sha256": "66afd0411ccc09366e99fdd99b85f21899c8d2d064f5835126859618802153ad"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/postgres-stop.log",
+      "bytes": 56,
+      "sha256": "ca19178a35ab4153b75b494963b66ce8243e1b94c173107c87b44d09db23652d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/postgres.log",
+      "bytes": 2435,
+      "sha256": "e53970cfc351bb95ed0ac78d64997e895ca951ebf7f98669aad8640e793c7dfc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/radius-valid.log",
+      "bytes": 398293,
+      "sha256": "e8f9206e86367c1316547937c16723065eaabfa4e4f70ca11c66dd76f9dfecc1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/radius-wrong-host.log",
+      "bytes": 25558,
+      "sha256": "c133d0d2c407fb020382a84ab86211684af3d7575b1fdb61526c28c38b940d8c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/radius-wrong-root.log",
+      "bytes": 25667,
+      "sha256": "1737854b84e0626113aefea15032288148accc2e9e61654516980e8bf0cb5c58"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/reordered-interim.log",
+      "bytes": 513,
+      "sha256": "a6006ef8be3b62d5d1af5856e0475384a81131108c1a91da17c3e850e42b1d7c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/reordered-snapshot.log",
+      "bytes": 2010,
+      "sha256": "77f1c1d8fb1b6f13d7c5a9185b0baea2d6fa3472fb92f0ea82504134e6614098"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/result.json",
+      "bytes": 14900,
+      "sha256": "f67a64fb31c6dae2e2bf4a82b08d04627cc593b2fe3d30817822ef714a62ca07"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/role-privilege-read.log",
+      "bytes": 5,
+      "sha256": "a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/same-session-first-nas.log",
+      "bytes": 507,
+      "sha256": "4fdd932bfb7245cb9978fe3f41a1fbcd042930fbe26a1da4d1d389464ade1146"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/same-session-second-nas.log",
+      "bytes": 509,
+      "sha256": "6d8a20ace1a4981c53c71b4fc1623d30ad73e6fc79056b40b728c1c821e74f19"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/server-certificate.log",
+      "bytes": 984,
+      "sha256": "643c3d2482b6c5797799039db8aa96508fe63bb428c4c96d79d62b4679bea077"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/start-packet.log",
+      "bytes": 534,
+      "sha256": "afb36a1eb9c5a733120dc8a2c1b77d69d25d720f9f1ae62424e4fd0f50b0d289"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/start-reconcile.log",
+      "bytes": 361,
+      "sha256": "e13b3b36bb7d1123812819240bba74c8e866957b550d02105854b1b391221461"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/start-session-read.log",
+      "bytes": 775,
+      "sha256": "8c5a47cef6e2bb63079e02019595fa1cf45e2ee1eac3a186c7877e2ab8e9933c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/start-snapshot.log",
+      "bytes": 1988,
+      "sha256": "488810dc2addf56ad0ac397501afec5fd7ab78ba76e5640f21172cff4ee30bcc"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/stop-packet.log",
+      "bytes": 546,
+      "sha256": "fd06ced75e19429a256cd42216e1bf03e19c78ead88c067058ca75fa7388e752"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/stop-reconcile.log",
+      "bytes": 361,
+      "sha256": "9a73a9c0d6fe8723f62b5baf60e5a8455733199a3a7c63feb8251abcb7b1c911"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/stop-session-read.log",
+      "bytes": 821,
+      "sha256": "f86037e9f927eea14fbc66be027c60ce4b4cbfa3d8d0f23a5f045ce3a50e0223"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/stop-without-start.log",
+      "bytes": 507,
+      "sha256": "a5e79caac97fc68aa8868fcdfa71d1567ca612fcce49742623d6cecd456e5170"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/terminal-duplicates-reconcile.log",
+      "bytes": 361,
+      "sha256": "a39d977ae40e48b28f3a6dcbe33bbd05ae63ee4033c7495a5a6951a1708d04a8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/terminal-snapshot.log",
+      "bytes": 2044,
+      "sha256": "6a390ea50fa452ebeb3281952b8d85ee4dab4fe23d7753a5c1e70ea55755f579"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/timestamp-fallback-read.log",
+      "bytes": 11,
+      "sha256": "1b5efa546a2f3edb6320386b00a07854336e6106f27d6f8c0e7ff23cf80c20a9"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/timestamp-fallback.log",
+      "bytes": 484,
+      "sha256": "dffcef42841c07d311f7b9bf41728f7b2135e23605645d122a87d611f2ec2286"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/unsigned-maximum.log",
+      "bytes": 537,
+      "sha256": "75ebef2ed23c2f35a4d6b2f2ff32b2ef6194fe3ccca112a51f46cc55ce5c1cef"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/unsigned-reconcile.log",
+      "bytes": 361,
+      "sha256": "2e11aa59f3f19bfed9d6780a66cc171a6cfe7b32edb8b3119b972d0f00ca8734"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/unsigned-session.log",
+      "bytes": 837,
+      "sha256": "ea80de9217d8fa7040b035f1f5d244b3ec74302402d948b25d4bd93c249d3557"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/unsigned-snapshot.log",
+      "bytes": 2092,
+      "sha256": "ba9521c41b72770ee8ea930f6f01afab6d8e90d263e3d94a58519292f984766e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/unsupported-status-dropped.log",
+      "bytes": 429,
+      "sha256": "0e536e480262fc6d350db770a53ebff648cf7b4a307a338dfb771eb4e60b2211"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/untrusted-certificate.log",
+      "bytes": 1742,
+      "sha256": "130d77a33f07052412277707dcc20edfeceef55531418cb8d5c402d8e15ffa3e"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/valid-generate.log",
+      "bytes": 105,
+      "sha256": "56976b02d4c74626a02bfdb7ace5228ba1346b5d5e7ae3ed925d1e08ad1ce536"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/valid-tls-packet.log",
+      "bytes": 332,
+      "sha256": "59e7cdfa24f88b577d9d6c105e4e9812560b5662d610eaefdd3e50edab9db0f4"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/wrong-host-generate.log",
+      "bytes": 105,
+      "sha256": "9bdfca804b1a2dbab9354f8fc14acf253368b81ff74c37055a6802e7caaee3a1"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/artifacts/radius-postgresql-accounting/wrong-root-generate.log",
+      "bytes": 105,
+      "sha256": "61abfa529d536d380aa8fa521a0feadd98166e9e926f14838795ecae4217a9b7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/logs.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/logs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083613/logs.stdout",
+      "bytes": 831998,
+      "sha256": "91d8caa43493e57c918545d76c58d16cbb5565d8af5767a2d087c3a19c70acee"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifact-metadata.json",
+      "bytes": 957,
+      "sha256": "1905ec9184cc82b0180b7f1ae5e91f7b4b66f986cb7589fa1be601f1e6a6829c"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifact-supply-chain-evidence.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifact-supply-chain-evidence.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifact-supply-chain-evidence.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/evidence.json",
+      "bytes": 3548,
+      "sha256": "91b5c9368589206b6f779978409cae8417389fb3b6b92beb20d7d79d6e90992d"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/gate.json",
+      "bytes": 1586,
+      "sha256": "0d9080f6baf27361d4f221c8d8c786dc5ff0f05b8f97508c02ff1f6e415f043f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/go-mod-verify.json",
+      "bytes": 21,
+      "sha256": "b4537ed75f533f993f371954de47e42a793b8e5b0587577de7e27fb3e50696bd"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/go-mod-verify.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/go-sbom.json",
+      "bytes": 57433,
+      "sha256": "4371ccdd11b149974090958c0ef800351b7c2a81e2e05948d152f8cfddd924c0"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/go-sbom.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/go-vulnerabilities-arm64.json",
+      "bytes": 742106,
+      "sha256": "f2551214b745785f4ef138ab5f221e5e019f04a52d0fa23f6ea50720bada8f48"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/go-vulnerabilities-arm64.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/go-vulnerabilities.json",
+      "bytes": 742106,
+      "sha256": "6db9f774417eaa52c38055c00f6eb4506296336dc7907e067a7af6e9936ee386"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/go-vulnerabilities.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/npm-sbom.json",
+      "bytes": 196364,
+      "sha256": "a266c7d3ad15a37e4873c50aa44f63af26552f85c0098c4461fd0eb035c79b5b"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/npm-sbom.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/npm-vulnerabilities.json",
+      "bytes": 364,
+      "sha256": "aafe24e4e7e1056107a69edf1ebfe4945e27d6b395d74b490594a94ad0c5140a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/artifacts/supply-chain-evidence/security/npm-vulnerabilities.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/logs.result.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/logs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github/45152083619/logs.stdout",
+      "bytes": 95349,
+      "sha256": "dea7d75190e188d39bcb7ad9cefa97383a3036e37bff4fdaaf760799b656eca5"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/publication-initial.json",
+      "bytes": 1431,
+      "sha256": "a32c5cbb438c7470a3f9a9c7ec6b5d459cf861fb3d76fa9de9223a381e694009"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/publication.json",
+      "bytes": 573,
+      "sha256": "8e406142ba913f7de86b3d23c629ba87cb2ea91a470fe71a08c20027d7afda7a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github-checks-latest.json",
+      "bytes": 37041,
+      "sha256": "6e4a0bbb924fa917cb2a4b6d48adb95bed5ce7fdf17b82a5cebe2ac48d226be4"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/github-checks-initial-final.json",
+      "bytes": 37043,
+      "sha256": "0bf08de2e331e25b2cbd762920e0028f8784d712c7ecd1144d38aa402b3fe571"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/source-commit-review.json",
+      "bytes": 667,
+      "sha256": "dec8aee3eb121928c731879c46442271d16f8007f6af6890ea0936c672372530"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/commit-stat.stdout",
+      "bytes": 1306,
+      "sha256": "a091b7e6306d6c804a36de55c2bcb8a4b0a142e0c6e1e84230b60a3953ee4d83"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/fix-stat.stdout",
+      "bytes": 340,
+      "sha256": "3e59910438ff25b8f7aa22916ed88f42f268d54b78d1b78611ac01c479a3d9a2"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/whitespace-crlf.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/windows-go-final.jsonl",
+      "bytes": 1391489,
+      "sha256": "ec2f0e17f2b4891e64ea3967f24d35c599ab53743b3d7002b47de0b6dc6b71f8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/windows-go-final.stderr",
+      "bytes": 42,
+      "sha256": "cd69d58b8bfa231ff4a4b0ebed03a3547339595c1103cc6ccbf5245a15efd8eb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/windows-go-final-exit.json",
+      "bytes": 49,
+      "sha256": "ef2f386100ee7afc715df1d6a92525af7cce4d4077345b28ae3b1b93aa18f06a"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/windows-snap-build-updated.stderr",
+      "bytes": 3992,
+      "sha256": "67814cb4344a7ed54d621164d0f653f7c8f738a6fa78c29e4016a9aed4dd4cca"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/runtime-scans.json",
+      "bytes": 774,
+      "sha256": "7fc0b6dd1e35d31e6a04c7d5dccc733f95edd973b09530736e3c1c6121a7bbbe"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/runtime-amd64.json",
+      "bytes": 739731,
+      "sha256": "5b70566fc15f297c52a5f75b8a6a5e4e103965a297d2ed78c147079bf59a5302"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/runtime-amd64.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/runtime-arm64.json",
+      "bytes": 739731,
+      "sha256": "4d0f5e864c16f7a10e629d30ca4dd33410f50d0dffe86c768389da31e2b9f91f"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/runtime-arm64.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/admin-runtime-scans.json",
+      "bytes": 781,
+      "sha256": "7f56da6d45e2979606dd6077b9da0feac2d30eeae3e8553f50f7427df12066cb"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/admin-runtime-amd64.json",
+      "bytes": 738828,
+      "sha256": "7256a00eec7f436912ada51626339016a86265c400e70445f633fd6884ec0d90"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/admin-runtime-amd64.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/admin-runtime-arm64.json",
+      "bytes": 738828,
+      "sha256": "aa378b96d4e085ba22dd58c209319365882ed6f3bb37945c954f20f28ae4b8db"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/admin-runtime-arm64.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/govulncheck-version.stdout",
+      "bytes": 109,
+      "sha256": "d7b88e3976c43c3ebfc21ab8803e3a698754ec1fce14d66b19d85e08bdec9323"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/job-137612371002.log",
+      "bytes": 14638,
+      "sha256": "1f30ce43b4cbdfed5ea72fda2841e1742e58e0d0e2dc0224d2adc8ebdd6cfe51"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/services-final.stdout",
+      "bytes": 2087,
+      "sha256": "704a1d57b3cb0816141ebaa7cef34ed7f3ec5f39bec94caca41b8345d8de28f7"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/services-final.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/continuity-final.json",
+      "bytes": 143,
+      "sha256": "a85dfe389765476680f3472fafb4d23ebca870e767888aec840c7dcc0ef972f3"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/saml_namespace_probe.go",
+      "bytes": 925,
+      "sha256": "596582884191d968212258c87df3fc3b979fbe8e33d56dbbc36b59f39d70ca38"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/saml-namespace.stdout",
+      "bytes": 179,
+      "sha256": "906e0114bc4945b8d8cd71eab23f5e7e414f36012b44532a4cfc4332eecfc4d8"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/saml-namespace.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/snap-security-20261123/saml-namespace.json",
+      "bytes": 47,
+      "sha256": "cd650ad39ebde242bbacce055bb712c3ebc276a8cf7a4fa2a91e2cf32e9b5ff4"
+    }
+  ]
+}

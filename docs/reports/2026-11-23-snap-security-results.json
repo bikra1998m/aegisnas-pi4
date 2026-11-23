@@ -1045,7 +1045,13 @@
   "nas0008": "Partial",
   "release": "BLOCKED",
   "trusted_signing": "NOT TESTED in this continuation; manual-main workflow still required",
-  "hosted_current_source": "NOT TESTED at preparation; to be recorded after publication",
+  "hosted_current_source": {
+    "regression": "PASS",
+    "postgresql": "PASS",
+    "dependency_gate": "BLOCKED",
+    "commit": "e42e770c99021e5f4d8ea1ec18b935c426725a17",
+    "details": "2026-11-23-snap-security-github-results.json"
+  },
   "historical_reports_preserved": 178,
   "input_refresh": {
     "time": "2026-11-23T09:33:45.962711+00:00",

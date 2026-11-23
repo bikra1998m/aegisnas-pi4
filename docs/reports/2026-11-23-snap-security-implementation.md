@@ -75,3 +75,11 @@ Trusted signing, publisher/model identities, independent security review and
 hardware qualification remain external prerequisites. NAS-0008 conversion,
 PostgreSQL backup/service/HA/outage/soak and production cutover acceptance remain
 open. This continuation does not certify all 135 roadmaps or deploy a candidate.
+
+Final verification follow-up: fresh hosted checks exposed Ubuntu runner drift and
+two Go advisory IDs after the original checkpoint. Go 1.26.11 removes the standard-
+library finding; pinned Ubuntu 24.04 restores the locked browser test environment.
+GO-2026-6909 remains blocked, has a static admin SAML call path, and its namespace
+behavior was reproduced only in an offline decoder. The dependency-remediation
+checklist item was reopened. Historical clean scans do not establish current
+acceptance. See [final source, regression and security evidence](2026-11-23-snap-security-github-final.md).

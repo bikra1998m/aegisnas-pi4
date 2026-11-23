@@ -1,0 +1,1149 @@
+{
+  "tested_commit": "e42e770c99021e5f4d8ea1ec18b935c426725a17",
+  "collector_commit": "e8cd3bba39765ab41c4111ef40783123f2a3497e",
+  "branch": "codex/roadmap-checkpoint-20261105",
+  "time": "2026-11-23T10:29:24.623441+00:00",
+  "workflows": [
+    {
+      "name": "CI",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/45152083553",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "frontend",
+          "conclusion": "success"
+        },
+        {
+          "name": "build",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "Release candidate security",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/45152083619",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "evidence",
+          "conclusion": "failure"
+        },
+        {
+          "name": "attest",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "name": "PostgreSQL runtime compatibility",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/45152083613",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "runtime (18)",
+          "conclusion": "success"
+        },
+        {
+          "name": "runtime (14)",
+          "conclusion": "success"
+        },
+        {
+          "name": "radius-accounting",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "windows_go": {
+    "counts": {
+      "pass": 1511,
+      "skip": 6
+    },
+    "skipped_tests": [
+      "TestSQLitePostgreSQLConversionLive",
+      "TestPostgreSQLLiveMigrationsAndRollback",
+      "TestPostgreSQLAccountingLiveFixture",
+      "TestPostgreSQLModuleLiveFixture",
+      "TestRecoveryLinuxTrustBoundary",
+      "TestLiveIANAAssignment"
+    ],
+    "packages": {
+      "pass": 40,
+      "skip": 12
+    }
+  },
+  "windows_go_execution": {
+    "exit_code": 0,
+    "seconds": 1930.3500150999753
+  },
+  "ubuntu_go": {
+    "counts": {
+      "pass": 1512,
+      "skip": 5
+    },
+    "skipped_tests": [
+      "TestSQLitePostgreSQLConversionLive",
+      "TestPostgreSQLLiveMigrationsAndRollback",
+      "TestPostgreSQLAccountingLiveFixture",
+      "TestPostgreSQLModuleLiveFixture",
+      "TestLiveIANAAssignment"
+    ],
+    "packages": {
+      "pass": 40,
+      "skip": 12
+    }
+  },
+  "ubuntu_python": {
+    "passed": 154,
+    "skipped": 0
+  },
+  "browser": {
+    "startTime": "2026-11-23T10:01:03.634Z",
+    "duration": 88169.29199999999,
+    "expected": 37,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "postgresql": {
+    "14": {
+      "counts": {
+        "pass": 181
+      },
+      "skipped_tests": [],
+      "packages": {
+        "pass": 1
+      }
+    },
+    "18": {
+      "counts": {
+        "pass": 181
+      },
+      "skipped_tests": [],
+      "packages": {
+        "pass": 1
+      }
+    }
+  },
+  "hosted_conversion_cli": {
+    "14": {
+      "status": "PASS",
+      "counts": {
+        "PASS": 16,
+        "FAIL": 0
+      },
+      "seconds": 9.041217102000019,
+      "tables": 181,
+      "rows": 109
+    },
+    "18": {
+      "status": "PASS",
+      "counts": {
+        "PASS": 16,
+        "FAIL": 0
+      },
+      "seconds": 6.149560651999991,
+      "tables": 181,
+      "rows": 109
+    }
+  },
+  "radius_accounting": {
+    "passed": 117,
+    "failed": 0
+  },
+  "legacy_and_sealed_cli": {
+    "recovery-cli": {
+      "PASS": 24,
+      "FAIL": 0,
+      "SKIPPED": 0
+    },
+    "legacy-backup-cli": {
+      "PASS": 37,
+      "FAIL": 0,
+      "SKIPPED": 0
+    }
+  },
+  "dependency_gate": {
+    "blockers": [
+      "4 dependency vulnerability findings violate policy"
+    ],
+    "feature_id": "NAS-0116",
+    "findings": [
+      {
+        "ecosystem": "Go",
+        "fixed_version": "",
+        "id": "GO-2026-6909",
+        "target": {
+          "CGO_ENABLED": "0",
+          "GOARCH": "amd64",
+          "GOOS": "linux"
+        },
+        "trace": [
+          {
+            "module": "github.com/crewjam/saml",
+            "version": "v0.5.1"
+          }
+        ]
+      },
+      {
+        "ecosystem": "Go",
+        "fixed_version": "",
+        "id": "GO-2026-6909",
+        "target": {
+          "CGO_ENABLED": "0",
+          "GOARCH": "amd64",
+          "GOOS": "linux"
+        },
+        "trace": [
+          {
+            "module": "github.com/crewjam/saml",
+            "package": "github.com/crewjam/saml",
+            "version": "v0.5.1"
+          }
+        ]
+      },
+      {
+        "ecosystem": "Go",
+        "fixed_version": "",
+        "id": "GO-2026-6909",
+        "target": {
+          "CGO_ENABLED": "0",
+          "GOARCH": "arm64",
+          "GOOS": "linux"
+        },
+        "trace": [
+          {
+            "module": "github.com/crewjam/saml",
+            "version": "v0.5.1"
+          }
+        ]
+      },
+      {
+        "ecosystem": "Go",
+        "fixed_version": "",
+        "id": "GO-2026-6909",
+        "target": {
+          "CGO_ENABLED": "0",
+          "GOARCH": "arm64",
+          "GOOS": "linux"
+        },
+        "trace": [
+          {
+            "module": "github.com/crewjam/saml",
+            "package": "github.com/crewjam/saml",
+            "version": "v0.5.1"
+          }
+        ]
+      }
+    ],
+    "schema_version": 1,
+    "signature_verified": false,
+    "status": "blocked"
+  },
+  "dependency_inventory": {
+    "go": 65,
+    "npm": 184
+  },
+  "runtime_static_scans": [
+    {
+      "name": "admin-runtime-amd64",
+      "exit_code": 0,
+      "seconds": 73.01731720002135,
+      "scope": "Static symbol call graph for ./cmd/aegis-admin-api; excludes tests; not exploit validation",
+      "go_mod_sha256": "51c40363553d40f093bb45155ce71b636057bc39f9ef3b08094054eec1a4d51d",
+      "tool_sha256": "7eca106423cd0cfbc7e67e937e87e2056b3dbb420ab730bb1c3823361a2d4e51",
+      "config": {
+        "protocol_version": "v1.0.0",
+        "scanner_name": "govulncheck",
+        "scanner_version": "v1.9.0",
+        "db": "https://vuln.go.dev",
+        "db_last_modified": "2026-11-11T02:51:11Z",
+        "go_version": "go1.26.11",
+        "scan_level": "symbol",
+        "scan_mode": "source"
+      },
+      "findings": [
+        {
+          "osv": "GO-2026-6909",
+          "trace": [
+            {
+              "module": "github.com/crewjam/saml",
+              "version": "v0.5.1"
+            }
+          ]
+        },
+        {
+          "osv": "GO-2026-6909",
+          "trace": [
+            {
+              "module": "github.com/crewjam/saml",
+              "version": "v0.5.1",
+              "package": "github.com/crewjam/saml"
+            }
+          ]
+        },
+        {
+          "osv": "GO-2026-6909",
+          "trace": [
+            {
+              "module": "github.com/crewjam/saml",
+              "version": "v0.5.1",
+              "package": "github.com/crewjam/saml",
+              "function": "ParseResponse",
+              "receiver": "*ServiceProvider",
+              "position": {
+                "filename": "service_provider.go",
+                "offset": 24006,
+                "line": 742,
+                "column": 28
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/internal/adminapi",
+              "function": "handleAdminSSOCallbackSAML",
+              "position": {
+                "filename": "internal/adminapi/sso_saml.go",
+                "offset": 2984,
+                "line": 102,
+                "column": 60
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/internal/adminapi",
+              "function": "HandleAdminSSOCallback",
+              "position": {
+                "filename": "internal/adminapi/sso.go",
+                "offset": 3257,
+                "line": 106,
+                "column": 29
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ServeHTTP",
+              "receiver": "HandlerFunc",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 71278,
+                "line": 2266,
+                "column": 3
+              }
+            },
+            {
+              "module": "github.com/go-chi/chi/v5",
+              "version": "v5.3.0",
+              "package": "github.com/go-chi/chi/v5",
+              "function": "ServeHTTP",
+              "receiver": "*Mux",
+              "position": {
+                "filename": "mux.go",
+                "offset": 1910,
+                "line": 66,
+                "column": 33
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ServeHTTP",
+              "receiver": "serverHandler",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 109177,
+                "line": 3291,
+                "column": 19
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "serve",
+              "receiver": "*conn",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 65824,
+                "line": 2074,
+                "column": 36
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "Serve",
+              "receiver": "*Server",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 114012,
+                "line": 3444,
+                "column": 3
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ListenAndServe",
+              "receiver": "*Server",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 110721,
+                "line": 3340,
+                "column": 16
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "init$1$1",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 5755,
+                "line": 159,
+                "column": 39
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "init$1",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 5635,
+                "line": 157,
+                "column": 3
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "execute",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 29632,
+                "line": 983,
+                "column": 19
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "ExecuteC",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 32786,
+                "line": 1115,
+                "column": 19
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "Execute",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 30860,
+                "line": 1039,
+                "column": 22
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "main",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 775,
+                "line": 40,
+                "column": 27
+              }
+            }
+          ]
+        }
+      ],
+      "symbol_traces": [
+        {
+          "osv": "GO-2026-6909",
+          "trace": [
+            {
+              "module": "github.com/crewjam/saml",
+              "version": "v0.5.1",
+              "package": "github.com/crewjam/saml",
+              "function": "ParseResponse",
+              "receiver": "*ServiceProvider",
+              "position": {
+                "filename": "service_provider.go",
+                "offset": 24006,
+                "line": 742,
+                "column": 28
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/internal/adminapi",
+              "function": "handleAdminSSOCallbackSAML",
+              "position": {
+                "filename": "internal/adminapi/sso_saml.go",
+                "offset": 2984,
+                "line": 102,
+                "column": 60
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/internal/adminapi",
+              "function": "HandleAdminSSOCallback",
+              "position": {
+                "filename": "internal/adminapi/sso.go",
+                "offset": 3257,
+                "line": 106,
+                "column": 29
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ServeHTTP",
+              "receiver": "HandlerFunc",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 71278,
+                "line": 2266,
+                "column": 3
+              }
+            },
+            {
+              "module": "github.com/go-chi/chi/v5",
+              "version": "v5.3.0",
+              "package": "github.com/go-chi/chi/v5",
+              "function": "ServeHTTP",
+              "receiver": "*Mux",
+              "position": {
+                "filename": "mux.go",
+                "offset": 1910,
+                "line": 66,
+                "column": 33
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ServeHTTP",
+              "receiver": "serverHandler",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 109177,
+                "line": 3291,
+                "column": 19
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "serve",
+              "receiver": "*conn",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 65824,
+                "line": 2074,
+                "column": 36
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "Serve",
+              "receiver": "*Server",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 114012,
+                "line": 3444,
+                "column": 3
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ListenAndServe",
+              "receiver": "*Server",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 110721,
+                "line": 3340,
+                "column": 16
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "init$1$1",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 5755,
+                "line": 159,
+                "column": 39
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "init$1",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 5635,
+                "line": 157,
+                "column": 3
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "execute",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 29632,
+                "line": 983,
+                "column": 19
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "ExecuteC",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 32786,
+                "line": 1115,
+                "column": 19
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "Execute",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 30860,
+                "line": 1039,
+                "column": 22
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "main",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 775,
+                "line": 40,
+                "column": 27
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "admin-runtime-arm64",
+      "exit_code": 0,
+      "seconds": 51.25478600000497,
+      "scope": "Static symbol call graph for ./cmd/aegis-admin-api; excludes tests; not exploit validation",
+      "go_mod_sha256": "51c40363553d40f093bb45155ce71b636057bc39f9ef3b08094054eec1a4d51d",
+      "tool_sha256": "7eca106423cd0cfbc7e67e937e87e2056b3dbb420ab730bb1c3823361a2d4e51",
+      "config": {
+        "protocol_version": "v1.0.0",
+        "scanner_name": "govulncheck",
+        "scanner_version": "v1.9.0",
+        "db": "https://vuln.go.dev",
+        "db_last_modified": "2026-11-11T02:51:11Z",
+        "go_version": "go1.26.11",
+        "scan_level": "symbol",
+        "scan_mode": "source"
+      },
+      "findings": [
+        {
+          "osv": "GO-2026-6909",
+          "trace": [
+            {
+              "module": "github.com/crewjam/saml",
+              "version": "v0.5.1"
+            }
+          ]
+        },
+        {
+          "osv": "GO-2026-6909",
+          "trace": [
+            {
+              "module": "github.com/crewjam/saml",
+              "version": "v0.5.1",
+              "package": "github.com/crewjam/saml"
+            }
+          ]
+        },
+        {
+          "osv": "GO-2026-6909",
+          "trace": [
+            {
+              "module": "github.com/crewjam/saml",
+              "version": "v0.5.1",
+              "package": "github.com/crewjam/saml",
+              "function": "ParseResponse",
+              "receiver": "*ServiceProvider",
+              "position": {
+                "filename": "service_provider.go",
+                "offset": 24006,
+                "line": 742,
+                "column": 28
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/internal/adminapi",
+              "function": "handleAdminSSOCallbackSAML",
+              "position": {
+                "filename": "internal/adminapi/sso_saml.go",
+                "offset": 2984,
+                "line": 102,
+                "column": 60
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/internal/adminapi",
+              "function": "HandleAdminSSOCallback",
+              "position": {
+                "filename": "internal/adminapi/sso.go",
+                "offset": 3257,
+                "line": 106,
+                "column": 29
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ServeHTTP",
+              "receiver": "HandlerFunc",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 71278,
+                "line": 2266,
+                "column": 3
+              }
+            },
+            {
+              "module": "github.com/go-chi/chi/v5",
+              "version": "v5.3.0",
+              "package": "github.com/go-chi/chi/v5",
+              "function": "ServeHTTP",
+              "receiver": "*Mux",
+              "position": {
+                "filename": "mux.go",
+                "offset": 1910,
+                "line": 66,
+                "column": 33
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ServeHTTP",
+              "receiver": "serverHandler",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 109177,
+                "line": 3291,
+                "column": 19
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "serve",
+              "receiver": "*conn",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 65824,
+                "line": 2074,
+                "column": 36
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "Serve",
+              "receiver": "*Server",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 114012,
+                "line": 3444,
+                "column": 3
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ListenAndServe",
+              "receiver": "*Server",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 110721,
+                "line": 3340,
+                "column": 16
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "init$1$1",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 5755,
+                "line": 159,
+                "column": 39
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "init$1",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 5635,
+                "line": 157,
+                "column": 3
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "execute",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 29632,
+                "line": 983,
+                "column": 19
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "ExecuteC",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 32786,
+                "line": 1115,
+                "column": 19
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "Execute",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 30860,
+                "line": 1039,
+                "column": 22
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "main",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 775,
+                "line": 40,
+                "column": 27
+              }
+            }
+          ]
+        }
+      ],
+      "symbol_traces": [
+        {
+          "osv": "GO-2026-6909",
+          "trace": [
+            {
+              "module": "github.com/crewjam/saml",
+              "version": "v0.5.1",
+              "package": "github.com/crewjam/saml",
+              "function": "ParseResponse",
+              "receiver": "*ServiceProvider",
+              "position": {
+                "filename": "service_provider.go",
+                "offset": 24006,
+                "line": 742,
+                "column": 28
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/internal/adminapi",
+              "function": "handleAdminSSOCallbackSAML",
+              "position": {
+                "filename": "internal/adminapi/sso_saml.go",
+                "offset": 2984,
+                "line": 102,
+                "column": 60
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/internal/adminapi",
+              "function": "HandleAdminSSOCallback",
+              "position": {
+                "filename": "internal/adminapi/sso.go",
+                "offset": 3257,
+                "line": 106,
+                "column": 29
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ServeHTTP",
+              "receiver": "HandlerFunc",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 71278,
+                "line": 2266,
+                "column": 3
+              }
+            },
+            {
+              "module": "github.com/go-chi/chi/v5",
+              "version": "v5.3.0",
+              "package": "github.com/go-chi/chi/v5",
+              "function": "ServeHTTP",
+              "receiver": "*Mux",
+              "position": {
+                "filename": "mux.go",
+                "offset": 1910,
+                "line": 66,
+                "column": 33
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ServeHTTP",
+              "receiver": "serverHandler",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 109177,
+                "line": 3291,
+                "column": 19
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "serve",
+              "receiver": "*conn",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 65824,
+                "line": 2074,
+                "column": 36
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "Serve",
+              "receiver": "*Server",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 114012,
+                "line": 3444,
+                "column": 3
+              }
+            },
+            {
+              "module": "stdlib",
+              "version": "v1.26.11",
+              "package": "net/http",
+              "function": "ListenAndServe",
+              "receiver": "*Server",
+              "position": {
+                "filename": "src/net/http/server.go",
+                "offset": 110721,
+                "line": 3340,
+                "column": 16
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "init$1$1",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 5755,
+                "line": 159,
+                "column": 39
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "init$1",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 5635,
+                "line": 157,
+                "column": 3
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "execute",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 29632,
+                "line": 983,
+                "column": 19
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "ExecuteC",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 32786,
+                "line": 1115,
+                "column": 19
+              }
+            },
+            {
+              "module": "github.com/spf13/cobra",
+              "version": "v1.8.0",
+              "package": "github.com/spf13/cobra",
+              "function": "Execute",
+              "receiver": "*Command",
+              "position": {
+                "filename": "command.go",
+                "offset": 30860,
+                "line": 1039,
+                "column": 22
+              }
+            },
+            {
+              "module": "github.com/yourorg/aegisnas-pi4",
+              "package": "github.com/yourorg/aegisnas-pi4/cmd/aegis-admin-api",
+              "function": "main",
+              "position": {
+                "filename": "cmd/aegis-admin-api/main.go",
+                "offset": 775,
+                "line": 40,
+                "column": 27
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "commit": "e42e770c99021e5f4d8ea1ec18b935c426725a17",
+    "dirty": false,
+    "inputs": {
+      "go.mod": "51c40363553d40f093bb45155ce71b636057bc39f9ef3b08094054eec1a4d51d",
+      "go.sum": "f74e747c85e85c5c460750afd797347444ba7695d8952ce5069295709471ca21",
+      "go.work": "26babfe3edfae2633bd8596f5f4f1e6c52acd4d9b0c156722295b3837b82d5d5",
+      "go.work.sum": "062423b9681aeca2493afd2efdd975bfd327ab014b858093e17e3b5d0df53b4c",
+      "web/admin-ui/package-lock.json": "dc6df278e221575ae5c860c3b3acccd392cd973204ff65df36a09b8a542f547b",
+      "web/admin-ui/package.json": "b51096166fd9ba36db02522d8b589244688d3d1a6ff6e024dadc6da3a49e5632"
+    },
+    "tree_sha256": "78e1b4c7fd1be347fe6d354a65198df76cf1a7d72e6068af701cf48e74b550ec"
+  },
+  "trusted_signing": "SKIPPED; manual-main restriction and failed prerequisite gate",
+  "release_candidate_build": "SKIPPED after failed dependency gate; ordinary CI compiles Go services and frontend",
+  "release": "BLOCKED",
+  "nas0008": "Partial",
+  "nas0116": "Partial",
+  "roadmap": {
+    "Complete": 90,
+    "Partial": 21,
+    "Missing": 24
+  },
+  "old_reports_preserved": 178,
+  "initial_workflows": [
+    {
+      "name": "Release candidate security",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/45151091343",
+      "conclusion": "failure"
+    },
+    {
+      "name": "PostgreSQL runtime compatibility",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/45151091409",
+      "conclusion": "success"
+    },
+    {
+      "name": "CI",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/45151091405",
+      "conclusion": "failure"
+    }
+  ],
+  "saml_namespace_probe": {
+    "scope": "Offline XML decoder only; no signed assertion, network request or login attempted",
+    "status": "OBSERVED",
+    "subject_populated": {
+      "foreign_namespace": true,
+      "valid_saml": true
+    },
+    "execution": {
+      "exit_code": 0,
+      "seconds": 57.498007000016514
+    }
+  },
+  "final_service_continuity": {
+    "status": "PASS",
+    "services_unchanged": 8,
+    "scope": "Read-only final service identity check after snap/Python and fresh host OS collection"
+  }
+}
