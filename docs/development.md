@@ -24,7 +24,7 @@ separate gates; an encrypted staging result does not certify those behaviors.
 
 ## Prerequisites
 
-- Go 1.26.10+ (the minimum security patch is pinned in `go.mod` and `go.work`)
+- Go 1.26.11+ (the minimum security patch is pinned in `go.mod` and `go.work`)
 - Node.js 22+
 - npm 10+
 - make, when using Makefile targets

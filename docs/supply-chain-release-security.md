@@ -29,7 +29,7 @@ establish symbol reachability, or replace a fresh scan of a final candidate.
 Its graph and scanner source snapshots are separately recorded. Analysis success
 is not vulnerability-gate success.
 
-Use Python 3.10+, Go 1.26.10+, npm 10+, and the pinned tools:
+Use Python 3.10+, Go 1.26.11+, npm 10+, and the pinned tools:
 
 ```sh
 go install golang.org/x/vuln/cmd/govulncheck@v1.9.0
