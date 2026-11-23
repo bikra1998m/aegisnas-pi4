@@ -7,6 +7,10 @@ production readiness. The existing raw ZIP API/CLI and Ubuntu restore scripts
 remain legacy lab recovery paths. Do not treat them as authenticated production
 activation entry points.
 
+November 23 adds separate [authenticated PostgreSQL logical backups](postgresql-encrypted-backups.md)
+with their own format/domain and real exported snapshots. The SQLite commands
+on this page still reject PostgreSQL; neither path authorizes activation.
+
 ## Key and recovery record
 
 Provision a dedicated 32-byte random key through the appliance's administrative

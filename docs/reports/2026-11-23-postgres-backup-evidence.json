@@ -1,0 +1,1115 @@
+{
+  "scope": "Completed local/VM executions, initial failed attempts and reviewed input identities; excludes state, passwords, keys, dumps, backup files and database directories",
+  "records": [
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/backup-cli.stderr",
+      "bytes": 627,
+      "sha256": "2bb1b1015cc76779899834701264146f9576a14dd442c29ad39a5886b7e91398"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/backup-cli.stdout",
+      "bytes": 85,
+      "sha256": "f82cf206e966d14fe0a912b1f3d436df29fcf0b72834f1ba32e8e42f99297d81"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/build.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/build.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/create-snapshot-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/create-snapshot-backup.stdout",
+      "bytes": 20445,
+      "sha256": "7c9906a4baec7577af28db7e32dfaf994c77fad8a9d19427f3f787088e3bfd15"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/migrate-private-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/migrate-private-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/reject-existing-backup.stderr",
+      "bytes": 614,
+      "sha256": "c78d6a0d9629e5c64487152da9d53c75753a30476120aca1071c4366448416b4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/reject-existing-backup.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/reject-existing-stage.stderr",
+      "bytes": 713,
+      "sha256": "5a77216a06ddf57079715fae7d6ecdcb8fc01f07b768f556c5f16252acda89d6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/reject-existing-stage.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/reject-wrong-key.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/reject-wrong-key.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/restore-new-private-database.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/restore-new-private-database.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/result.json",
+      "bytes": 25803,
+      "sha256": "7f5cf6ef9f3cbbc3c9333c44e37cd09f37aadfd6b8e92b209da7b07ec7a90b34"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/stage-approved-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/cli/stage-approved-backup.stdout",
+      "bytes": 20446,
+      "sha256": "fc06bf6647bb94d3969f9ac27550d19166503ae946f7c24a7c458d34c24f0750"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/commands.json",
+      "bytes": 630,
+      "sha256": "495ded004a1c0ff233381fced039932d7bb7ed47113de0e3b669b91ce341619c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/init.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/init.stdout",
+      "bytes": 1081,
+      "sha256": "fa2c587ba1278aec7d6b1a1c35fb2af89810057e5824c91cc978f439cc8e040f"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/pg-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/pg-version.stdout",
+      "bytes": 28,
+      "sha256": "0b93c70e428f372f5afec09046895d965de70e57c8dffc137b53f66addf482e4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/postgres.log",
+      "bytes": 1633,
+      "sha256": "5a1379d2f15a5c5d802a59441a0628ad0afa6e98b8506788715fe622ad417fd6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/start.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/start.stdout",
+      "bytes": 54,
+      "sha256": "46038efb813fbca18a92272496901190638dea3f97b51f7af0daa1ca2eb13818"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/stop.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/stop.stdout",
+      "bytes": 58,
+      "sha256": "3589d2bd01f8295cc7c9ec3f5e07625fcd347ccb6f33f2d80edafe5f5217c1fb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/tls.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-attempt1/tls.stdout",
+      "bytes": 82,
+      "sha256": "ad9c6275a3eb63caa334ff7416273e09123a252a40cb70f6ea425a2afa58690c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/backup-cli.stderr",
+      "bytes": 702,
+      "sha256": "846c71e3c70a90384941f3a376068af532343283bb92bb0a6090c7713d2ce330"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/backup-cli.stdout",
+      "bytes": 86,
+      "sha256": "5236eb502b6c451e19e3e29fafd1d4d4b705fb4a0a17bddcac34dbbc50f6bd48"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/build.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/build.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/create-snapshot-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/create-snapshot-backup.stdout",
+      "bytes": 20445,
+      "sha256": "53d3d9b3746ab9a2a0ba07f024dc2583eabd5292a5199cd31725068aa0a7ba21"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/migrate-private-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/migrate-private-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/reject-existing-backup.stderr",
+      "bytes": 614,
+      "sha256": "c78d6a0d9629e5c64487152da9d53c75753a30476120aca1071c4366448416b4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/reject-existing-backup.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/reject-existing-stage.stderr",
+      "bytes": 713,
+      "sha256": "5a77216a06ddf57079715fae7d6ecdcb8fc01f07b768f556c5f16252acda89d6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/reject-existing-stage.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/reject-wrong-key.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/reject-wrong-key.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/restore-new-private-database.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/restore-new-private-database.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/result.json",
+      "bytes": 25801,
+      "sha256": "f29604e07f00c4388ed6f5a149ddb91b51aeb757e6b119c9a7b19a64399150d0"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/stage-approved-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/cli/stage-approved-backup.stdout",
+      "bytes": 20446,
+      "sha256": "4ae2852c26e03e4ae9fd756caea4872d29fd0659363dc4af70b51fdd34585cfe"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/commands.json",
+      "bytes": 631,
+      "sha256": "f3b67cb6319bc02ef278d67144b33ad17071c480360f644072824abd30963255"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/init.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/init.stdout",
+      "bytes": 1079,
+      "sha256": "4617c819274549225bd86fc206c947fdff5795db0c0ce0bdc822f9be7ce2af18"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/pg-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/pg-version.stdout",
+      "bytes": 28,
+      "sha256": "0b93c70e428f372f5afec09046895d965de70e57c8dffc137b53f66addf482e4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/postgres.log",
+      "bytes": 1237,
+      "sha256": "273243f44c19f500d6aeef8ee06cd6fde19f2284d530527f3b25b682497c8fac"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/start.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/start.stdout",
+      "bytes": 54,
+      "sha256": "46038efb813fbca18a92272496901190638dea3f97b51f7af0daa1ca2eb13818"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/stop.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/stop.stdout",
+      "bytes": 61,
+      "sha256": "a0604eee00a146eff6ff314a2540400d27e59f3e51156b8f6285f7330ff6afeb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/tls.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-batched/tls.stdout",
+      "bytes": 82,
+      "sha256": "ad9c6275a3eb63caa334ff7416273e09123a252a40cb70f6ea425a2afa58690c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/backup-cli.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/backup-cli.stdout",
+      "bytes": 85,
+      "sha256": "f7902d08f84aad8545fad43bf298e658ee741e2860e70f9c1fd89fe50848259d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/build.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/build.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/create-snapshot-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/create-snapshot-backup.stdout",
+      "bytes": 20445,
+      "sha256": "05388fcd6037dbf3a7f6d1f1c745e70926569ffb5c389265878ca1bad02101d8"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/migrate-private-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/migrate-private-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-existing-backup.stderr",
+      "bytes": 614,
+      "sha256": "c78d6a0d9629e5c64487152da9d53c75753a30476120aca1071c4366448416b4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-existing-backup.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-existing-stage.stderr",
+      "bytes": 713,
+      "sha256": "5a77216a06ddf57079715fae7d6ecdcb8fc01f07b768f556c5f16252acda89d6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-existing-stage.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-hostname-mismatch.stderr",
+      "bytes": 628,
+      "sha256": "15738c54ae45a6a7e1c685c1de062e7ea0c0b0469e8beef0dc71114603847059"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-hostname-mismatch.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-non-dump-tool.stderr",
+      "bytes": 632,
+      "sha256": "d441fbbecd532d410ab4de0c60d5981b8b60b742a31b2d9ac1afcc8516596066"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-non-dump-tool.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-row-security-partial-visibility.stderr",
+      "bytes": 678,
+      "sha256": "04eee11b0d8248fccb67184bb4098e3b7963bb826bae7ff2fa277350f8935a41"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-row-security-partial-visibility.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-tampering-even-with-new-digest.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-tampering-even-with-new-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-unsupported-partition-coverage.stderr",
+      "bytes": 750,
+      "sha256": "1d4d4e50675a4874f19a42392127d5ac4514b7457cbe13634ad678f324bbd4db"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-unsupported-partition-coverage.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-wrong-ca.stderr",
+      "bytes": 628,
+      "sha256": "15738c54ae45a6a7e1c685c1de062e7ea0c0b0469e8beef0dc71114603847059"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-wrong-ca.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-wrong-context.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-wrong-context.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-wrong-digest.stderr",
+      "bytes": 757,
+      "sha256": "1d29496e8523048f63a1c2cfcf3bdd8a68fdd4399076e471bb02bb88139c722b"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-wrong-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-wrong-key.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/reject-wrong-key.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/restore-new-private-database.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/restore-new-private-database.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/result.json",
+      "bytes": 55805,
+      "sha256": "60045b606c4b903f73261fe97694a8c2c7ad5b0d1daa862ab4897484dc9e7805"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/stage-approved-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/cli/stage-approved-backup.stdout",
+      "bytes": 20446,
+      "sha256": "cc4f00ee0cec0b6b0058c20c98f618023b2d5375c4e9896139544789a2a9a0c3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/commands.json",
+      "bytes": 631,
+      "sha256": "85bc2cec32ea9af7dfc66238dc8466f4528c9eff539b26318c32fb8e73c2b075"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/init.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/init.stdout",
+      "bytes": 1075,
+      "sha256": "30fe1b8d62afb3c14eb1b41c9630612cfc8c0a92c8a4c0a429e23c26c4191611"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/pg-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/pg-version.stdout",
+      "bytes": 28,
+      "sha256": "0b93c70e428f372f5afec09046895d965de70e57c8dffc137b53f66addf482e4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/postgres.log",
+      "bytes": 1808,
+      "sha256": "ba191ceccee1fe775d09da68afdf33ecfec46198b03fd639003337a12ae90af0"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/start.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/start.stdout",
+      "bytes": 54,
+      "sha256": "46038efb813fbca18a92272496901190638dea3f97b51f7af0daa1ca2eb13818"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/stop.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/stop.stdout",
+      "bytes": 60,
+      "sha256": "dee7dfd8ceacf2d71f71537b270e2bd76b1fbc56e836a8d0272f52d90f119f17"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/tls.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/windows-final/tls.stdout",
+      "bytes": 82,
+      "sha256": "ad9c6275a3eb63caa334ff7416273e09123a252a40cb70f6ea425a2afa58690c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/backup-cli.stderr",
+      "bytes": 554,
+      "sha256": "fa17da961c3fbea581788f3668cfcb575ac925b7344f2bee461b08b71da0dca8"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/backup-cli.stdout",
+      "bytes": 83,
+      "sha256": "4a65709dc52d3e62888779460cc842f32039139172e5cf2b558917b74bd6eaee"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/cli/migrate-private-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/cli/migrate-private-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/cli/result.json",
+      "bytes": 705,
+      "sha256": "051c62cfbaaf8941db95e3f8ba757ffaa04879c0af075a1096d1d04352d3218c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/cli/snapshot-initial-attempt.stderr",
+      "bytes": 652,
+      "sha256": "11f6b6ff736da0473e8b74ea2b25e7fa27be647ad8ba73c567786bac190c8157"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/cli/snapshot-initial-attempt.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/commands.json",
+      "bytes": 523,
+      "sha256": "7cf504e55133fbb2ecbb9e0a903e61088f7eb14e388127d52c9c9e0749a5b5a6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/finished.json",
+      "bytes": 623,
+      "sha256": "144a2bcf7a6e4d5676778772ba2de21209a0cf3a8d691894f99aad09031f745e"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/init.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/init.stdout",
+      "bytes": 975,
+      "sha256": "21e0a913cdda5767d72890cb570cd12d785a04e4a79ab505577f0c71a12d4649"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/pg-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/pg-version.stdout",
+      "bytes": 60,
+      "sha256": "18f27a70ba178535f44f2f435ba490cdbc4c905351a9ea9342d0f4868a74199d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/postgres.log",
+      "bytes": 994,
+      "sha256": "09d09aefc0a6f64a060e7aaf72b1d375503e3976d7090754ac17f17cc860575e"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/start.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/start.stdout",
+      "bytes": 52,
+      "sha256": "66afd0411ccc09366e99fdd99b85f21899c8d2d064f5835126859618802153ad"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/stop.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/stop.stdout",
+      "bytes": 56,
+      "sha256": "ca19178a35ab4153b75b494963b66ce8243e1b94c173107c87b44d09db23652d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/upgrade-tests.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu/upgrade-tests.stdout",
+      "bytes": 10951,
+      "sha256": "b0449e93fd201435331d0e45b49f7504b5ed8c9dcf445521255b8b5fce8c5e2c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/backup-cli.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/backup-cli.stdout",
+      "bytes": 85,
+      "sha256": "b293d6b98dd7b1386700acc96657c72c4a257b4aca3aa721158c4f66474c3521"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/create-snapshot-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/create-snapshot-backup.stdout",
+      "bytes": 20448,
+      "sha256": "8c6840999879380ed085ffa335da02f6ce2255f7beca1780fdfa34594f918940"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/migrate-private-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/migrate-private-source.stdout",
+      "bytes": 43,
+      "sha256": "23b6bab5d8350d4781adbd62591db9767c0e1a10401e0c67d8333014fd8204bb"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-existing-backup.stderr",
+      "bytes": 614,
+      "sha256": "c78d6a0d9629e5c64487152da9d53c75753a30476120aca1071c4366448416b4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-existing-backup.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-existing-stage.stderr",
+      "bytes": 713,
+      "sha256": "5a77216a06ddf57079715fae7d6ecdcb8fc01f07b768f556c5f16252acda89d6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-existing-stage.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-hostname-mismatch.stderr",
+      "bytes": 628,
+      "sha256": "15738c54ae45a6a7e1c685c1de062e7ea0c0b0469e8beef0dc71114603847059"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-hostname-mismatch.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-non-dump-tool.stderr",
+      "bytes": 632,
+      "sha256": "d441fbbecd532d410ab4de0c60d5981b8b60b742a31b2d9ac1afcc8516596066"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-non-dump-tool.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-row-security-partial-visibility.stderr",
+      "bytes": 678,
+      "sha256": "04eee11b0d8248fccb67184bb4098e3b7963bb826bae7ff2fa277350f8935a41"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-row-security-partial-visibility.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-tampering-even-with-new-digest.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-tampering-even-with-new-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-unsupported-partition-coverage.stderr",
+      "bytes": 750,
+      "sha256": "1d4d4e50675a4874f19a42392127d5ac4514b7457cbe13634ad678f324bbd4db"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-unsupported-partition-coverage.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-wrong-ca.stderr",
+      "bytes": 628,
+      "sha256": "15738c54ae45a6a7e1c685c1de062e7ea0c0b0469e8beef0dc71114603847059"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-wrong-ca.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-wrong-context.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-wrong-context.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-wrong-digest.stderr",
+      "bytes": 757,
+      "sha256": "1d29496e8523048f63a1c2cfcf3bdd8a68fdd4399076e471bb02bb88139c722b"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-wrong-digest.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-wrong-key.stderr",
+      "bytes": 687,
+      "sha256": "b96169707d8548831160a76cca6458138ecdf615efd7e33fee315570900aab19"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/reject-wrong-key.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/restore-new-private-database.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/restore-new-private-database.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/result.json",
+      "bytes": 53938,
+      "sha256": "21d93a7c3a4408d92b9ef4267c46c056a9a0c9eaab53683ce540f2655af62dbc"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/stage-approved-backup.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/cli/stage-approved-backup.stdout",
+      "bytes": 20449,
+      "sha256": "f04fd0c6e0c2b00bbc166336b1212b67d4f4c25453288a33bcd894d1e76f416d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/commands.json",
+      "bytes": 525,
+      "sha256": "873a7416d81a76cae226d2837dccd5e1d73adbe5d9ed441377d0d2c0aea98ad2"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/finished.json",
+      "bytes": 625,
+      "sha256": "90f20796d1fa5a3b67c081e4501e7de9d5ca009155dd700e251fa21821b6d08d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/init.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/init.stdout",
+      "bytes": 972,
+      "sha256": "f787dc7e284ebb6d75a003cebac2496c9177f43dcce80b136d2dc5871775a943"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/pg-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/pg-version.stdout",
+      "bytes": 60,
+      "sha256": "18f27a70ba178535f44f2f435ba490cdbc4c905351a9ea9342d0f4868a74199d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/postgres.log",
+      "bytes": 1552,
+      "sha256": "8b39bf0e68dc026b4a23eba1f8591ab4adf8868a0822eb980e79f2b364fb8388"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/start.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/start.stdout",
+      "bytes": 52,
+      "sha256": "66afd0411ccc09366e99fdd99b85f21899c8d2d064f5835126859618802153ad"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/stop.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/stop.stdout",
+      "bytes": 56,
+      "sha256": "ca19178a35ab4153b75b494963b66ce8243e1b94c173107c87b44d09db23652d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/upgrade-tests.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/ubuntu-final/upgrade-tests.stdout",
+      "bytes": 10951,
+      "sha256": "83abcaf8b8b9b6272d6eb55d24af9877018f590c949d24c1c24fce57ded113af"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/environment.exit.json",
+      "bytes": 47,
+      "sha256": "87209a2b54520bbc48360d90a01527d8ba0d7fb05e292d7eef7a141127e7e93c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/environment.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/environment.stdout",
+      "bytes": 20451,
+      "sha256": "51d9676161992970d6f563d7f3b87f1cf5576f2d2c78fda4a48e4cb309f2bbab"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/file.exit.json",
+      "bytes": 48,
+      "sha256": "6d1bad1bc9ba3239e4439790a8ce37518c4478cdccee76402ac511d83be4f9e8"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/file.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/file.stdout",
+      "bytes": 20444,
+      "sha256": "e4855d311b0647b6ed02df865233d30b3260d72215e66402c9d8aef9d5980b42"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/missing-file.exit.json",
+      "bytes": 48,
+      "sha256": "0b4261451f36bb42d118c6f0da3b9a67d35393ed4327681781a29527058299b1"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/missing-file.stderr",
+      "bytes": 642,
+      "sha256": "e80b339465b9c370ebd162f4cfd7f13c777afd6ce1f244f1590a581a3a6f601e"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/missing-file.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/plan.json",
+      "bytes": 2375,
+      "sha256": "22df6582bd7b59266cf9282b9031a9a2386b67ddea839d387acec9375315d0d1"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/postgres.log",
+      "bytes": 1006,
+      "sha256": "9f68e5c434c2f51f1c4d886b3fb6bd166c8b6fbfc2290a32aad99fd67307bbf8"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/result.json",
+      "bytes": 679,
+      "sha256": "06297fbf25688999b1de17050a24fdc6b11fd50c0aa018f9482fc23a276a6a50"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/start.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/start.stdout",
+      "bytes": 52,
+      "sha256": "66afd0411ccc09366e99fdd99b85f21899c8d2d064f5835126859618802153ad"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/stop.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd/stop.stdout",
+      "bytes": 56,
+      "sha256": "ca19178a35ab4153b75b494963b66ce8243e1b94c173107c87b44d09db23652d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/baseline.json",
+      "bytes": 198107,
+      "sha256": "e07e71cab16dd769bfa94166d982c40e2592268ca6e80dd86c10fa4a71d5a6d3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/initial-go.jsonl",
+      "bytes": 44276,
+      "sha256": "3d3e3438d378629f72fd3490c2304369de4006a12f7a4fafe03e4cf35a11887c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/initial-go.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/contracts-initial.jsonl",
+      "bytes": 148942,
+      "sha256": "8e333a2f6e3ef40189900801fd9ebe071b8b4e15b4d1436eff5b84b7b78ab2a3"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/contracts-initial.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/contracts-fixed.stdout",
+      "bytes": 106072,
+      "sha256": "10a539c24906b6eee2678e6f6fbe8c1e93b6bc84af7241b23978102af99d0c74"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/contracts-fixed.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/contracts-fixed.json",
+      "bytes": 203,
+      "sha256": "e936f706d9dcd0aaf7bfbe15cb2f78f8cded7933e9cd9018768980a7ce60a250"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/python-full.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/python-full.stderr",
+      "bytes": 24095,
+      "sha256": "bf057e535c8afe9949556b6f9efb845307288ef505cd37e3231d435ce76e1d98"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/python-full.json",
+      "bytes": 202,
+      "sha256": "e246fbdb3737403761afcd53933550987184a879fa9b7390596c79c1f99ad60c"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/linux-builds.json",
+      "bytes": 208,
+      "sha256": "26e278f7fff98e07eea60caebf0c420de933695591da2f377885d4c1b5a8accf"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/linux-final-builds.json",
+      "bytes": 218,
+      "sha256": "b92a8f1f493680f97ccb282738b7ad6d5783bffa9344234ffbcb0c8b6d495e22"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/vm-inputs.json",
+      "bytes": 848,
+      "sha256": "927a154eb055b45fdeb0c1a710ce7f89203cd9c21d2fa601444760ec63378b4d"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/vm-final-inputs.json",
+      "bytes": 848,
+      "sha256": "4e5f299f943300bb2da6aeb13063a9ab999d7bc7069bced8ab5c501babd9e8fd"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/vm-trust-paths.json",
+      "bytes": 2623,
+      "sha256": "6fd6f019bd72b5c42ad460b1d96d576855f93c284ef9e30ae47ff3a42c88ced6"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/vm-protected-tool-copy.json",
+      "bytes": 325337,
+      "sha256": "6cf97b18a0e01e4cbfa60719ea9612939b400f7deb7f53a36778e37d710db509"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/vm-runner.log",
+      "bytes": 818,
+      "sha256": "d8616dbd7b0c0a0e20a220918b94d5cecbe90f48bff11015f63ecf468b93485b"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/vm-final-runner.log",
+      "bytes": 408,
+      "sha256": "742126422f353bb8626a202730e1110d72bfd1c8524cfb24ab07e8485def4dec"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/services-before.stdout",
+      "bytes": 2087,
+      "sha256": "8322ac415b1a948a2c910d299ac6d4657e292f90e58d6935004b271bd6067fb4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/services-after.stdout",
+      "bytes": 2087,
+      "sha256": "3ddb852bbf704195964cf3243db2790a34c6bcafb63e38d3a4fdc018bff7caef"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/os-inputs-after.stdout",
+      "bytes": 252,
+      "sha256": "6efc6290d49db0d5ff5c34a18d7616d3ed09fe5fd5a64ed870029e32b0d293c4"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/live-services.stdout",
+      "bytes": 18139,
+      "sha256": "a06c801aea004c18834e0f7c64e621c7d3dc1bbf72decd208b37808d1fb00748"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/live-services.json",
+      "bytes": 49,
+      "sha256": "d8d1dbc9b3598d8c469d1bd8113443fa9a8cec9d9dc40af4755c1b2ab909be8f"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/continuity.json",
+      "bytes": 391,
+      "sha256": "50d3bb68a79b36c7060428301d20d920a855f71b365bf7ebc4655a446bd0d2ea"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd-plan.json",
+      "bytes": 2153,
+      "sha256": "fd0848bcc6188c35c1f706f991febbcf4ae2f45ec6e72a53b5f9c157a349c342"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd-verification.stdout",
+      "bytes": 557,
+      "sha256": "1b96f47a365485d601e507220a8cf9781e42d09ff7d766e51da1bf6b7c6cb85b"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd-verification.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd-stop.stdout",
+      "bytes": 41,
+      "sha256": "8248a567bd3379d15c9e89d5d40200883ae27a16bf279ce622926b67b8908e41"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/systemd-stop.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/pg-recovery-20261123/fixture-before-batching.py",
+      "bytes": 17639,
+      "sha256": "dbf69e967d638572ec4b977654fd2f1b087736afdd4d56dbcfef871f2f46e59f"
+    }
+  ]
+}

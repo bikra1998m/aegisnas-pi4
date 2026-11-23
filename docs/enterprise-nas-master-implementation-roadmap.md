@@ -1,5 +1,15 @@
 # Enterprise NAS/AAA Master Implementation Roadmap
 
+November 23 PostgreSQL recovery continuation: encrypted logical backups and
+authenticated private staging now have real Windows/Ubuntu restore evidence,
+including concurrent writes, table contents, large objects, sequence values,
+TLS failures and systemd environment/file secret providers. The commands do not
+activate services or restore existing databases. PostgreSQL 14 is now a legacy
+compatibility target because upstream support ended. NAS-0008 and NAS-0116 remain
+Partial; status stays **90 Complete / 21 Partial / 24 Missing**. See
+[the guide](postgresql-encrypted-backups.md) and
+[current results](reports/2026-11-23-postgres-backup-readiness.md).
+
 November 23 NAS-0116 continuation: existing read-only snap revision mounts can
 now produce package evidence bound to the backing blob, including native snap
 manifests that ordinary rootfs scans miss. Missing package/distro/source attribution,

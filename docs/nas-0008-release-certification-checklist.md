@@ -1,6 +1,15 @@
 # NAS-0008 Release Certification Checklist
 
-Engineering status: **Partial (reopened 2026-10-15; updated 2026-11-05)**.
+Engineering status: **Partial (reopened 2026-10-15; updated 2026-11-23)**.
+
+November 23: encrypted logical exports and authenticated private staging now use
+one exported snapshot for counts and the native dump. Windows/Ubuntu fixtures
+restore into new databases and verify table contents, large objects and sequences.
+Real transient systemd units exercise environment/file DSN references and reject
+missing-file fallback. See [the guide](postgresql-encrypted-backups.md) and
+[current evidence](reports/2026-11-23-postgres-backup-readiness.md).
+Production activation, PITR, retention and HA remain open. PostgreSQL 14 is now
+end-of-life; its tests are legacy compatibility evidence.
 
 November 5 legacy recovery update: the generic CLI `backup` and `restore` now
 reject PostgreSQL before opening a connection or creating output. SQLite backups
@@ -46,14 +55,22 @@ reported. An isolated fixture PASS is not production acceptance.
 ## External Certification / Deployment
 
 - [ ] Provision supported PostgreSQL versions on Ubuntu production Linux.
-- [ ] Validate `database.dsn_ref` through systemd environment and file-secret
-      providers.
+- [x] Validate `database.dsn_ref` through isolated real Ubuntu systemd units with
+      verify-full and environment/file secret providers. Both succeed; a missing
+      file cannot fall back to a valid environment DSN. Production credential
+      provisioning and service rollout remain separate.
 - [x] Run real PostgreSQL migrations with TLS `verify-full` in the isolated Ubuntu fixture, including wrong-root/hostname rejection (25 TLS/restore checks PASS). Production PKI remains pending.
 - [x] Propagate DSN TLS policy into the generated FreeRADIUS libpq URI. Isolated Ubuntu FreeRADIUS 3.0.26/PostgreSQL 14 validation passed 22 checks, including real SCRAM/TLS SQL-backed RADIUS requests, wrong-root/hostname rejection and database outage/reconnect. The matching module package was extracted privately; the installed deployment was unchanged.
 - [ ] Install and certify the SQL module in production. Generated PostgreSQL accounting/post-auth queries and packet-to-session reconciliation are now implemented; their current evidence and remaining limits are in the accounting report. The earlier 22-check diagnostic fixture alone did not cover these writes.
 - [x] Implement and execute populated schema-1-to-103 and current-schema SQLite-to-PostgreSQL rehearsals in new private schemas on PostgreSQL 14.24 and 18.6. Verify all 181 table digests/counts, constraints, rollback and sequence high-water marks; see [conversion guide](sqlite-postgresql-conversion.md) and [executed report](reports/2026-11-05-conversion-readiness.md).
 - [ ] Certify conversions using authentic supported-release database artifacts and complete production final synchronization, activation and rollback. The synthetic old-schema fixture does not establish all historical release compatibility.
-- [x] Rehearse PostgreSQL logical dump/restore in an isolated Ubuntu database: 181 table counts, schema 102 and audit fixture preserved. Production backup orchestration, encryption and retention remain pending.
+- [x] Historical schema-102 logical dump/restore rehearsal preserved 181 table counts and an audit fixture; current encrypted implementation is tracked below.
+- [x] Add authenticated encrypted PostgreSQL logical backup creation and private
+      staging, with real consistent-snapshot restore, tamper rejection, TLS and
+      source-preservation tests. The schema-103 fixture covers 181 application
+      tables plus one additional ordinary table; no activation is authorized.
+- [ ] Complete production scheduling, retention/offsite storage, global roles,
+      configuration/key recovery, managed/PITR coverage and coordinated activation.
 - [ ] Validate managed PostgreSQL backup snapshots where used by the customer.
 - [ ] Run active/standby appliance drills with PostgreSQL as shared data plane.
 - [ ] Complete application-wide PostgreSQL outage and recovery tests. The isolated FreeRADIUS connection now has an executed outage/reconnect check; this does not cover the remaining services or HA.

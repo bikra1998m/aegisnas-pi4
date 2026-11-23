@@ -52,6 +52,35 @@ jobs:
         run: |
           go build -o build/conversion-bin/aegis-admin ./cmd/aegis-admin
           python3 scripts/test_database_conversion_cli.py --admin-bin build/conversion-bin/aegis-admin --output build/database-conversion
+      - name: Authenticate a logical backup and restore only to a new disposable database
+        env:
+          PG_FIXTURE_CONTAINER: ${{ job.services.postgres.id }}
+          PG_FIXTURE_MAJOR: ${{ matrix.postgres }}
+        run: |
+          # PostgreSQL 14 is a legacy compatibility target, not a supported
+          # production recommendation. Use each service image's matching tools.
+          docker exec --user 0 "$PG_FIXTURE_CONTAINER" sh -c 'apt-get update && apt-get install -y python3'
+          docker exec --user 0 "$PG_FIXTURE_CONTAINER" mkdir -m 700 /aegis-backup-check
+          docker cp build/conversion-bin/aegis-admin "$PG_FIXTURE_CONTAINER:/aegis-backup-check/aegis-admin"
+          docker cp scripts/test_postgres_backup_cli.py "$PG_FIXTURE_CONTAINER:/aegis-backup-check/test_postgres_backup_cli.py"
+          docker cp configs/config.example.yaml "$PG_FIXTURE_CONTAINER:/aegis-backup-check/config.example.yaml"
+          set +e
+          docker exec --user 0 \
+            --env AEGIS_TEST_POSTGRES_DSN='postgres://aegis_test:isolated-ci-fixture@127.0.0.1:5432/aegis_test?sslmode=disable' \
+            "$PG_FIXTURE_CONTAINER" python3 /aegis-backup-check/test_postgres_backup_cli.py \
+            --admin-bin /aegis-backup-check/aegis-admin \
+            --pg-bin "/usr/lib/postgresql/$PG_FIXTURE_MAJOR/bin" \
+            --config-template /aegis-backup-check/config.example.yaml \
+            --output /aegis-backup-check/results
+          fixture_status=$?
+          set -e
+          mkdir -p build/postgres-backup
+          # Explicit top-level logs/receipt only: never publish state/, dumps,
+          # encrypted fixture backups, connection files or recovery keys.
+          docker exec --user 0 "$PG_FIXTURE_CONTAINER" sh -c \
+            'cd /aegis-backup-check/results && tar -cf - ./*.stdout ./*.stderr ./result.json' \
+            | tar -xf - -C build/postgres-backup
+          exit "$fixture_status"
       - name: Preserve passing and failing results
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -62,6 +91,9 @@ jobs:
             build/database-conversion/*.stdout
             build/database-conversion/*.stderr
             build/database-conversion/result.json
+            build/postgres-backup/*.stdout
+            build/postgres-backup/*.stderr
+            build/postgres-backup/result.json
           if-no-files-found: warn
 
   radius-accounting:

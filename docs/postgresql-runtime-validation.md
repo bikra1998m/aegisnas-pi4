@@ -1,5 +1,12 @@
 # PostgreSQL runtime verification and recovery boundaries
 
+November 23: [encrypted logical backups](postgresql-encrypted-backups.md) have
+actual dump/staging/restore and systemd-secret-provider fixtures. The
+[report](reports/2026-11-23-postgres-backup-readiness.md) separates current results
+from older rehearsals below. PostgreSQL 14 reached end-of-life on November 12,
+2026; retain it as a legacy compatibility target, not production certification.
+Production activation, PITR, retention, service acceptance and HA remain open.
+
 The [latest accounting implementation](postgresql-radius-accounting.md) adds
 schema 103 and an opt-in `--accounting` packet fixture. Its
 [execution report](reports/2026-10-23-sql-accounting-readiness.md) separates

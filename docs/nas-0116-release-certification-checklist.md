@@ -25,6 +25,10 @@ as well as external evidence; none of the unchecked items is completed by plan.
 - [x] Add full staged-payload re-verification against the original signed archive, current policy and existing sequence reservation; fix group-writable publication permissions and reject later unsafe changes. See [re-verification](release-reverification.md). Local positive signature checks remain mocks; the trusted hosted execution item is still open.
 - [x] Persist verified sequence/artifact reservations before staging publication; reject downgrade and sequence reuse across invocations, serialize admissions, and test process-exit/I/O-failure recovery on Windows and Ubuntu. Windows does not certify Linux directory durability or permissions.
 - [x] Implement a separate encrypted SQLite recovery snapshot and authenticated staging path, with strict archive bounds and no unsigned fallback. See [scope and limitations](authenticated-recovery-staging.md).
+- [x] Add a distinct authenticated PostgreSQL logical-backup format, real
+  exported-snapshot collection and private staging with actual restore fixtures.
+  See [PostgreSQL scope](postgresql-encrypted-backups.md). Production activation,
+  global roles/configuration, managed backup and retention remain open.
 - [ ] Integrate admission and authenticated recovery with production activation and every database/config restore entry point; validate coordinated rollback and power-loss behavior.
   November 5 legacy CLI repairs add WAL-consistent SQLite backups, strict bounded
   archive/manifest validation, PostgreSQL rejection, offline sidecar guards and

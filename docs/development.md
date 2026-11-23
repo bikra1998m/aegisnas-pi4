@@ -1,5 +1,10 @@
 # Development Guide
 
+PostgreSQL backup development uses the [encrypted logical backup/staging guide](postgresql-encrypted-backups.md)
+and `scripts/test_postgres_backup_cli.py`. Run it only against disposable databases
+and never publish its `state/` directory. Actual evidence is in the
+[November 23 report](reports/2026-11-23-postgres-backup-readiness.md).
+
 Branches named `codex/roadmap-*` run the ordinary regression, PostgreSQL and
 release-evidence workflows on GitHub. CI runs every existing browser spec and
 retains Go/Python/browser results, including failures. These are development

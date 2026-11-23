@@ -31,6 +31,10 @@ type RecoveryReceipt struct {
 }
 
 func recoveryCipher(key []byte, context string) (cipher.AEAD, []byte, error) {
+	return recoveryCipherForFormat(key, context, recoveryMagic)
+}
+
+func recoveryCipherForFormat(key []byte, context, magic string) (cipher.AEAD, []byte, error) {
 	if len(key) != 32 {
 		return nil, nil, fmt.Errorf("recovery key must contain exactly 32 random bytes")
 	}
@@ -42,7 +46,7 @@ func recoveryCipher(key []byte, context string) (cipher.AEAD, []byte, error) {
 		return nil, nil, err
 	}
 	aead, err := cipher.NewGCMWithRandomNonce(block)
-	return aead, []byte(recoveryMagic + context), err
+	return aead, []byte(magic + context), err
 }
 
 // SealRollbackPackage encrypts a bounded SQLite recovery ZIP. It is local
