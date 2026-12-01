@@ -1,5 +1,11 @@
 # Development Guide
 
+The existing Ubuntu VM can serve as the deployment lab using the
+[coordinated lab release procedure](ubuntu-lab-release-deployment.md). Run the
+Linux deployment contracts and record candidate provenance, recovery snapshots,
+service health and data-preservation results. A lab deployment does not imply
+production release admission.
+
 For packet/parser changes, replay and mutate the five native Go targets in
 [protocol fuzzing](protocol-fuzzing.md). Preserve minimized failures and the
 original failed result. The dedicated workflow retains per-target JSON evidence;
