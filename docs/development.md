@@ -1,5 +1,17 @@
 # Development Guide
 
+For packet/parser changes, replay and mutate the five native Go targets in
+[protocol fuzzing](protocol-fuzzing.md). Preserve minimized failures and the
+original failed result. The dedicated workflow retains per-target JSON evidence;
+its daily schedule activates only on the default branch.
+
+Admin SAML security regressions use locally signed assertions through the actual
+callback, request tracker and database. Run
+`go test ./internal/adminapi -run TestAdminSAMLSignedResponseSecurity -count=1`
+when changing the SAML library or identity mapping. Foreign XML namespaces,
+missing identity/validation fields, unsigned/tampered assertions and untracked
+responses must not create an admin session.
+
 PostgreSQL backup development uses the [encrypted logical backup/staging guide](postgresql-encrypted-backups.md)
 and `scripts/test_postgres_backup_cli.py`. Run it only against disposable databases
 and never publish its `state/` directory. Actual evidence is in the

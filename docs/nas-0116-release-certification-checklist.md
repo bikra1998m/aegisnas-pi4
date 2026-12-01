@@ -13,10 +13,16 @@ as well as external evidence; none of the unchecked items is completed by plan.
 - [x] Add non-waiving comparison of scanner findings with shipped command imports for both Linux targets.
 - [ ] Execute a passing end-to-end trusted workflow on an actual candidate.
 - [ ] Remediate all blocking dependency findings or approve a governed policy change.
+  December 1: upgrade to upstream crewjam/saml 0.5.2 and its XML/JWT dependencies.
+  Signed callback regression tests exercise the actual signature, request tracker,
+  identity mapping and session path; an assertion with no usable identity is
+  rejected. The [updated Go advisory](https://pkg.go.dev/vuln/GO-2026-6909)
+  identifies 0.5.2 as fixed. Acceptance still requires the current complete
+  committed-source vulnerability gate; a version change alone is not a scan.
   November 23: Go 1.26.11 removes GO-2026-6859, but GO-2026-6909 in crewjam/saml
   remains blocked on both Linux architectures and has an admin SAML call path.
-  No known fixed version or policy waiver is available. See the
-  [current security assessment](reports/2026-11-23-snap-security-github-final.md).
+  At that checkpoint no known fixed version or policy waiver was available. See
+  the [historical security assessment](reports/2026-11-23-snap-security-github-final.md).
   Historical November 5: Go AMD64/ARM64 package scans were clear after the official crypto
   module split, and npm audit was clear after the follow-redirects patch. The
   committed-source dependency gate passed on `0578d45158454b707d0f41ab669741c47343ad84` without a policy waiver.

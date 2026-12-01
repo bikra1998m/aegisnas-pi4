@@ -100,7 +100,7 @@ func ParseCiscoAVPair(raw string) (CiscoAVPair, error) {
 		left = strings.TrimSpace(left[:hash])
 	}
 	pair.Name = strings.ToLower(left)
-	if !validCiscoAVPairToken(pair.Namespace) || !validCiscoAVPairToken(pair.Name) {
+	if pair.Name == "" || !validCiscoAVPairToken(pair.Namespace) || !validCiscoAVPairToken(pair.Name) {
 		return CiscoAVPair{}, fmt.Errorf("Cisco-AVPair contains an invalid namespace or name")
 	}
 	pair.Kind, pair.Semantic, pair.Direction = classifyCiscoAVPair(pair)

@@ -1,5 +1,18 @@
 # Enterprise NAS/AAA Master Implementation Roadmap
 
+December 1 continuation: upstream `crewjam/saml` 0.5.2 replaces the affected
+0.5.1 dependency; signed callback regressions cover namespace isolation,
+malformed assertions, request tracking and identity rejection. NAS-0122 now has
+five native Go mutation targets, retained regression seeds and a bounded CI
+workflow. Seed review reproduced and repaired nested VSA OID ancestry loss and
+empty Cisco AVPair names. NAS-0122 advances from Missing to **Partial**, leaving
+**90 Complete / 22 Partial / 23 Missing**. Full corpus/transport coverage,
+sustained campaigns and assigned triage governance remain open. See
+[protocol fuzzing](protocol-fuzzing.md). NAS-0116 and NAS-0008 remain Partial;
+production signing/activation, full-image remediation, hardware labs, independent
+reviews and sustained soak remain required. Earlier dated counts below describe
+their original execution checkpoints.
+
 November 23 PostgreSQL recovery continuation: encrypted logical backups and
 authenticated private staging now have real Windows/Ubuntu restore evidence,
 including concurrent writes, table contents, large objects, sequence values,

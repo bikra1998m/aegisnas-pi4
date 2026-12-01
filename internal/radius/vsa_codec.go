@@ -413,7 +413,9 @@ func firstSpecForType(specs []VendorAttributeSpec, vendorID, typ uint32, parentO
 			continue
 		}
 		if len(parentOID) > 0 {
-			if hasOIDPrefix(spec.OIDPath, parentOID) {
+			// A nested type belongs to the immediate child of this container.
+			// An ancestor with the same type number is not its schema entry.
+			if len(spec.OIDPath) == len(parentOID)+1 && hasOIDPrefix(spec.OIDPath, parentOID) {
 				return spec
 			}
 			continue

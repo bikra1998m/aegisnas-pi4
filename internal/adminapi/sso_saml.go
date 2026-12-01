@@ -116,7 +116,15 @@ func handleAdminSSOCallbackSAML(w http.ResponseWriter, r *http.Request, cfg *con
 
 	claims, groups, username := claimsFromSAMLAssertion(assertion, cfg.Integrations.AdminSSO.GroupsClaim)
 	if username == "" {
-		username = "saml-admin"
+		// A valid signature authenticates the assertion, not a fabricated shared
+		// identity. In particular, foreign-namespace NameID/attributes must never
+		// result in a session after the SAML decoder ignores them.
+		_ = db.UpsertRuntimeStatus(adminSSOComponent, "degraded", "Admin SAML assertion has no usable identity.", map[string]any{
+			"provider": cfg.Integrations.AdminSSO.Provider,
+		})
+		auditSSOEvent("saml-admin", "admin_sso_login", "SAML assertion has no usable identity", "failed", r.RemoteAddr)
+		redirectLoginError(w, r, "Single sign-on response did not identify an admin account.")
+		return
 	}
 	subject := adminSSOSubject(cfg.Integrations.AdminSSO.Provider, username)
 	identity, err := syncAdminPrincipalFromClaims(cfg, cfg.Integrations.AdminSSO.Provider, subject, claims, groups)
