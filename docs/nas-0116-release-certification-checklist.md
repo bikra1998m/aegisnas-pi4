@@ -12,13 +12,17 @@ as well as external evidence; none of the unchecked items is completed by plan.
 - [x] Route both expected signed CI candidates through policy-bound admission before uploading them; retain receipts. Workflow execution remains unchecked below.
 - [x] Add non-waiving comparison of scanner findings with shipped command imports for both Linux targets.
 - [ ] Execute a passing end-to-end trusted workflow on an actual candidate.
-- [ ] Remediate all blocking dependency findings or approve a governed policy change.
+- [x] Remediate all blocking dependency findings or approve a governed policy change.
   December 1: upgrade to upstream crewjam/saml 0.5.2 and its XML/JWT dependencies.
   Signed callback regression tests exercise the actual signature, request tracker,
   identity mapping and session path; an assertion with no usable identity is
   rejected. The [updated Go advisory](https://pkg.go.dev/vuln/GO-2026-6909)
-  identifies 0.5.2 as fixed. Acceptance still requires the current complete
-  committed-source vulnerability gate; a version change alone is not a scan.
+  identifies 0.5.2 as fixed. React Router 7.18.5 also remediates the two advisory
+  findings exposed by the first December 1 hosted run. The complete clean-source
+  gate passed on `da5940f50fc7262c3d3c2af76648ff4b36ed01ae`: zero Go findings on
+  Linux AMD64/ARM64 and zero npm findings, without a policy waiver. See the
+  [current evidence](reports/2026-12-01-roadmap-readiness.md). This dependency
+  checkbox does not close OS/image, trusted signing or activation acceptance.
   November 23: Go 1.26.11 removes GO-2026-6859, but GO-2026-6909 in crewjam/saml
   remains blocked on both Linux architectures and has an admin SAML call path.
   At that checkpoint no known fixed version or policy waiver was available. See
@@ -59,4 +63,5 @@ as well as external evidence; none of the unchecked items is completed by plan.
 - [ ] Complete builder/security review, release permission review and recovery drills.
 
 See [supply-chain-release-security.md](supply-chain-release-security.md).
-Current evidence and blockers: [November 23 hosted and OS validation](reports/2026-11-23-snap-security-github-final.md).
+Current dependency and regression evidence: [December 1 continuation](reports/2026-12-01-roadmap-readiness.md).
+Historical OS/image blockers: [November 23 validation](reports/2026-11-23-snap-security-github-final.md).

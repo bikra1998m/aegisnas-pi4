@@ -1,0 +1,416 @@
+{
+  "source_commit": "da5940f50fc7262c3d3c2af76648ff4b36ed01ae",
+  "note": "Hashes of retained local outputs and decoded hosted logs; not a release signature or independent review",
+  "files": [
+    {
+      "path": ".tmp/roadmap-20261201/build-vm-adminapi.json",
+      "bytes": 253,
+      "sha256": "ec0053edbd2f56d98a4bd2e84fb01253bb953c6677ef2c7311ee21178fc45d2c"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/build-vm-adminapi.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/build-vm-adminapi.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/build-vm-radius.json",
+      "bytes": 248,
+      "sha256": "cf0881377286ae47fe1b533254d07915f37e94f6b9ba9df1552b071610a666c4"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/build-vm-radius.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/build-vm-radius.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/dependency-security.json",
+      "bytes": 290,
+      "sha256": "72d3c38581c25a7a2fd393c88292f7efbf8e0a5438c0a99eb0980fbc2f107107"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/dependency-security.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/dependency-security.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/frontend-build.json",
+      "bytes": 209,
+      "sha256": "27153999aa68d1148ff5324b954e270e0d39b0e4899ae6f8ac6e8299aa9766f0"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/frontend-build.stderr",
+      "bytes": 360,
+      "sha256": "351b524197fb492920789369e7f1a271420c757633fbb553b280a181ac4c31a4"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/frontend-build.stdout",
+      "bytes": 412,
+      "sha256": "4a6290f7aa5189e27addb1caac81c0e0193cfdf9f564c2a4d73d8645a55e39b4"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/FuzzVendorAttributeDecode.json",
+      "bytes": 290,
+      "sha256": "43fa3f74ad9505003d94ce1e9f9e7d3a6feb884847f59e3f28ee76f8b2431bed"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/FuzzVendorAttributeDecode.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/FuzzVendorAttributeDecode.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-142603785398.log",
+      "bytes": 27957,
+      "sha256": "6a016903160ace20c28cd3ddca856d3fc9bb309908887285f02c14f2b36e487d"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-142603785691.log",
+      "bytes": 27908,
+      "sha256": "387d1356501b9dfbfe0fd8808c0392ca4e96cbf2abcb4301648c07251b97349e"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-142603785712.log",
+      "bytes": 27823,
+      "sha256": "9ea1dbd4c579eee005af0a8e351fac26c725eca625ef75cfbf49639820e047d0"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-142603786016.log",
+      "bytes": 27907,
+      "sha256": "17c0c66e3dfd720e38812017166319ac576c418b2315644ffb10fcd552792c83"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-142603786030.log",
+      "bytes": 27676,
+      "sha256": "faad6fe5affeb92ad5e2ab52210e3280d90e0c74026a3fa3b96e2458b2540015"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608688788.log",
+      "bytes": 25130,
+      "sha256": "bdb0fe8de586964ab5fa83cfcc69dd27fcdf3ef41c4efeeee1fc14b880379449"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608689221.log",
+      "bytes": 25298,
+      "sha256": "e70c2b1cc0d9fc19c2a1c9361a3a7535a3283f9c6760420c1f7e49813820e622"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608689259.log",
+      "bytes": 25281,
+      "sha256": "6577d194039ec915d651d58564641f5aabacb8b6dbf90fbf7d1e425f55f0e42d"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608689310.log",
+      "bytes": 25343,
+      "sha256": "1524ba533fd0b2daac71737b9a7761129b57be35a6ec3facd514c4357329ca8e"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608689368.log",
+      "bytes": 25298,
+      "sha256": "cc1efd5013424a74ecb014fbacc524692c5ec412aa4a1a13e9c9f45ce80a638d"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608689545.log",
+      "bytes": 1765174,
+      "sha256": "26f1cf02b1f9e0274ca77fe8fcd015e6d10e188d6dcca1c819e8aadcda99833b"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608690049.log",
+      "bytes": 109738,
+      "sha256": "51f5e5e23cc29fd9cfbdc2988891eee9d79d9301420b9ea14511a54d0dfa5043"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608690073.log",
+      "bytes": 46879,
+      "sha256": "f6d57ccae937833389cf8407fccdd9f544d2964af38ebc2a6726d84ac3a80b76"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608690569.log",
+      "bytes": 261445,
+      "sha256": "5959c7a8f5b4431981faf91c8e351efff6496a2f011d96e903f2b91cf9850093"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608691227.log",
+      "bytes": 68524,
+      "sha256": "0c49056cc4db9d643c53cbcf02f3b989edffdd6eaa8e4b6943d50cd9eb1ccef4"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-final-142608691302.log",
+      "bytes": 263207,
+      "sha256": "2d9372cb7a7712e41206ddee40fda5d0713f4b1d17a10d02eec2235f6a8aa83b"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-initial-backend.log",
+      "bytes": 1767861,
+      "sha256": "e742a253da5c8ee0f9a036cb0152a6a557be7bbb04bc69fca94232121f8caacb"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/github-security-initial.log",
+      "bytes": 54554,
+      "sha256": "7af9f25a0caf36470c5f1a7b6817d06154b2be5f848681c77ca242de0a95b8e5"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/go-full.json",
+      "bytes": 290,
+      "sha256": "3f7835dfffcdff21b5a2edf0ab5feb9cc2a2d29f703e2d56acd5cc66e37cec9d"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/go-full.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/go-full.stdout",
+      "bytes": 343403,
+      "sha256": "e569a8d092fbf15c949838f238aeacf8f55773297429c486b29a146b5c4c9da9"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/hosted-final-status.json",
+      "bytes": 2894,
+      "sha256": "0f2bcee5afddfed2bd59bb80673bc877422bac1c791acafa25408a4233b5b5af"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/live-vm.json",
+      "bytes": 4793,
+      "sha256": "5bc70cdecb12c0efb83fe9c00c8b472c3a4784310bf1bcb7fe83f89ce6898ddd"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/live-vm.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/live-vm.stdout",
+      "bytes": 4563,
+      "sha256": "4b61ee67e88f214b7030b5b6105d970657b8b70eb42f71dace89090c5d182ee7"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/npm-initial.json",
+      "bytes": 2242,
+      "sha256": "cf2c68e08a7b80b83ebc80a8ff8c6e37e72f8868216a6de302f3fb2e55ffa844"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/npm-patched.json",
+      "bytes": 268,
+      "sha256": "56ef214b5424e79768b48316d3a6e236ad113b259de35a50364ba45a0368f99e"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/npm-patched.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/npm-patched.stdout",
+      "bytes": 364,
+      "sha256": "aafe24e4e7e1056107a69edf1ebfe4945e27d6b395d74b490594a94ad0c5140a"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/protocol-fixed.json",
+      "bytes": 256,
+      "sha256": "d7999ad1d9073c017b090fe96203599a22709488ca2e3452aef6af2ed3b0171a"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/protocol-fixed.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/protocol-fixed.stdout",
+      "bytes": 44007,
+      "sha256": "ee715aa25b3ab43d9c02275a8d9adfa5063bc8f4439fd14af00387ee1cfd7842"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/protocol-regressions-before.json",
+      "bytes": 279,
+      "sha256": "db60029a6c968e19f4b12830697304c76d2fff95119c0b237f6e7984fcbc36b1"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/protocol-regressions-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/protocol-regressions-before.stdout",
+      "bytes": 720,
+      "sha256": "f1c070c5bb0b7a5462ad4646b73a55c8b711969e1fccc5f99548cb05b5bcd0f5"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/protocol-seeds.json",
+      "bytes": 242,
+      "sha256": "d8185fb09b7ac14ee855453244b322fcf51c2d7c056678e8f202d89e70e4f752"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/protocol-seeds.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/protocol-seeds.stdout",
+      "bytes": 60,
+      "sha256": "c6983ffd42b64edcac83de073e671aba880e6f92f23906894fe141c4d8b331af"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/publication-router.json",
+      "bytes": 280,
+      "sha256": "3d5764f384b53cde500124eae8e8c38e3a511b7824b396f5c4f024fd0b2ba841"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/publication.json",
+      "bytes": 2540,
+      "sha256": "7506575e51173c60b6be4dd95bf3b25376b8ccf7e72c14e0d3d18cc9e9b8e6b9"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/saml-targeted.json",
+      "bytes": 293,
+      "sha256": "e3dde4237be0cad22e3c9711c151caeead1c363acadb2bd543b18f66aa21c119"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/saml-targeted.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/saml-targeted.stdout",
+      "bytes": 63,
+      "sha256": "e41122bcf3b5a4209e6d21367174e38e80d0e9964d72b08414475b9185d69701"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/security-49e8a95.zip",
+      "bytes": 201415,
+      "sha256": "b15dd2f519f74031dcfcbe675382619386b74ce6838ca36952f73956b1be2cdf"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/security-da5940f.zip",
+      "bytes": 214790,
+      "sha256": "abacbbc52d7132f11a7a420fbfcf68c4a4f79d2b63c14e96a2ddb50fb8d376ad"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/vm-candidate.json",
+      "bytes": 3989,
+      "sha256": "f6c8cef07ff2ab4a7898c420a170eca47d0b1e8b5cac5a67dd6343500eda3af3"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/vm-protocol-seeds.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/vm-protocol-seeds.stdout",
+      "bytes": 5251,
+      "sha256": "c0344de3d2dba146c9f5a96aaa7471d50ad3933a8b1a3f8f676ed0e364a5a729"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/vm-saml.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/vm-saml.stdout",
+      "bytes": 3859,
+      "sha256": "01f2403cf0fffc8956dd1ab896a41ddfacb19a61c5e46abefea8804bf54b81e8"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/vm-source-binding.json",
+      "bytes": 225,
+      "sha256": "c187eb15eda560c375ac02f75ee89dd5d6fde4e732a7131522628795ca3e3faa"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows-fuzz-summary.json",
+      "bytes": 707,
+      "sha256": "c61343665de6ac306b614ab4df32959ff0384848eba6aee8ba9d3636b105eec3"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzCiscoAVPair.json",
+      "bytes": 302,
+      "sha256": "bb57bb1a76779deb8b5638b81f5bd6f2abea1a0d4f2d4eebdb071846dc281433"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzCiscoAVPair.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzCiscoAVPair.stdout",
+      "bytes": 4394,
+      "sha256": "bf9ab20673831d59242de6fab13e65208b74e44953b734ab6a041be1a2bccba4"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzGroupedVendorDepth.json",
+      "bytes": 310,
+      "sha256": "380626a62301e5f41e5ce10808b6069acf3e162f0c449e253868a442594c13c7"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzGroupedVendorDepth.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzGroupedVendorDepth.stdout",
+      "bytes": 4262,
+      "sha256": "d13781463ad3a6e0f2984cc521255377ae3f250fd5f82d8bbecf0e2c5f9e7c60"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzRadiusPacketValidation.json",
+      "bytes": 313,
+      "sha256": "8076c35a5a91a4bad54cd3eba3781448940e5fc65529f3a0d855f8a580e5bf75"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzRadiusPacketValidation.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzRadiusPacketValidation.stdout",
+      "bytes": 4581,
+      "sha256": "27a3dd762f0d53a594732d86e5c090d675ec01e9026829983a926ff1659ff739"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzVendorAttributeDecode.json",
+      "bytes": 312,
+      "sha256": "731854b268f0b7569af49bdfe68fbcbe8d236f33752d090f10ff7a4544eb5311"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzVendorAttributeDecode.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzVendorAttributeDecode.stdout",
+      "bytes": 4549,
+      "sha256": "784461acf64d6f901d6f766c531cafcb7b79828a9abcdef45b75117982417271"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzVendorAttributeRoundTrip.json",
+      "bytes": 316,
+      "sha256": "1f790ce9b6da829b8b1e3a40ac9279310f2ffce61614cfb208ab242760260a4a"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzVendorAttributeRoundTrip.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/roadmap-20261201/windows2-FuzzVendorAttributeRoundTrip.stdout",
+      "bytes": 4619,
+      "sha256": "e6acdb6907bb7b448a65a4bcdfa61c73f7869a1c780690458e4c3700ae56f0fe"
+    }
+  ]
+}

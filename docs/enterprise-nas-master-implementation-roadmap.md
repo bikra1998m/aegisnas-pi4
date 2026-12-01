@@ -10,8 +10,11 @@ empty Cisco AVPair names. NAS-0122 advances from Missing to **Partial**, leaving
 sustained campaigns and assigned triage governance remain open. See
 [protocol fuzzing](protocol-fuzzing.md). NAS-0116 and NAS-0008 remain Partial;
 production signing/activation, full-image remediation, hardware labs, independent
-reviews and sustained soak remain required. Earlier dated counts below describe
-their original execution checkpoints.
+reviews and sustained soak remain required. The complete dependency gate passed
+on `da5940f50fc7262c3d3c2af76648ff4b36ed01ae` after React Router 7.18.5 remediation.
+See [executed results and remaining gates](reports/2026-12-01-roadmap-readiness.md)
+and [all 135 current milestone assessments](reports/2026-12-01-roadmap-milestones.csv).
+Earlier dated counts below describe their original execution checkpoints.
 
 November 23 PostgreSQL recovery continuation: encrypted logical backups and
 authenticated private staging now have real Windows/Ubuntu restore evidence,

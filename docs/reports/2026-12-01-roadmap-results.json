@@ -1,0 +1,486 @@
+{
+  "generated_at": "2026-12-01T11:58:07.838706+00:00",
+  "source_commit": "da5940f50fc7262c3d3c2af76648ff4b36ed01ae",
+  "implementation_commit": "49e8a95e53ca77f3787041e4137642b6094ee58b",
+  "branch": "codex/roadmap-checkpoint-20261105",
+  "roadmap_counts": {
+    "Complete": 90,
+    "Partial": 22,
+    "Missing": 23
+  },
+  "release_status": "BLOCKED",
+  "local": {
+    "saml-targeted": {
+      "argv": [
+        "go",
+        "test",
+        "./internal/adminapi",
+        "-run",
+        "TestAdminSAMLSignedResponseSecurity|TestHandleAdminSSO",
+        "-count=1",
+        "-timeout=5m"
+      ],
+      "started_at": "2026-12-01T11:06:25.638480+00:00",
+      "exit_code": 0,
+      "seconds": 203.1843137999531
+    },
+    "protocol-fixed": {
+      "argv": [
+        "go",
+        "test",
+        "./internal/radius",
+        "-run",
+        "Fuzz",
+        "-count=1",
+        "-timeout=5m",
+        "-json"
+      ],
+      "started_at": "2026-12-01T11:22:21.279278+00:00",
+      "exit_code": 0,
+      "seconds": 238.41124749998562
+    },
+    "frontend-build": {
+      "argv": [
+        "npm.cmd",
+        "run",
+        "build",
+        "--prefix",
+        "web/admin-ui"
+      ],
+      "started_at": "2026-12-01T11:33:06.092267+00:00",
+      "exit_code": 0,
+      "seconds": 16.434984999941662
+    },
+    "npm-patched": {
+      "argv": [
+        "npm.cmd",
+        "audit",
+        "--prefix",
+        "web/admin-ui",
+        "--json",
+        "--fetch-retries=0",
+        "--fetch-timeout=30000"
+      ],
+      "started_at": "2026-12-01T11:34:13.104410+00:00",
+      "exit_code": 0,
+      "seconds": 2.8615535999415442
+    },
+    "vm-source-binding": {
+      "source_commit": "da5940f50fc7262c3d3c2af76648ff4b36ed01ae",
+      "compared_files": 929,
+      "inputs_sha256": "abeec9991ea3f14c99e47e735c6eee3ddf99682cb003cefced8d1e5d4e4dae59",
+      "mismatches": [],
+      "status": "PASS"
+    }
+  },
+  "windows_fuzz": [
+    {
+      "target": "FuzzCiscoAVPair",
+      "exit_code": 0,
+      "executions": 221662,
+      "wall_seconds": 36.90068069996778
+    },
+    {
+      "target": "FuzzGroupedVendorDepth",
+      "exit_code": 0,
+      "executions": 198996,
+      "wall_seconds": 37.104525300092064
+    },
+    {
+      "target": "FuzzRadiusPacketValidation",
+      "exit_code": 0,
+      "executions": 191049,
+      "wall_seconds": 36.40094219997991
+    },
+    {
+      "target": "FuzzVendorAttributeDecode",
+      "exit_code": 0,
+      "executions": 89902,
+      "wall_seconds": 330.5541464999551
+    },
+    {
+      "target": "FuzzVendorAttributeRoundTrip",
+      "exit_code": 0,
+      "executions": 262440,
+      "wall_seconds": 104.57373109995387
+    }
+  ],
+  "linux_fuzz": [
+    {
+      "target": "FuzzCiscoAVPair",
+      "status": "PASS",
+      "executions": 184765,
+      "elapsed_seconds": 30.05,
+      "job_id": 142608688788
+    },
+    {
+      "target": "FuzzRadiusPacketValidation",
+      "status": "PASS",
+      "executions": 210140,
+      "elapsed_seconds": 30.07,
+      "job_id": 142608689221
+    },
+    {
+      "target": "FuzzGroupedVendorDepth",
+      "status": "PASS",
+      "executions": 177429,
+      "elapsed_seconds": 30.04,
+      "job_id": 142608689259
+    },
+    {
+      "target": "FuzzVendorAttributeRoundTrip",
+      "status": "PASS",
+      "executions": 271391,
+      "elapsed_seconds": 30.1,
+      "job_id": 142608689310
+    },
+    {
+      "target": "FuzzVendorAttributeDecode",
+      "status": "PASS",
+      "executions": 9238,
+      "elapsed_seconds": 31.02,
+      "job_id": 142608689368
+    }
+  ],
+  "postgres": [
+    {
+      "version": "14",
+      "test_events": {
+        "pass": 181
+      },
+      "cli_fixtures": [
+        {
+          "status": "PASS",
+          "counts": {
+            "PASS": 16,
+            "FAIL": 0
+          },
+          "seconds": 9.073029992999977
+        },
+        {
+          "status": "PASS",
+          "counts": {
+            "PASS": 36,
+            "FAIL": 0
+          },
+          "seconds": 9.664931740999975
+        }
+      ],
+      "job_id": 142608690569
+    },
+    {
+      "version": "18",
+      "test_events": {
+        "pass": 181
+      },
+      "cli_fixtures": [
+        {
+          "status": "PASS",
+          "counts": {
+            "PASS": 16,
+            "FAIL": 0
+          },
+          "seconds": 8.033307987
+        },
+        {
+          "status": "PASS",
+          "counts": {
+            "PASS": 36,
+            "FAIL": 0
+          },
+          "seconds": 6.371041228999985
+        }
+      ],
+      "job_id": 142608691302
+    }
+  ],
+  "freeradius_postgres": {
+    "status": "PASS",
+    "checks": {
+      "PASS": 117
+    },
+    "job_id": 142608691227
+  },
+  "dependency_security": {
+    "gate": {
+      "blockers": [],
+      "feature_id": "NAS-0116",
+      "findings": [],
+      "schema_version": 1,
+      "signature_verified": false,
+      "status": "passed"
+    },
+    "source": {
+      "commit": "da5940f50fc7262c3d3c2af76648ff4b36ed01ae",
+      "dirty": false,
+      "inputs": {
+        "go.mod": "d4289c5656d5ab816c58369dde09efa40a1a4af90c6d376ffa6d9346dba2477b",
+        "go.sum": "9900b509aa30aa0747d4c9cb70c79aa6c9017bcf630e138fb8001f83bbfe4d75",
+        "go.work": "26babfe3edfae2633bd8596f5f4f1e6c52acd4d9b0c156722295b3837b82d5d5",
+        "go.work.sum": "9537b87f298bf8498e916fea9fc3f374d1bad395a5c677129942579186f8dcbf",
+        "web/admin-ui/package-lock.json": "abeed7d7e27f0bd145e5fdd8a04f7d9961e4e80468b552da18b60115d54c5a14",
+        "web/admin-ui/package.json": "6e5d2843b30262039be32d15df35c81a2a2b15b958c67e0581189ce062c2c067"
+      },
+      "tree_sha256": "697bf6020e9ffce21294046a449ca83936dfd91fdebcc0592141563fa38e921c"
+    },
+    "artifact_id": 15484316576,
+    "archive_sha256": "abacbbc52d7132f11a7a420fbfcf68c4a4f79d2b63c14e96a2ddb50fb8d376ad",
+    "go_components": 65,
+    "npm_components": 184
+  },
+  "recovery": {
+    "recovery-cli": {
+      "status": "PASS",
+      "counts": {
+        "PASS": 24,
+        "FAIL": 0,
+        "SKIPPED": 0
+      },
+      "seconds": 2.080664393999996
+    },
+    "legacy-backup-cli": {
+      "status": "PASS",
+      "counts": {
+        "PASS": 37,
+        "FAIL": 0,
+        "SKIPPED": 0
+      },
+      "seconds": 9.312038196000003
+    }
+  },
+  "vm_candidate": {
+    "source_binding": {
+      "source_commit": "da5940f50fc7262c3d3c2af76648ff4b36ed01ae",
+      "compared_files": 929,
+      "inputs_sha256": "abeec9991ea3f14c99e47e735c6eee3ddf99682cb003cefced8d1e5d4e4dae59",
+      "mismatches": [],
+      "status": "PASS"
+    },
+    "commands": [
+      {
+        "name": "saml",
+        "exit_code": 0,
+        "seconds": 1.8516861000098288,
+        "pass_events": 26,
+        "fail_events": 0,
+        "skip_events": 0
+      },
+      {
+        "name": "protocol-seeds",
+        "exit_code": 0,
+        "seconds": 0.9668270000256598,
+        "pass_events": 56,
+        "fail_events": 0,
+        "skip_events": 0
+      }
+    ],
+    "scope": "Isolated candidate SAML and fuzz-seed tests; no deployment, service restart or production database use",
+    "services_unchanged": true,
+    "status": "PASS",
+    "binary_sha256": {
+      "adminapi-linux.test": "560f5c86a6755ea9c525730860478c1ecdb9d2bc15c194e972fb34fff2ee9401",
+      "radius-linux.test": "29b2f87d4ec5bc93a8530e75252b1c29b4fb36004bf4159140b3080690e63630"
+    }
+  },
+  "vm_continuity": {
+    "status": "PASS",
+    "checks": 15,
+    "services_unchanged": true,
+    "deployment_commit": "7004511cfbea5f30d53db9b6ac768e059d7cfaf1",
+    "http_seconds": {
+      "8080/health": 0.013016,
+      "8081/health": 0.012598,
+      "8082/health": 0.010964,
+      "8083/health": 0.006016,
+      "8085/health": 0.005579,
+      "8087/health": 0.003515,
+      "8083/api/v1/roles": 0.001152
+    }
+  },
+  "initial_failures": {
+    "parser_seed_failures": {
+      "argv": [
+        "go",
+        "test",
+        "./internal/radius",
+        "-run",
+        "^FuzzGroupedVendorDepth$|^FuzzCiscoAVPair$",
+        "-count=1",
+        "-timeout=5m"
+      ],
+      "started_at": "2026-12-01T11:10:41.644293+00:00",
+      "exit_code": 1,
+      "seconds": 73.10423290007748
+    },
+    "security_workflow": {
+      "run_id": 46636363775,
+      "source_commit": "49e8a95e53ca77f3787041e4137642b6094ee58b",
+      "status": "FAIL",
+      "cause": "React Router dependency findings; remediated by the later 7.18.5 update"
+    },
+    "interrupted_local_runs": {
+      "go-full": {
+        "status": "INTERRUPTED",
+        "exit_code": null,
+        "reason": "Local process ended during chat/environment interruption before a completion receipt was written. Retained stdout/stderr are partial evidence, not a passing result.",
+        "recorded_at": "2026-12-01T11:22:08.112385+00:00"
+      },
+      "FuzzVendorAttributeDecode": {
+        "status": "INTERRUPTED",
+        "exit_code": null,
+        "reason": "Local process ended during chat/environment interruption before a completion receipt was written. Retained stdout/stderr are partial evidence, not a passing result.",
+        "recorded_at": "2026-12-01T11:22:08.112760+00:00"
+      },
+      "dependency-security": {
+        "status": "INTERRUPTED",
+        "exit_code": null,
+        "reason": "Local process ended during chat/environment interruption before a completion receipt was written. Retained stdout/stderr are partial evidence, not a passing result.",
+        "recorded_at": "2026-12-01T11:22:08.113473+00:00"
+      }
+    }
+  },
+  "hosted_go": {
+    "events": {
+      "pass": 1627,
+      "skip": 5
+    },
+    "skips": [
+      {
+        "package": "github.com/yourorg/aegisnas-pi4/internal/db",
+        "test": "TestSQLitePostgreSQLConversionLive"
+      },
+      {
+        "package": "github.com/yourorg/aegisnas-pi4/internal/db",
+        "test": "TestPostgreSQLLiveMigrationsAndRollback"
+      },
+      {
+        "package": "github.com/yourorg/aegisnas-pi4/internal/radius",
+        "test": "TestPostgreSQLAccountingLiveFixture"
+      },
+      {
+        "package": "github.com/yourorg/aegisnas-pi4/internal/radius",
+        "test": "TestPostgreSQLModuleLiveFixture"
+      },
+      {
+        "package": "github.com/yourorg/aegisnas-pi4/internal/vendoridentity",
+        "test": "TestLiveIANAAssignment"
+      }
+    ],
+    "packages_passed": 40,
+    "package_failures": 0
+  },
+  "workflows": [
+    {
+      "id": 46637767085,
+      "name": "Protocol fuzzing",
+      "head_sha": "da5940f50fc7262c3d3c2af76648ff4b36ed01ae",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46637767085",
+      "jobs": [
+        {
+          "id": 142608688788,
+          "name": "fuzz (FuzzCiscoAVPair)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 142608689221,
+          "name": "fuzz (FuzzRadiusPacketValidation)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 142608689259,
+          "name": "fuzz (FuzzGroupedVendorDepth)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 142608689310,
+          "name": "fuzz (FuzzVendorAttributeRoundTrip)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 142608689368,
+          "name": "fuzz (FuzzVendorAttributeDecode)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 46637767158,
+      "name": "PostgreSQL runtime compatibility",
+      "head_sha": "da5940f50fc7262c3d3c2af76648ff4b36ed01ae",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46637767158",
+      "jobs": [
+        {
+          "id": 142608690569,
+          "name": "runtime (14)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 142608691227,
+          "name": "radius-accounting",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 142608691302,
+          "name": "runtime (18)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 46637767166,
+      "name": "Release candidate security",
+      "head_sha": "da5940f50fc7262c3d3c2af76648ff4b36ed01ae",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46637767166",
+      "jobs": [
+        {
+          "id": 142608690049,
+          "name": "evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 142613807632,
+          "name": "attest",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "id": 46637767231,
+      "name": "CI",
+      "head_sha": "da5940f50fc7262c3d3c2af76648ff4b36ed01ae",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46637767231",
+      "jobs": [
+        {
+          "id": 142608689545,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 142608690073,
+          "name": "frontend",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}
