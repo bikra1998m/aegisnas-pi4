@@ -9,7 +9,7 @@ python3 scripts/release_security.py check --output build/security --require-clea
 [[ -s web/admin-ui/dist/index.html ]] || { echo 'build the admin UI first' >&2; exit 1; }
 mkdir -p build/candidate
 python3 - <<'PY'
-import json
+import json, uuid
 from pathlib import Path
 boms = [json.loads(Path('build/security/' + name + '-sbom.json').read_text()) for name in ('go', 'npm')]
 components = [item for bom in boms for item in [bom['metadata']['component'], *bom['components']]]
@@ -17,6 +17,7 @@ refs = [item['bom-ref'] for item in components if 'bom-ref' in item]
 if len(refs) != len(set(refs)):
     raise SystemExit('duplicate component references in combined SBOM')
 bom = {'bomFormat': 'CycloneDX', 'specVersion': '1.6', 'version': 1,
+       'serialNumber': 'urn:uuid:' + str(uuid.uuid4()),
        'metadata': {'component': {'type': 'application', 'name': 'AegisNAS Pi4'}},
        'components': components,
        'dependencies': [item for source in boms for item in source.get('dependencies', [])]}
