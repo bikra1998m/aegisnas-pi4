@@ -49,6 +49,13 @@ rejected. Snapshot limits are 4 GiB and 100,000 entries per selected tree, with
 an aggregate byte/space check before maintenance. Use another recovery mechanism
 if the installation exceeds these bounds.
 
+Generated FreeRADIUS files use mode 0640 and the group of the packaged RADIUS
+configuration directory. This lets the daemon read root-created dictionaries
+without exposing configuration secrets to every local account. Packaged relative
+module symlinks are retained; the writer rejects paths outside that directory,
+hard links and special files. The configuration directory must therefore retain
+the daemon-readable group assigned by the Ubuntu package.
+
 After a successful snapshot it switches the binary/UI paths to the versioned
 candidate, applies the migration, restarts only previously active managed units,
 and checks service state and health endpoints. Previously inactive AI/telemetry

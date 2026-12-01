@@ -29,7 +29,16 @@ func TestRadiusConfigRemovesWorldReadOnReplacement(t *testing.T) {
 	if err := os.WriteFile(path, []byte("old-long-content"), 0644); err != nil {
 		t.Fatal(err)
 	}
-	if err := writeRadiusConfigFile(path, "secret"); err != nil {
+	root, err := os.OpenRoot(filepath.Dir(path))
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer root.Close()
+	groupID, err := radiusConfigGroup(root)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := writeRadiusConfigFile(root, filepath.Base(path), "secret", groupID); err != nil {
 		t.Fatal(err)
 	}
 	content, err := os.ReadFile(path)

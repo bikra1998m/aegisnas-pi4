@@ -32,6 +32,18 @@ func ApplyConfig(cfg *config.Config) error {
 	}
 
 	raddb := ConfigDir()
+	if err := os.MkdirAll(raddb, 0755); err != nil {
+		return fmt.Errorf("create FreeRADIUS config directory: %w", err)
+	}
+	root, err := os.OpenRoot(raddb)
+	if err != nil {
+		return fmt.Errorf("open FreeRADIUS config directory: %w", err)
+	}
+	defer root.Close()
+	groupID, err := radiusConfigGroup(root)
+	if err != nil {
+		return fmt.Errorf("read FreeRADIUS config group: %w", err)
+	}
 	files := map[string]string{
 		filepath.Join(raddb, "clients.conf"):                      fullCfg.ClientsConf,
 		filepath.Join(raddb, "dictionary"):                        fullCfg.Dictionary,
@@ -49,13 +61,18 @@ func ApplyConfig(cfg *config.Config) error {
 	}
 
 	for path, content := range files {
-		if err := os.MkdirAll(filepath.Dir(path), 0755); err != nil {
+		name, err := filepath.Rel(raddb, path)
+		if err != nil {
+			return err
+		}
+		if err := root.MkdirAll(filepath.Dir(name), 0755); err != nil {
 			return fmt.Errorf("create dir for %s: %w", path, err)
 		}
 		// Configuration can contain resolved SQL, LDAP and RADIUS secrets.
-		// Preserve file ownership/group (including packaged module symlinks),
-		// but remove world access before replacing any secret-bearing content.
-		if err := writeRadiusConfigFile(path, content); err != nil {
+		// Preserve the owner and packaged module symlinks, but use raddb's
+		// daemon-readable group. A root-created dictionary otherwise becomes
+		// unreadable to FreeRADIUS when world access is removed.
+		if err := writeRadiusConfigFile(root, name, content, groupID); err != nil {
 			return fmt.Errorf("write %s: %w", path, err)
 		}
 	}
@@ -72,20 +89,38 @@ func ApplyConfig(cfg *config.Config) error {
 	return nil
 }
 
-func writeRadiusConfigFile(path, content string) error {
-	f, err := os.OpenFile(path, os.O_WRONLY|os.O_CREATE, 0640)
+func writeRadiusConfigFile(root *os.Root, name, content string, groupID int) error {
+	f, err := root.OpenFile(name, os.O_WRONLY|os.O_CREATE|radiusConfigOpenFlags, 0600)
 	if err != nil {
 		return err
 	}
 	defer f.Close()
+	info, err := f.Stat()
+	if err != nil {
+		return err
+	}
+	if !info.Mode().IsRegular() || !radiusConfigSingleLink(info) {
+		return fmt.Errorf("FreeRADIUS configuration must be a regular, single-link file")
+	}
+	// Restrict the file before changing its group or writing resolved secrets.
+	if err := f.Chmod(0600); err != nil {
+		return err
+	}
+	if groupID >= 0 {
+		if err := f.Chown(-1, groupID); err != nil {
+			return err
+		}
+	}
 	if err := f.Chmod(0640); err != nil {
 		return err
 	}
 	if err := f.Truncate(0); err != nil {
 		return err
 	}
-	_, err = f.WriteString(content)
-	return err
+	if _, err := f.WriteString(content); err != nil {
+		return err
+	}
+	return f.Sync()
 }
 
 func validateRadiusConfig() error {
