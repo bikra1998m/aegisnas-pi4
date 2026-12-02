@@ -1,0 +1,842 @@
+{
+  "generated_at": "2026-12-02T11:18:10.001140+00:00",
+  "implementation_commit": "e67c5d17611eec962ad2dac98d880e3f5a0004cf",
+  "application_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+  "deployment_tool_directory": "/opt/aegisnas/deploy-tools/452f17109c695845",
+  "archive_sha256": "8858e2e502e872462461ac4888ab40dc04a77c97783321725db224ed77d5dbdb",
+  "signed_build_run_id": 46659341284,
+  "release_sequence": 14,
+  "hosted_runs": [
+    {
+      "id": 46866569873,
+      "name": "Protocol fuzzing",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46866569873",
+      "source_commit": "e67c5d17611eec962ad2dac98d880e3f5a0004cf"
+    },
+    {
+      "id": 46866570001,
+      "name": "PostgreSQL runtime compatibility",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46866570001",
+      "source_commit": "e67c5d17611eec962ad2dac98d880e3f5a0004cf"
+    },
+    {
+      "id": 46866569840,
+      "name": "Release candidate security",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46866569840",
+      "source_commit": "e67c5d17611eec962ad2dac98d880e3f5a0004cf"
+    },
+    {
+      "id": 46866570065,
+      "name": "CI",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46866570065",
+      "source_commit": "e67c5d17611eec962ad2dac98d880e3f5a0004cf"
+    }
+  ],
+  "hosted_go": {
+    "pass": 1637,
+    "skip": 5,
+    "fail": 0
+  },
+  "hosted_go_skips": [
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/db",
+      "test": "TestSQLitePostgreSQLConversionLive"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/db",
+      "test": "TestPostgreSQLLiveMigrationsAndRollback"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/radius",
+      "test": "TestPostgreSQLAccountingLiveFixture"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/radius",
+      "test": "TestPostgreSQLModuleLiveFixture"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/vendoridentity",
+      "test": "TestLiveIANAAssignment"
+    }
+  ],
+  "hosted_python": {
+    "pass": 200,
+    "skip": 0,
+    "fail": 0
+  },
+  "hosted_browser": {
+    "pass": 37,
+    "fail": 0
+  },
+  "windows_python": {
+    "total": 200,
+    "pass": 168,
+    "skip": 32,
+    "fail": 0
+  },
+  "vm_linux_selected_contracts": {
+    "pass": 109,
+    "skip": 0,
+    "fail": 0
+  },
+  "offline_proof": {
+    "status": "PASS",
+    "checks": [
+      {
+        "name": "provenance",
+        "exit_code": 0,
+        "passed": true,
+        "seconds": 0.3507504039998821,
+        "verified_entries": 1
+      },
+      {
+        "name": "sbom",
+        "exit_code": 0,
+        "passed": true,
+        "seconds": 0.2790836610001861,
+        "verified_entries": 1
+      },
+      {
+        "name": "wrong-repository",
+        "exit_code": 1,
+        "passed": true,
+        "seconds": 0.23014827699989837
+      },
+      {
+        "name": "wrong-ref",
+        "exit_code": 1,
+        "passed": true,
+        "seconds": 0.18595352499960427
+      },
+      {
+        "name": "wrong-source",
+        "exit_code": 1,
+        "passed": true,
+        "seconds": 0.15937018800013902
+      },
+      {
+        "name": "wrong-workflow",
+        "exit_code": 1,
+        "passed": true,
+        "seconds": 0.24253632900035882
+      },
+      {
+        "name": "tampered-artifact",
+        "exit_code": 1,
+        "passed": true,
+        "seconds": 0.24496206299954792
+      }
+    ],
+    "network_namespace": "isolated with unshare --net",
+    "github_credentials": "absent; empty GH configuration",
+    "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+    "artifact_sha256": "8858e2e502e872462461ac4888ab40dc04a77c97783321725db224ed77d5dbdb",
+    "verifier": {
+      "verifier_path": "/opt/aegisnas/deploy-tools/gh-2.106.0/gh",
+      "verifier_sha256": "8b9e0e460b7373a42296b83d2683b12af7f2c6e0c7007d01252fc066acbf83cb",
+      "version": "gh version 2.106.0 (2026-11-25)",
+      "trust_directory": "/etc/aegisnas-release-trust/20261202",
+      "material_sha256": {
+        "trusted-root.jsonl": "65ca537f6ed8a47fd0e560c421baa1f6c1efb8b25fc200d8c5c02c0e92eb2b9c",
+        "repository-binding.json": "453b362f6267f592131446d7f2f7cf728cbf06723ac8d96576987555bdb4ba7a",
+        "bundle-utf8.jsonl": "bb939625ede7064fa5948ad9399a99fe71cd3b542f0e07b06f760488a97d6ffd",
+        "retrieval-utf8.json": "6c191fa97f1d9ff030dc3642841129005679b315ce9e19fe57458b40144c24e5"
+      }
+    },
+    "scope": "Verification only; deployment and admission state unchanged"
+  },
+  "node_admission": {
+    "status": "PASS",
+    "commands": [
+      {
+        "name": "initialize",
+        "exit_code": 0
+      },
+      {
+        "name": "admit",
+        "exit_code": 0
+      },
+      {
+        "name": "reverify",
+        "exit_code": 0
+      }
+    ],
+    "policy": "/etc/aegisnas-release-trust/collected-20261202/policy.json",
+    "state": "/var/lib/aegisnas-release-sequence",
+    "destination": "/opt/aegisnas/releases/admitted-320356e-20261202",
+    "network_namespace": "isolated",
+    "github_credentials": "absent",
+    "receipt": {
+      "schema_version": 1,
+      "feature_id": "NAS-0116",
+      "status": "admitted",
+      "verified_at": "2026-12-02T10:48:37.718588+00:00",
+      "artifact_sha256": "8858e2e502e872462461ac4888ab40dc04a77c97783321725db224ed77d5dbdb",
+      "policy_sha256": "da3541f6a21ede249921d34186bf4253f6279c8c97bf1cd8b2e1ef794c5d2db2",
+      "signature_verified_at_admission": true,
+      "predicates": [
+        "https://slsa.dev/provenance/v1",
+        "https://cyclonedx.org/bom"
+      ],
+      "sequence_guard": {
+        "state_id": "241f27146910408a805a3ac277ca0456",
+        "highest_verified_sequence": 14,
+        "artifact_sha256": "8858e2e502e872462461ac4888ab40dc04a77c97783321725db224ed77d5dbdb"
+      },
+      "manifest": {
+        "schema_version": 1,
+        "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+        "repository": "bikra1998m/aegisnas-pi4",
+        "platform": "linux-amd64",
+        "release_sequence": 14
+      }
+    },
+    "reverification": {
+      "schema_version": 1,
+      "feature_id": "NAS-0116",
+      "status": "reverified",
+      "verified_at": "2026-12-02T10:48:45.144778+00:00",
+      "signature_reverified": true,
+      "predicates": [
+        "https://slsa.dev/provenance/v1",
+        "https://cyclonedx.org/bom"
+      ],
+      "artifact_sha256": "8858e2e502e872462461ac4888ab40dc04a77c97783321725db224ed77d5dbdb",
+      "receipt_sha256": "92467384741f7ec7024602dcc88dc4bbb19814be03fba58d5e9bf0991f765b92",
+      "current_policy_sha256": "da3541f6a21ede249921d34186bf4253f6279c8c97bf1cd8b2e1ef794c5d2db2",
+      "state_id": "241f27146910408a805a3ac277ca0456",
+      "manifest": {
+        "schema_version": 1,
+        "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+        "repository": "bikra1998m/aegisnas-pi4",
+        "platform": "linux-amd64",
+        "release_sequence": 14
+      },
+      "payload_files_verified": 33,
+      "bytes_verified": 335501602,
+      "production_activation_authorized": false,
+      "scope": "Point-in-time staged payload verification; no service, database or activation changes"
+    }
+  },
+  "activation": {
+    "transaction": "/opt/aegisnas/.lab-transactions/20261202T110312Z-a8873f76",
+    "phase": "active",
+    "schema_before": 103,
+    "schema_after": 103,
+    "lab_only": true,
+    "production_activation_authorized": false,
+    "signature_verified": true
+  },
+  "live_before_secret_migration": {
+    "status": "PASS",
+    "checks": 56,
+    "api_summaries": {
+      "readiness": {
+        "status": "blocked",
+        "ready": false,
+        "score": 0,
+        "blocking_count": 5,
+        "warning_count": 4,
+        "degraded_count": 17,
+        "passing_count": 68
+      },
+      "release-security": {
+        "status": "admission_recorded",
+        "go_version": "go1.26.11",
+        "signature_reverified": false,
+        "signature_verified_at_admission": true,
+        "current_binary_matches_receipt": true
+      }
+    }
+  },
+  "live_final": {
+    "status": "PASS",
+    "checks": 56,
+    "api_summaries": {
+      "readiness": {
+        "status": "blocked",
+        "ready": false,
+        "score": 0,
+        "blocking_count": 4,
+        "warning_count": 4,
+        "degraded_count": 17,
+        "passing_count": 69
+      },
+      "release-security": {
+        "status": "admission_recorded",
+        "go_version": "go1.26.11",
+        "signature_reverified": false,
+        "signature_verified_at_admission": true,
+        "current_binary_matches_receipt": true
+      }
+    },
+    "checks_detail": [
+      {
+        "name": "build-identity",
+        "passed": true
+      },
+      {
+        "name": "maintenance-interlock-removed",
+        "passed": true
+      },
+      {
+        "name": "aegis-gateway-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-gateway-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-radius-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-radius-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-portal-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-portal-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-session-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-session-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-policy-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-policy-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-admin-api-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-admin-api-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-ai-lite-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-telemetry-state",
+        "passed": true
+      },
+      {
+        "name": "freeradius-state",
+        "passed": true
+      },
+      {
+        "name": "dnsmasq-state",
+        "passed": true
+      },
+      {
+        "name": "radius-permissions:clients.conf",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:dictionary",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:dictionary.aegisnas",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/eap",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/ldap",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/mschap",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/sql",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:proxy.conf",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:sites-enabled/default",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:sites-enabled/inner-tunnel",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:sites-enabled/aegis-radsec",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:users",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "health-8080",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.025616959999751998
+      },
+      {
+        "name": "health-8081",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0030371479988389183
+      },
+      {
+        "name": "health-8082",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0010633539986883989
+      },
+      {
+        "name": "health-8083",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.001429758998710895
+      },
+      {
+        "name": "health-8085",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0014753100003872532
+      },
+      {
+        "name": "health-8087",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0021613290009554476
+      },
+      {
+        "name": "unauthenticated-roles",
+        "passed": true,
+        "status": 401,
+        "seconds": 0.0012809830004698597
+      },
+      {
+        "name": "admin-ui",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0015913869992800755
+      },
+      {
+        "name": "served-ui-index-digest",
+        "passed": true
+      },
+      {
+        "name": "ui-asset:/assets/index-DuzOGpu2.js",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.001452960999813513
+      },
+      {
+        "name": "ui-asset-digest:/assets/index-DuzOGpu2.js",
+        "passed": true
+      },
+      {
+        "name": "ui-asset:/assets/index-D8OCkzOH.css",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0005848710006830515
+      },
+      {
+        "name": "ui-asset-digest:/assets/index-D8OCkzOH.css",
+        "passed": true
+      },
+      {
+        "name": "authenticated-roles",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.006368047999785631
+      },
+      {
+        "name": "authenticated-database",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0015257459999702405
+      },
+      {
+        "name": "authenticated-system-status",
+        "passed": true,
+        "status": 200,
+        "seconds": 3.318497575000947
+      },
+      {
+        "name": "authenticated-readiness",
+        "passed": true,
+        "status": 200,
+        "seconds": 1.7028971370000363
+      },
+      {
+        "name": "authenticated-release-security",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.04243201799909002
+      },
+      {
+        "name": "signed-release-admission-recorded",
+        "passed": true
+      },
+      {
+        "name": "api-binary-matches-admission",
+        "passed": true
+      },
+      {
+        "name": "signature-verified-at-admission",
+        "passed": true
+      },
+      {
+        "name": "api-does-not-claim-fresh-reverification",
+        "passed": true
+      },
+      {
+        "name": "trusted-current-pointer",
+        "passed": true
+      },
+      {
+        "name": "persistent-sequence-preserved",
+        "passed": true
+      },
+      {
+        "name": "transaction-signature-verified",
+        "passed": true
+      },
+      {
+        "name": "live-radius-negative-pap",
+        "passed": true,
+        "exit_code": 1
+      }
+    ]
+  },
+  "authenticated_browser": {
+    "scope": "Existing admin token, read-only dashboard/release views, then logout; no screenshots of authenticated data",
+    "dashboard": "PASS",
+    "signed_admission_display": "PASS",
+    "logout": "PASS",
+    "status": "PASS",
+    "page_errors": [],
+    "server_errors": []
+  },
+  "data_preservation": {
+    "status": "PASS",
+    "before_schema": 103,
+    "after_schema": 103,
+    "core_tables_unchanged": true,
+    "tables": {
+      "local_users": {
+        "before_rows": 2,
+        "after_rows": 2,
+        "contents_match": true
+      },
+      "roles": {
+        "before_rows": 4,
+        "after_rows": 4,
+        "contents_match": true
+      },
+      "vouchers": {
+        "before_rows": 0,
+        "after_rows": 0,
+        "contents_match": true
+      },
+      "bandwidth_profiles": {
+        "before_rows": 4,
+        "after_rows": 4,
+        "contents_match": true
+      },
+      "portal_profiles": {
+        "before_rows": 1,
+        "after_rows": 1,
+        "contents_match": true
+      },
+      "identity_sources": {
+        "before_rows": 3,
+        "after_rows": 3,
+        "contents_match": true
+      }
+    }
+  },
+  "secret_migration": {
+    "phase": "active",
+    "transaction": "/opt/aegisnas/.lab-transactions/20261202T111104Z-secret-refs-96bd6573",
+    "updated_at": "2026-12-02T11:11:15.695676+00:00",
+    "verification": {
+      "admission_status": "admission_recorded",
+      "config_other_values_preserved": true,
+      "credential_values_preserved": true,
+      "database_row_other_values_preserved": true,
+      "readiness": {
+        "blocking_count": 4,
+        "degraded_count": 17,
+        "passing_count": 69,
+        "warning_count": 4
+      },
+      "secret_provider_status": "ready",
+      "secret_provider_summary": {
+        "blocked_count": 0,
+        "inline_count": 0,
+        "missing_count": 0,
+        "provider_error_count": 0,
+        "provider_ready_count": 4,
+        "reference_count": 4,
+        "total_sources": 4,
+        "unsupported_count": 0
+      },
+      "sequence_state_preserved": true
+    },
+    "files": {
+      "lab-radius-shared.secret": {
+        "mode": "0o600",
+        "root_owned": true,
+        "regular_single_link": true
+      },
+      "lab-radius-config-client.secret": {
+        "mode": "0o600",
+        "root_owned": true,
+        "regular_single_link": true
+      },
+      "lab-ldap-bind.secret": {
+        "mode": "0o600",
+        "root_owned": true,
+        "regular_single_link": true
+      },
+      "lab-radius-stored-localhost.secret": {
+        "mode": "0o600",
+        "root_owned": true,
+        "regular_single_link": true
+      }
+    },
+    "generated_configuration_unchanged": {
+      "clients.conf": true,
+      "proxy.conf": true,
+      "mods-enabled/ldap": true
+    },
+    "production-readiness": {
+      "status": "blocked",
+      "ready": false,
+      "score": 0,
+      "blocking_count": 4,
+      "warning_count": 4,
+      "degraded_count": 17,
+      "passing_count": 69,
+      "blocked_checks": [
+        {
+          "key": "radius_outbound_dac_client",
+          "category": "radius",
+          "label": "Outbound CoA And Disconnect Client",
+          "status": "blocked",
+          "summary": "Outbound DAC schema 1 is degraded with 1 request(s), 0 ACK, 0 NAK, 0 error, 1 blocked, 0 immediate attempt(s), 0 queued, 0 retrying, 0 poison, 0% queue utilization, 0 proxy route(s), 0 RadSec route(s), 0 blocked proxy route(s), and 1 active vendor action pack(s).",
+          "recommendation": "Keep radius.dynamic_auth outbound queue, replay, proxy routing, vendor action compiler, NAS ownership checks, HA handoff, confirmation, known-client gates, bounded Proxy-State, and route transport policy enabled; complete the NAS-0042/NAS-0043/NAS-0044/NAS-0045/NAS-0046/NAS-0047 release certification packet-capture and vendor-device checklist before production claims.",
+          "dependencies": [
+            "/api/v1/system/dac-client",
+            "/api/v1/system/dac-client/enqueue",
+            "/api/v1/system/dac-client/history",
+            "/api/v1/system/dac-client/preview",
+            "/api/v1/system/dac-client/replay",
+            "/api/v1/system/dac-client/send",
+            "/api/v1/system/dac-handoff",
+            "/api/v1/system/nas-ownership",
+            "RFC 5176",
+            "RFC 6614",
+            "nas_session_ownership",
+            "radius.dynamic_auth",
+            "radius.dynamic_auth.outbound_proxy_enabled",
+            "radius.dynamic_auth.outbound_vendor_actions_enabled",
+            "radius.upstream.routes",
+            "radius.vendor.compatibility_packs",
+            "radius_dac_handoff_events",
+            "radius_dac_handoff_leases",
+            "radius_outbound_dac_attempts",
+            "radius_outbound_dac_queue",
+            "radius_outbound_dac_queue_attempts",
+            "radius_outbound_dac_requests"
+          ]
+        },
+        {
+          "key": "radius_accounting_services",
+          "category": "radius",
+          "label": "Multi-Service Accounting Correlation",
+          "status": "blocked",
+          "summary": "Accounting service schema 1 is disabled with 0 correlation row(s), 0 active, 0 closed, 0 linked subscriber service(s), 0 Acct-Multi-Session row(s), 0 bearer leg(s), 0 call leg(s), and 0 conflict(s).",
+          "recommendation": "Keep radius.accounting_services enabled, correlate subscriber chains, Class metadata, and Acct-Multi-Session-Id, monitor /api/v1/system/accounting-services, and complete the NAS-0039 release certification checklist before production claims.",
+          "dependencies": [
+            "/api/v1/system/accounting-services",
+            "Acct-Link-Count",
+            "Acct-Multi-Session-Id",
+            "Class",
+            "Service-Type",
+            "radius.accounting_services",
+            "radius_accounting_service_correlations",
+            "subscriber_service_accounting"
+          ]
+        },
+        {
+          "key": "identity_source_failover",
+          "category": "authentication",
+          "label": "Identity Source HA And Deterministic Failover",
+          "status": "blocked",
+          "summary": "Identity failover schema 1 is degraded in monitor mode with 1 executable source(s), 0 open circuit(s), cache=false, and 0 audited decision(s).",
+          "recommendation": "Set identity.failover.mode=enforce, keep fail_closed=true, define source_order, keep audit enabled, and review /api/v1/system/identity-failover before production authentication cutover.",
+          "dependencies": [
+            "/api/v1/system/identity-failover",
+            "identity.failover",
+            "identity_source_cache",
+            "identity_source_events",
+            "identity_sources"
+          ]
+        },
+        {
+          "key": "eap_machine_user_correlation",
+          "category": "authentication",
+          "label": "Machine And User Authentication Correlation",
+          "status": "blocked",
+          "summary": "Machine/user schema 1 is degraded in monitor mode with correlation mode machine_then_user, TEAP required=true, active correlations=0, and 0 recent event(s).",
+          "recommendation": "Use radius.eap.machine_user in enforce/fail-closed mode with TEAP cryptobinding, same Calling-Station-Id binding, fresh machine auth, deterministic role merge, and the NAS-0026 release checklist for real Windows/Cisco/Aruba evidence.",
+          "dependencies": [
+            "/api/v1/system/eap-framework/machine-user",
+            "eap_machine_user_correlations",
+            "eap_machine_user_session_state",
+            "radius.eap.machine_user",
+            "radius.eap.teap"
+          ]
+        }
+      ]
+    },
+    "secret-providers": {
+      "schema_version": 1,
+      "generated_at": "2026-12-02T11:12:38Z",
+      "status": "ready",
+      "providers": [
+        "env",
+        "file"
+      ],
+      "policy": {
+        "enabled": true,
+        "providers": [
+          "env",
+          "file"
+        ],
+        "file_base_dir": "/etc/aegisnas/secrets",
+        "max_secret_bytes": 8192,
+        "allow_inline": false,
+        "production_require_references": true
+      },
+      "summary": {
+        "total_sources": 4,
+        "reference_count": 4,
+        "inline_count": 0,
+        "missing_count": 0,
+        "unsupported_count": 0,
+        "blocked_count": 0,
+        "provider_ready_count": 4,
+        "provider_error_count": 0
+      },
+      "sources": [
+        {
+          "field": "radius.secret",
+          "scope": "config",
+          "provider": "file",
+          "ref_fingerprint": "0e62ece49c1458037bd91ae336e75fb7863b8b76d1095f3a9876403aa3fd5e97",
+          "status": "ready",
+          "inline": false,
+          "required": false,
+          "message": "reference resolves without exposing secret material"
+        },
+        {
+          "field": "radius.clients[0].secret",
+          "scope": "config",
+          "provider": "file",
+          "ref_fingerprint": "2b471e10215dabb21db737249d31fbf5abda9dbfbc01dca7e8da6abb9cd0f931",
+          "status": "ready",
+          "inline": false,
+          "required": true,
+          "message": "reference resolves without exposing secret material"
+        },
+        {
+          "field": "ldap.bind_password",
+          "scope": "config",
+          "provider": "file",
+          "ref_fingerprint": "8f02305c953bd0ea34553afdca03517d845353b86f62d36a9b8cf666906a929a",
+          "status": "ready",
+          "inline": false,
+          "required": false,
+          "message": "reference resolves without exposing secret material"
+        },
+        {
+          "field": "radius_clients[localhost].secret",
+          "scope": "database",
+          "provider": "file",
+          "ref_fingerprint": "313301e69e62f9b0650d1d13fb05e63d313bdd6dfd79429bab80f96befd7f50d",
+          "status": "ready",
+          "inline": false,
+          "required": true,
+          "message": "reference resolves without exposing secret material"
+        }
+      ]
+    },
+    "maintenance_helper_cleaned_up": true,
+    "status": "PASS"
+  },
+  "roadmap_counts": {
+    "Complete": 90,
+    "Partial": 22,
+    "Missing": 23
+  },
+  "production_release": "BLOCKED",
+  "scope": "Signed Ubuntu lab activation and local file-provider migration; no full-image, hardware or production certification"
+}

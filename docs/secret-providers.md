@@ -135,8 +135,12 @@ Set environment-backed secrets through the service manager, not shell history:
 
 ```ini
 [Service]
-Environment=AEGIS_RADIUS_SECRET=replace-with-random-secret
+Environment=AEGIS_SECRET_RADIUS_SHARED=replace-with-random-secret
 ```
+
+Set `radius.secret_ref` to `env:AEGIS_SECRET_RADIUS_SHARED` and clear
+`radius.secret`. The environment variable above deliberately avoids the
+`AEGIS_RADIUS_SECRET` configuration override.
 
 Then reload and restart the service:
 
@@ -155,3 +159,10 @@ curl -fsS -H "Authorization: Bearer $AEGIS_TOKEN" \
 The report must be `ready` before release sign-off. Any hardware, customer,
 third-party secret manager, or security-audit activity belongs in the release
 certification checklist.
+
+The December 2 Ubuntu lab migration moved three configuration secrets and one
+stored localhost RADIUS-client secret into four root-owned mode-0600 files under
+the protected secret directory. The credential values were preserved, other
+configuration values and client-row fields were checked, and `allow_inline` was
+disabled. This is local file-provider deployment evidence, not rotation, HA or
+external-manager certification. See the [execution report](reports/2026-12-02-signed-node-readiness.md).

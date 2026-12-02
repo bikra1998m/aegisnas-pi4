@@ -1,5 +1,18 @@
 # Enterprise NAS/AAA Master Implementation Roadmap
 
+December 2 signed-node continuation: real offline provenance/SBOM verification,
+node admission and reverification passed without network access or GitHub
+credentials on the Ubuntu VM. The signed lab transaction then activated `320356e`,
+preserving schema 103, the six checked core tables and the independent sequence
+floor. All 56 live checks and authenticated browser flows passed. The Release
+Security page now records admission and a matching API binary. NAS-0116 remains
+Partial: authenticated production recovery, complete image security and the
+remaining acceptance gates are still open. Four inline lab secret sources were
+moved to protected file references without changing credential values; readiness
+now reports four blockers and 69 passing checks. Counts remain **90 Complete / 22 Partial
+/ 23 Missing**. See the [signed-node report](reports/2026-12-02-signed-node-readiness.md)
+and [all current milestone assessments](reports/2026-12-02-signed-node-milestones.csv).
+
 December 2 report: the existing Ubuntu VM was upgraded to tested application
 commit `9298eee` and schema 103, after a real failed attempt demonstrated automatic
 rollback and exposed a FreeRADIUS group-permission defect. The fix, 50 live checks,

@@ -25,3 +25,10 @@ block engineering closure.
 Vault, HSM, TPM, hardware attestation, and envelope encryption are tracked by
 NAS-0112. NAS-0007 provides the software interface and fail-closed reference
 handling that those providers will plug into.
+
+December 2 lab evidence: four inline configuration/stored-client sources were
+migrated to protected file references without rotating their values. Provider
+inspection, generated FreeRADIUS configuration, live health/PAP checks and browser
+flows passed. This is a single root-service Ubuntu lab deployment; the production,
+HA, rotation and hardware acceptance items above remain open. See the
+[execution report](reports/2026-12-02-signed-node-readiness.md).

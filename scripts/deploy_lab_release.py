@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Deploy a digest-approved development candidate to the standard Ubuntu lab VM.
+"""Deploy an approved candidate to the standard Ubuntu lab VM.
 
-This is a lab maintenance transaction, not signed production admission. It never
-creates admission.json or changes the production release-sequence store.
+Optional signed admission reserves the persistent release sequence and creates a
+genuine admission receipt. Both modes remain lab-only maintenance transactions;
+neither authorizes production activation or resets the admission sequence floor.
 """
 from __future__ import annotations
 

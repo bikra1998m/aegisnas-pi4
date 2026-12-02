@@ -1,0 +1,13 @@
+SourceCommit,File,Added,Deleted
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,docs/offline-release-verification.md,131,0
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,docs/release-admission-runbook.md,9,3
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,docs/ubuntu-lab-release-deployment.md,7,2
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,scripts/admit_release.py,12,4
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,scripts/deploy_lab_release.py,84,22
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,scripts/export_release_trust.py,142,0
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,scripts/release_security.py,7,1
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,scripts/release_trust.py,148,0
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,scripts/reverify_release.py,2,1
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,scripts/test_admit_release.py,11,0
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,scripts/test_deploy_lab_release.py,68,0
+e67c5d17611eec962ad2dac98d880e3f5a0004cf,scripts/test_release_trust.py,180,0

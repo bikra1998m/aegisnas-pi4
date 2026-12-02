@@ -1,0 +1,630 @@
+{
+  "note": "Hashes of retained local execution records and helpers. No VM snapshots, secret values or credential history are published. Individual row digests stay private.",
+  "files": [
+    {
+      "path": ".tmp/admission-20261202/admit_on_vm.py",
+      "bytes": 5049,
+      "sha256": "c77c48e5a188ce24a3bc9faf3105d4ad1e2eba2e638f3154fee1891902b6a6e6"
+    },
+    {
+      "path": ".tmp/admission-20261202/artifact-fetch.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/artifact-fetch.stdout",
+      "bytes": 396,
+      "sha256": "157f1585d5f84bd8d46a5b9859276b8d336afab3ccf1915a75bf8cea2a9eb3db"
+    },
+    {
+      "path": ".tmp/admission-20261202/artifact-provenance.json",
+      "bytes": 396,
+      "sha256": "157f1585d5f84bd8d46a5b9859276b8d336afab3ccf1915a75bf8cea2a9eb3db"
+    },
+    {
+      "path": ".tmp/admission-20261202/check_final_state.py",
+      "bytes": 2463,
+      "sha256": "28f24e2676ceacc591b2fece8071ec4e2374b7d805f9adeaff1df09dd0a036c9"
+    },
+    {
+      "path": ".tmp/admission-20261202/collect-v2.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/collect-v2.stdout",
+      "bytes": 965,
+      "sha256": "c60621f36ff7bbc76718fe4e403b493ba1fb8570ed4382090ec71873340c3804"
+    },
+    {
+      "path": ".tmp/admission-20261202/collect.stderr",
+      "bytes": 86,
+      "sha256": "a166e451b7f04886f711fcd5dffb89c6657740c78881baa03a2c7f6584502c27"
+    },
+    {
+      "path": ".tmp/admission-20261202/collect.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/collect_secret_result.py",
+      "bytes": 3285,
+      "sha256": "8e268d0f6d83e6d3c89bfafa70fcac13be1038714246614e393da923a6537b8d"
+    },
+    {
+      "path": ".tmp/admission-20261202/contracts-final.stderr",
+      "bytes": 5850,
+      "sha256": "4dfad8150c183c085b88b01cb9f0e7dc4adc7be1dca466dbfdbc91143908f904"
+    },
+    {
+      "path": ".tmp/admission-20261202/contracts-final.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/contracts-fixed.stderr",
+      "bytes": 5484,
+      "sha256": "98904d4d2ef64ec62fac80f9c697a62420baed7ef6f63824fe5ef717a43f85e0"
+    },
+    {
+      "path": ".tmp/admission-20261202/contracts-fixed.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/contracts-initial.stderr",
+      "bytes": 18852,
+      "sha256": "a0150bc497edb0e67d175fe0ba109dd7873e4566f7c1a6e97716e23b9298f5e0"
+    },
+    {
+      "path": ".tmp/admission-20261202/contracts-initial.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/data-signed-post-secrets.json",
+      "bytes": 1994,
+      "sha256": "73956d1d77f03e152104c93eb5c9361f1d7e63e544c3a17f3a02fee086e9cac2"
+    },
+    {
+      "path": ".tmp/admission-20261202/data-signed-post-secrets.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/data-signed.json",
+      "bytes": 1994,
+      "sha256": "73956d1d77f03e152104c93eb5c9361f1d7e63e544c3a17f3a02fee086e9cac2"
+    },
+    {
+      "path": ".tmp/admission-20261202/data-signed.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/fetch_artifact.py",
+      "bytes": 2775,
+      "sha256": "99657070768248e4ca51eecf01ecb658982bd1e6a21fa4d257629dd0d5a41893"
+    },
+    {
+      "path": ".tmp/admission-20261202/final-state.json",
+      "bytes": 33489,
+      "sha256": "d216f2bd5c873e5627a62ad27f6dd440a9f64502ea5f715c8e8eece6a8951b51"
+    },
+    {
+      "path": ".tmp/admission-20261202/gh-download.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/gh-download.stdout",
+      "bytes": 118,
+      "sha256": "62eac03ffaaa5c8df60ee31bd5b8650bb578f7fdf5a40611908af9c5ab10dc65"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-backend-143409419854.log",
+      "bytes": 1784624,
+      "sha256": "dd30c2a2c2585b8b83ab243d5517ef18242bf6e0ad637060b57162ae6aa56449"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-frontend-143409419416.log",
+      "bytes": 46365,
+      "sha256": "bd7cfe4ee2eb0629d9d3dc7f22a1977942c277e1240a12a620e2a003c48b9608"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-fuzz-cisco-143409419288.log",
+      "bytes": 24854,
+      "sha256": "e3841128bf2b4a08c9b93125378adb083c7621c4f58bbe14e4118508d8c2ba69"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-fuzz-decode-143409419467.log",
+      "bytes": 25063,
+      "sha256": "59df8494f36a021abffa5aa37afe84b159226e9773a2550d4329d311aa941252"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-fuzz-depth-143409419369.log",
+      "bytes": 25007,
+      "sha256": "d3f28943c8cb0e41b3c357393584129879b4be25919e0f45cd7d7ea2ea284543"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-fuzz-packet-143409418926.log",
+      "bytes": 25138,
+      "sha256": "d7d2cfd94b1c876fd0094d14d2d6f9e080aa1c16fbf1ee8a2af6b511eff9b7b5"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-fuzz-roundtrip-143409419490.log",
+      "bytes": 25192,
+      "sha256": "4d1cef9cfe2d430c528372bc7efb34e3af03a8b878550ef776556d595ea86c7d"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-postgres-radius-143409421092.log",
+      "bytes": 71079,
+      "sha256": "b4d4b81576dd694a4f24968cc997d3c10b368d86e237f967d42170a864cc6e9c"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-postgres14-143409421722.log",
+      "bytes": 261162,
+      "sha256": "5594e691f8e77e653e343a49c859aef262530cf62fef38dd2f1ee58e4a406e07"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-postgres18-143409421455.log",
+      "bytes": 263365,
+      "sha256": "2a3e9ab2b8e997cd388159d6fda531a52b7b5448834fe383e8efea452119991e"
+    },
+    {
+      "path": ".tmp/admission-20261202/github-security-143409418616.log",
+      "bytes": 119666,
+      "sha256": "8844b4a8327b5bb2b8ff00f90ac232582423ce62a652802bd91824832e452a1e"
+    },
+    {
+      "path": ".tmp/admission-20261202/hosted-final-runs.json",
+      "bytes": 1163,
+      "sha256": "b1ef4b72771045e291615f214be191dd7001b19fe087ca532d66d3b540331462"
+    },
+    {
+      "path": ".tmp/admission-20261202/inspect_readiness.py",
+      "bytes": 2094,
+      "sha256": "dfcc842fdfa687123208f313e342cdd901e4998fc8d0b54fb60d23834c70b433"
+    },
+    {
+      "path": ".tmp/admission-20261202/launch-signed.json",
+      "bytes": 285,
+      "sha256": "5211599980ca4edeb3023b7afcf0098598dfaa95c89635c6e763b8e297a3cbe0"
+    },
+    {
+      "path": ".tmp/admission-20261202/launch-signed.stderr",
+      "bytes": 62,
+      "sha256": "159a178ad4b85a0fa716d46e54388c4a4653621844aa086a256c6b2e791478f6"
+    },
+    {
+      "path": ".tmp/admission-20261202/launch-signed.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/launch_secret_migration.py",
+      "bytes": 1987,
+      "sha256": "be64570d8c8278aad79c0662e2a8c836812265c1b819678cab6d8be401d7fbd4"
+    },
+    {
+      "path": ".tmp/admission-20261202/launch_signed.py",
+      "bytes": 2195,
+      "sha256": "103c83da65fd2e5cd9fcb7f84a9a3a24a22058cdbfe64123bbe20b8294fb36fa"
+    },
+    {
+      "path": ".tmp/admission-20261202/linux-contracts-final.json",
+      "bytes": 723,
+      "sha256": "809b73fce77ffc8865c1b990f0a5b136e306558e41ffbd660506ab49b953b002"
+    },
+    {
+      "path": ".tmp/admission-20261202/linux-contracts-final.stderr",
+      "bytes": 17830,
+      "sha256": "c51157cb094a85b0e4599393a656f8a3c9c7875afe9394cf849b81ae6ccee483"
+    },
+    {
+      "path": ".tmp/admission-20261202/linux-contracts-final.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/linux-contracts.json",
+      "bytes": 723,
+      "sha256": "809b73fce77ffc8865c1b990f0a5b136e306558e41ffbd660506ab49b953b002"
+    },
+    {
+      "path": ".tmp/admission-20261202/linux-contracts.stderr",
+      "bytes": 17644,
+      "sha256": "14afd6c8ed5bbff30fc064385ca21cb2e3c526954e984419c3efc576574f2862"
+    },
+    {
+      "path": ".tmp/admission-20261202/linux-contracts.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/live-browser-authenticated-post-secrets.json",
+      "bytes": 269,
+      "sha256": "bac787c01ea4b3b9f2134a3814ce1e31645b48fb71b8e5dea8568bb471110c1c"
+    },
+    {
+      "path": ".tmp/admission-20261202/live-browser-authenticated-post-secrets.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/live-browser-authenticated.json",
+      "bytes": 269,
+      "sha256": "bac787c01ea4b3b9f2134a3814ce1e31645b48fb71b8e5dea8568bb471110c1c"
+    },
+    {
+      "path": ".tmp/admission-20261202/live-browser-authenticated.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/live-signed-post-secrets.json",
+      "bytes": 8141,
+      "sha256": "00da506f10d3f476c65bd99fb0e69ebb8387167b5dc7093f70fd89acd24948af"
+    },
+    {
+      "path": ".tmp/admission-20261202/live-signed-post-secrets.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/live-signed.json",
+      "bytes": 8143,
+      "sha256": "33964f43d882e446c7eb9db66b310313052c7d3d1eafb57934f20471fbfd1d67"
+    },
+    {
+      "path": ".tmp/admission-20261202/live-signed.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/live_browser_authenticated.mjs",
+      "bytes": 2685,
+      "sha256": "17e2f3e1208ef94ef37560bec2b624d58fbeaff8e570059332964058592aff5d"
+    },
+    {
+      "path": ".tmp/admission-20261202/live_browser_authenticated_post_secrets.mjs",
+      "bytes": 2698,
+      "sha256": "965d0e716ee88645d2da7a19795721e24aebbf88d42e9c260d784955eb6a9d34"
+    },
+    {
+      "path": ".tmp/admission-20261202/migrate_vm_secrets_remote.py",
+      "bytes": 8893,
+      "sha256": "4e9ec623e993bc1b4878a6ac5f5f00570c81cd91760480b7adfcf109be9094fe"
+    },
+    {
+      "path": ".tmp/admission-20261202/monitor-110331.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/monitor-110331.stdout",
+      "bytes": 1431,
+      "sha256": "042176ca3b7f6ceb011d28d4d4fdafe72b8982bd52541655fea42ea832052f5e"
+    },
+    {
+      "path": ".tmp/admission-20261202/monitor-110349.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/monitor-110349.stdout",
+      "bytes": 1424,
+      "sha256": "9a9eb19f8ee7ce1ad790f3613049bca9f2a5dae193ea4794704f7785d76f40f4"
+    },
+    {
+      "path": ".tmp/admission-20261202/monitor-latest.json",
+      "bytes": 1424,
+      "sha256": "9a9eb19f8ee7ce1ad790f3613049bca9f2a5dae193ea4794704f7785d76f40f4"
+    },
+    {
+      "path": ".tmp/admission-20261202/monitor_deployment.py",
+      "bytes": 2178,
+      "sha256": "10a8184da9d5c2476eedae95af58824b451aac524556845057b07b5099a8c128"
+    },
+    {
+      "path": ".tmp/admission-20261202/monitor_secrets.py",
+      "bytes": 2194,
+      "sha256": "2a5a959be52c47798f76b8decc71a1d5babfa9958646db265706486141052ebd"
+    },
+    {
+      "path": ".tmp/admission-20261202/node-admission.json",
+      "bytes": 2481,
+      "sha256": "a115dfa8e1f97590123e45aa8b345c5bfdaa25ae5c011430f6d66c11134d9987"
+    },
+    {
+      "path": ".tmp/admission-20261202/node-admission.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/node-admission.stdout",
+      "bytes": 2481,
+      "sha256": "a115dfa8e1f97590123e45aa8b345c5bfdaa25ae5c011430f6d66c11134d9987"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline-diagnostic.stderr",
+      "bytes": 45,
+      "sha256": "486941643d59bcaec905305a9ad2843539956d60f735745f77a05db562cfda19"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline-diagnostic.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline-proof-command.stderr",
+      "bytes": 90,
+      "sha256": "b6d9bf5af817ccc2c9f16451f1044bd0425d5e80c62f60e32a1b97415446658a"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline-proof-utf8.json",
+      "bytes": 2010,
+      "sha256": "d0a69003bd42a845685ade477bd0d75121c919de1f4c967e6051553f71d10fee"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline-proof-utf8.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline-proof-utf8.stdout",
+      "bytes": 2010,
+      "sha256": "d0a69003bd42a845685ade477bd0d75121c919de1f4c967e6051553f71d10fee"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline-proof.json",
+      "bytes": 1317,
+      "sha256": "70c12029ec0726b9264ec441eb120e93c06f87d638a540226f7860bfe7ba9956"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline-proof.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline-proof.stdout",
+      "bytes": 1317,
+      "sha256": "70c12029ec0726b9264ec441eb120e93c06f87d638a540226f7860bfe7ba9956"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline_proof.py",
+      "bytes": 4601,
+      "sha256": "17973a8fa42a80ca13b897f8e567a290b8fe31a7fd955148e6b3b8224fad302e"
+    },
+    {
+      "path": ".tmp/admission-20261202/offline_proof_utf8.py",
+      "bytes": 4676,
+      "sha256": "c32b56b303bcc8859661e5cfcbfc998b6aefc9b679aaa962d5c3ab8eddb9caf5"
+    },
+    {
+      "path": ".tmp/admission-20261202/payload-signature-diagnostic.json",
+      "bytes": 452,
+      "sha256": "49aa055a721fa114db84089177cc2e6c5eb47167b002c0ad123ea0277dcbbb31"
+    },
+    {
+      "path": ".tmp/admission-20261202/prepare_publication.py",
+      "bytes": 2696,
+      "sha256": "9aba0b6f556018f4e426f974a7a1a6f9122f6b67713e4278254d39acf17cc137"
+    },
+    {
+      "path": ".tmp/admission-20261202/prepare_verifier_vm.py",
+      "bytes": 3971,
+      "sha256": "050524988b7d4bd8ab9dcac8659f8a86baad64211ca8504171e7a9fdd7d32dc2"
+    },
+    {
+      "path": ".tmp/admission-20261202/public-attestation-response.json",
+      "bytes": 250860,
+      "sha256": "773f029ff1a627a1326ec48286722f2f01c1d6009d6741e1bbe9ab034ef3958e"
+    },
+    {
+      "path": ".tmp/admission-20261202/publication.json",
+      "bytes": 625,
+      "sha256": "6c63a57c3e56db925d7f81a7af0020fc02481ff5ff55d7c3248c2a427eeb5068"
+    },
+    {
+      "path": ".tmp/admission-20261202/publish_evidence.py",
+      "bytes": 4729,
+      "sha256": "bd0ded6bdc3e377864b0c5194a2ba8ce0bdaef97b9e3c2c7758a191392e35aaf"
+    },
+    {
+      "path": ".tmp/admission-20261202/python-final.json",
+      "bytes": 256,
+      "sha256": "65acfbff48df2131f827ac11a2c1b28369cb5215985e625e0aa19909c3ed8b1e"
+    },
+    {
+      "path": ".tmp/admission-20261202/python-final.stderr",
+      "bytes": 32658,
+      "sha256": "a42be912e6e6b963a8c2dc1633fc26c710d72244801daf1019dcd15f9a82f6e6"
+    },
+    {
+      "path": ".tmp/admission-20261202/python-final.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/python-full.json",
+      "bytes": 256,
+      "sha256": "cf76b9642af8255d052e2d4ef70c8aeaafb5355ca553ebe1b81b78fe26e427fc"
+    },
+    {
+      "path": ".tmp/admission-20261202/python-full.stderr",
+      "bytes": 32423,
+      "sha256": "d4fc9bc353308f199dcac9410cbf71b101c06a0899943ffba801c29775ac8d40"
+    },
+    {
+      "path": ".tmp/admission-20261202/python-full.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/readiness-details.json",
+      "bytes": 7255,
+      "sha256": "fa42672252ef97d472581a6f8bf70864f9b6bae1b1cd3a5f3289a6bb2e5b7e0f"
+    },
+    {
+      "path": ".tmp/admission-20261202/release-contracts-fixed.stderr",
+      "bytes": 47506,
+      "sha256": "7669e5243b6bf722cb4881d176f81c7dfe40b91051e164427153f7e458398969"
+    },
+    {
+      "path": ".tmp/admission-20261202/release-contracts-fixed.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/release-contracts.stderr",
+      "bytes": 48910,
+      "sha256": "471f01eebf8dea33dab75a1a5ecbadf5fd2b8df712905e822ca32266d137671f"
+    },
+    {
+      "path": ".tmp/admission-20261202/release-contracts.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/repository-binding.json",
+      "bytes": 228,
+      "sha256": "453b362f6267f592131446d7f2f7cf728cbf06723ac8d96576987555bdb4ba7a"
+    },
+    {
+      "path": ".tmp/admission-20261202/retrieval-utf8.json",
+      "bytes": 498,
+      "sha256": "6c191fa97f1d9ff030dc3642841129005679b315ce9e19fe57458b40144c24e5"
+    },
+    {
+      "path": ".tmp/admission-20261202/retrieval.json",
+      "bytes": 311,
+      "sha256": "127c8e76a46d1e0b3bd586ed78c356f2a893f44188caff7059ee1d15d3b7ecc9"
+    },
+    {
+      "path": ".tmp/admission-20261202/root-refresh-diagnostic.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/root-refresh-diagnostic.stdout",
+      "bytes": 111,
+      "sha256": "6c84c94f347423b7402dd9f4b4c5e2b6af2eb59f91348caac8bcb711a24711d5"
+    },
+    {
+      "path": ".tmp/admission-20261202/run_check.py",
+      "bytes": 1207,
+      "sha256": "b348502d0f36d325331227cbdc50029cfc1471cef01bc7cead71e5fc199b7752"
+    },
+    {
+      "path": ".tmp/admission-20261202/secret-migration-launch.json",
+      "bytes": 235,
+      "sha256": "c4c940e4ecfe841f1df6e46c4efb3a7e455731865c4e99484efdb0896cc4237f"
+    },
+    {
+      "path": ".tmp/admission-20261202/secret-migration-result.json",
+      "bytes": 8408,
+      "sha256": "e56df25da0ee7fd3aef3442362df4b9a3f2cd1308a54a6b010e84937181e2972"
+    },
+    {
+      "path": ".tmp/admission-20261202/secret-monitor-111115.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/secret-monitor-111115.stdout",
+      "bytes": 1773,
+      "sha256": "02218066008e4bea3ed33b99ba2b6ec1a6f3d7de8c0ac832f49ef7d78a305120"
+    },
+    {
+      "path": ".tmp/admission-20261202/secret-monitor-111156.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/secret-monitor-111156.stdout",
+      "bytes": 1758,
+      "sha256": "8f79158ace0f137af2a41a78457718b99faf7b597e7556c5793551743d93a2b4"
+    },
+    {
+      "path": ".tmp/admission-20261202/secret-monitor-latest.json",
+      "bytes": 1758,
+      "sha256": "8f79158ace0f137af2a41a78457718b99faf7b597e7556c5793551743d93a2b4"
+    },
+    {
+      "path": ".tmp/admission-20261202/stage_integrated_tools.py",
+      "bytes": 3088,
+      "sha256": "bc24d06fa56ab4e4dc6f11bb907d94d8e86fb9c9fbc1701a53ed6ec58fcfaf80"
+    },
+    {
+      "path": ".tmp/admission-20261202/tools-stage.json",
+      "bytes": 760,
+      "sha256": "31a4cbf866b4df34bc780de14a06b8bf14435d50a32fbe892c57c7574f004200"
+    },
+    {
+      "path": ".tmp/admission-20261202/tools-stage.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/trust-diagnostic.json",
+      "bytes": 1169,
+      "sha256": "af618bf1371aae4ae02334c445eb0e621c660a9c229f6aad018c91ec78480558"
+    },
+    {
+      "path": ".tmp/admission-20261202/trusted-root.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/update_roadmap.py",
+      "bytes": 3206,
+      "sha256": "d628dcb873710431d55c6fcff41ddb214a200d2d60dd5b0e08b6d39a8f240625"
+    },
+    {
+      "path": ".tmp/admission-20261202/variant-diagnostics.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/variant-diagnostics.stdout",
+      "bytes": 337,
+      "sha256": "85be4f8ab704dd28a8de634976fb5d1197ff84be08e5466fd1cb43ed27e10dc2"
+    },
+    {
+      "path": ".tmp/admission-20261202/verifier-install-utf8.json",
+      "bytes": 684,
+      "sha256": "f3391b4eb5bdc4838714a2fd0c682b5382d0285d9324a37db084f410dc4d4fa4"
+    },
+    {
+      "path": ".tmp/admission-20261202/verifier-install.json",
+      "bytes": 662,
+      "sha256": "fb01ae2ec47cb68069df945b4085851d48f7de1e2a00f9d2db79da56eede14b8"
+    },
+    {
+      "path": ".tmp/admission-20261202/verifier-install.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".tmp/admission-20261202/verifier-install.stdout",
+      "bytes": 662,
+      "sha256": "fb01ae2ec47cb68069df945b4085851d48f7de1e2a00f9d2db79da56eede14b8"
+    },
+    {
+      "path": ".tmp/admission-20261202/verify_live_remote.py",
+      "bytes": 6485,
+      "sha256": "98ddba923e9e6ddae48cbd48b3ed8eed028468a10bc915cf1d368830fbd49747"
+    },
+    {
+      "path": ".tmp/admission-20261202/verify_post_secrets.py",
+      "bytes": 4108,
+      "sha256": "65a709d574835500d2692eef22a6ae86f93634214a2ad8f1aa9421005ab2c408"
+    },
+    {
+      "path": ".tmp/admission-20261202/verify_signed.py",
+      "bytes": 3953,
+      "sha256": "94784ba766612b23f20b4e1b6baf08fc6fcf7de4930f2af3e202d13169ca71ee"
+    }
+  ]
+}
