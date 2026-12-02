@@ -11,7 +11,12 @@ as well as external evidence; none of the unchecked items is completed by plan.
 - [x] Add candidate build, provenance/SBOM attestation and verification workflow.
 - [x] Route both expected signed CI candidates through policy-bound admission before uploading them; retain receipts. Workflow execution remains unchecked below.
 - [x] Add non-waiving comparison of scanner findings with shipped command imports for both Linux targets.
-- [ ] Execute a passing end-to-end trusted workflow on an actual candidate.
+- [x] Execute a passing end-to-end trusted workflow on an actual candidate.
+  December 1 manual main run on `320356ecdeacd2a86a349d2ed858d420f54db174`
+  signed and verified both platform archives, admitted them under runner-owned
+  policies and reverified the staged payloads. This is binary-candidate evidence,
+  not full-image certification or VM production activation. See the
+  [executed report](reports/2026-12-02-vm-deployment-readiness.md).
 - [x] Remediate all blocking dependency findings or approve a governed policy change.
   December 1: upgrade to upstream crewjam/saml 0.5.2 and its XML/JWT dependencies.
   Signed callback regression tests exercise the actual signature, request tracker,
@@ -30,9 +35,12 @@ as well as external evidence; none of the unchecked items is completed by plan.
   Historical November 5: Go AMD64/ARM64 package scans were clear after the official crypto
   module split, and npm audit was clear after the follow-redirects patch. The
   committed-source dependency gate passed on `0578d45158454b707d0f41ab669741c47343ad84` without a policy waiver.
-- [ ] Verify a real signed candidate and reject a tampered copy.
+- [x] Verify a real signed candidate and reject a tampered copy.
+  Both original archives passed provenance/SBOM verification; both one-byte
+  tampered copies were rejected in the same trusted workflow. The original SBOM
+  format failure remains recorded separately from the corrected run.
 - [x] Add verified candidate staging with signature admission, payload integrity and downgrade tests.
-- [x] Add full staged-payload re-verification against the original signed archive, current policy and existing sequence reservation; fix group-writable publication permissions and reject later unsafe changes. See [re-verification](release-reverification.md). Local positive signature checks remain mocks; the trusted hosted execution item is still open.
+- [x] Add full staged-payload re-verification against the original signed archive, current policy and existing sequence reservation; fix group-writable publication permissions and reject later unsafe changes. See [re-verification](release-reverification.md). Local unit signature checks use mocks; the December 1 trusted hosted run additionally executed real verification for both archives.
 - [x] Persist verified sequence/artifact reservations before staging publication; reject downgrade and sequence reuse across invocations, serialize admissions, and test process-exit/I/O-failure recovery on Windows and Ubuntu. Windows does not certify Linux directory durability or permissions.
 - [x] Implement a separate encrypted SQLite recovery snapshot and authenticated staging path, with strict archive bounds and no unsigned fallback. See [scope and limitations](authenticated-recovery-staging.md).
 - [x] Add a distinct authenticated PostgreSQL logical-backup format, real
@@ -40,6 +48,10 @@ as well as external evidence; none of the unchecked items is completed by plan.
   See [PostgreSQL scope](postgresql-encrypted-backups.md). Production activation,
   global roles/configuration, managed backup and retention remain open.
 - [ ] Integrate admission and authenticated recovery with production activation and every database/config restore entry point; validate coordinated rollback and power-loss behavior.
+  December 1 adds a separate digest-approved lab deployment transaction with
+  actual Ubuntu upgrade and rollback evidence. The live permission failure was
+  recovered, the writer was corrected, and the second deployment passed. This
+  lab path does not create a signed admission receipt or authorize production.
   November 5 legacy CLI repairs add WAL-consistent SQLite backups, strict bounded
   archive/manifest validation, PostgreSQL rejection, offline sidecar guards and
   staged replacement with ordinary I/O-failure compensation. Actual Windows and
@@ -63,5 +75,5 @@ as well as external evidence; none of the unchecked items is completed by plan.
 - [ ] Complete builder/security review, release permission review and recovery drills.
 
 See [supply-chain-release-security.md](supply-chain-release-security.md).
-Current dependency and regression evidence: [December 1 continuation](reports/2026-12-01-roadmap-readiness.md).
+Current deployment and trusted signing evidence: [December 2 report](reports/2026-12-02-vm-deployment-readiness.md).
 Historical OS/image blockers: [November 23 validation](reports/2026-11-23-snap-security-github-final.md).

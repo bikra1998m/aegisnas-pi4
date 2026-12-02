@@ -1,6 +1,6 @@
 # AegisNAS Pi4
 
-Current work: [December 1 SAML security and protocol fuzzing continuation](docs/reports/2026-12-01-roadmap-readiness.md), following the [November 23 PostgreSQL backup checkpoint](docs/reports/2026-11-23-postgres-backup-github-final.md). Roadmap: 90 Complete / 22 Partial / 23 Missing. NAS-0008 and NAS-0116 remain Partial; production release is blocked.
+Current validation: [Ubuntu lab deployment, rollback and trusted signing](docs/reports/2026-12-02-vm-deployment-readiness.md). The existing lab VM runs the tested application and schema 103; GitHub main includes the checkpoint. Roadmap: 90 Complete / 22 Partial / 23 Missing. Production release remains blocked by the recorded software and certification gates.
 
 [![CI](https://github.com/bikra1998m/aegisnas-pi4/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/bikra1998m/aegisnas-pi4/actions/workflows/ci.yml)
 

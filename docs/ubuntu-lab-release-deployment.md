@@ -30,6 +30,11 @@ source code or reports. The tool requires root, Linux, the standard six health
 ports, nftables and one local filesystem for the selected rollback paths.
 The confirmation deliberately identifies lab deployment. There is no option to
 manufacture a signed admission receipt or reset the production sequence store.
+Use `systemd-run --no-block` when launching a `Type=oneshot` maintenance unit;
+then monitor its systemd result and protected transaction journal separately.
+Without `--no-block`, an SSH client can time out while the already-started
+maintenance unit continues running. Do not launch a duplicate transaction in
+response to that client timeout.
 
 Before stopping services, the tool validates bounded archive extraction, the
 exact release identity, all payload checksums, current clean-source dependency

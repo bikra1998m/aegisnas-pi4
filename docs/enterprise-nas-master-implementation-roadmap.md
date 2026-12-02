@@ -1,5 +1,15 @@
 # Enterprise NAS/AAA Master Implementation Roadmap
 
+December 2 report: the existing Ubuntu VM was upgraded to tested application
+commit `9298eee` and schema 103, after a real failed attempt demonstrated automatic
+rollback and exposed a FreeRADIUS group-permission defect. The fix, 50 live checks,
+browser flows and core-data preservation passed. GitHub main now contains the
+checkpoint. Trusted signing, admission, reverification and tamper checks passed
+on build commit `320356e` after correcting the combined SBOM document identity.
+These close execution sub-items, not the full production milestones. Classification
+remains **90 Complete / 22 Partial / 23 Missing**. See the
+[deployment and signing report](reports/2026-12-02-vm-deployment-readiness.md).
+
 December 1 continuation: upstream `crewjam/saml` 0.5.2 replaces the affected
 0.5.1 dependency; signed callback regressions cover namespace isolation,
 malformed assertions, request tracking and identity rejection. NAS-0122 now has

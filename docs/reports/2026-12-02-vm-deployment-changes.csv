@@ -1,0 +1,12 @@
+Path,Insertions,Deletions
+docs/development.md,6,0
+docs/ubuntu-lab-release-deployment.md,125,0
+internal/radius/apply.go,43,8
+internal/radius/apply_test.go,10,1
+internal/radius/config_permissions_linux.go,33,0
+internal/radius/config_permissions_linux_test.go,137,0
+internal/radius/config_permissions_other.go,13,0
+scripts/build-release-candidate.sh,2,1
+scripts/deploy_lab_release.py,512,0
+scripts/test_deploy_lab_release.py,312,0
+scripts/test_release_sbom.py,64,0

@@ -1,0 +1,501 @@
+{
+  "generated_at": "2026-12-02T08:17:02.655521+00:00",
+  "scope": "December 1 implementation/deployment and trusted signing, reported December 2",
+  "application_commit": "9298eee493fef5a030ec0850c69e6cf3f32a7e1a",
+  "deployment_tool_commit": "5e421381d4f4a32b90ff706bc1def7c39d9b055c",
+  "signed_build_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+  "main_fast_forward": {
+    "old_main": "7004511cfbea5f30d53db9b6ac768e059d7cfaf1",
+    "new_main": "9298eee493fef5a030ec0850c69e6cf3f32a7e1a",
+    "fast_forward": true,
+    "force": false,
+    "pushed": true
+  },
+  "github_main_at_validation": "320356ecdeacd2a86a349d2ed858d420f54db174",
+  "hosted_runs": [
+    {
+      "id": 46659341284,
+      "name": "Release candidate security",
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "success",
+      "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46659341284"
+    },
+    {
+      "id": 46658945523,
+      "name": "Protocol fuzzing",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46658945523"
+    },
+    {
+      "id": 46658945500,
+      "name": "Release candidate security",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46658945500"
+    },
+    {
+      "id": 46658945465,
+      "name": "CI",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46658945465"
+    },
+    {
+      "id": 46658945503,
+      "name": "PostgreSQL runtime compatibility",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/46658945503"
+    }
+  ],
+  "hosted_go": {
+    "pass": 1637,
+    "skip": 5,
+    "fail": 0
+  },
+  "hosted_go_skips": [
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/db",
+      "test": "TestSQLitePostgreSQLConversionLive"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/db",
+      "test": "TestPostgreSQLLiveMigrationsAndRollback"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/radius",
+      "test": "TestPostgreSQLAccountingLiveFixture"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/radius",
+      "test": "TestPostgreSQLModuleLiveFixture"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/vendoridentity",
+      "test": "TestLiveIANAAssignment"
+    }
+  ],
+  "hosted_python": {
+    "pass": 178,
+    "skip": 0
+  },
+  "hosted_browser": {
+    "pass": 37,
+    "fail": 0,
+    "skip": 0
+  },
+  "linux_deployment_contracts": {
+    "pass": 22,
+    "skip": 0
+  },
+  "windows_deployment_contracts": {
+    "pass": 12,
+    "skip": 10
+  },
+  "linux_permission_regressions": {
+    "pass_events": 12,
+    "skip": 0
+  },
+  "live": {
+    "status": "PASS",
+    "checks": 50,
+    "api_summaries": {
+      "readiness": {
+        "status": "blocked",
+        "ready": false,
+        "score": 0,
+        "blocking_count": 5,
+        "warning_count": 4,
+        "degraded_count": 17,
+        "passing_count": 68
+      },
+      "release-security": {
+        "status": "not_admitted",
+        "go_version": "go1.26.11",
+        "signature_reverified": false,
+        "signature_verified_at_admission": false
+      }
+    },
+    "checks_detail": [
+      {
+        "name": "build-identity",
+        "passed": true
+      },
+      {
+        "name": "maintenance-interlock-removed",
+        "passed": true
+      },
+      {
+        "name": "aegis-gateway-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-gateway-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-radius-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-radius-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-portal-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-portal-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-session-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-session-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-policy-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-policy-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-admin-api-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-admin-api-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-ai-lite-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-telemetry-state",
+        "passed": true
+      },
+      {
+        "name": "freeradius-state",
+        "passed": true
+      },
+      {
+        "name": "dnsmasq-state",
+        "passed": true
+      },
+      {
+        "name": "radius-permissions:clients.conf",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:dictionary",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:dictionary.aegisnas",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/eap",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/ldap",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/mschap",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/sql",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:proxy.conf",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:sites-enabled/default",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:sites-enabled/inner-tunnel",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:sites-enabled/aegis-radsec",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:users",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "health-8080",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.021702306999941356
+      },
+      {
+        "name": "health-8081",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0021358849999160157
+      },
+      {
+        "name": "health-8082",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0022543579998455243
+      },
+      {
+        "name": "health-8083",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.001430517000699183
+      },
+      {
+        "name": "health-8085",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.002440084000227216
+      },
+      {
+        "name": "health-8087",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0008528540001861984
+      },
+      {
+        "name": "unauthenticated-roles",
+        "passed": true,
+        "status": 401,
+        "seconds": 0.0011621990006460692
+      },
+      {
+        "name": "admin-ui",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0031733670002722647
+      },
+      {
+        "name": "served-ui-index-digest",
+        "passed": true
+      },
+      {
+        "name": "ui-asset:/assets/index-DuzOGpu2.js",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.001615168000171252
+      },
+      {
+        "name": "ui-asset-digest:/assets/index-DuzOGpu2.js",
+        "passed": true
+      },
+      {
+        "name": "ui-asset:/assets/index-D8OCkzOH.css",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0005261229998723138
+      },
+      {
+        "name": "ui-asset-digest:/assets/index-D8OCkzOH.css",
+        "passed": true
+      },
+      {
+        "name": "authenticated-roles",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0043882129994017305
+      },
+      {
+        "name": "authenticated-database",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0008180629993148614
+      },
+      {
+        "name": "authenticated-system-status",
+        "passed": true,
+        "status": 200,
+        "seconds": 3.7889999799999714
+      },
+      {
+        "name": "authenticated-readiness",
+        "passed": true,
+        "status": 200,
+        "seconds": 1.7345429599999989
+      },
+      {
+        "name": "authenticated-release-security",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.004337409000072512
+      },
+      {
+        "name": "lab-release-not-misrepresented-as-admitted",
+        "passed": true
+      },
+      {
+        "name": "live-radius-negative-pap",
+        "passed": true,
+        "exit_code": 1
+      }
+    ]
+  },
+  "live_browser": {
+    "target": "http://192.168.50.1:8083/login",
+    "scope": "Unauthenticated live browser; no client data or credentials submitted",
+    "status": "PASS",
+    "title": "AegisNAS Admin",
+    "page_errors": [],
+    "failed_requests": []
+  },
+  "authenticated_browser": {
+    "scope": "Existing admin token, read-only dashboard/release views, then logout; no screenshots of authenticated data",
+    "dashboard": "PASS",
+    "lab_admission_display": "PASS",
+    "logout": "PASS",
+    "status": "PASS",
+    "page_errors": [],
+    "server_errors": []
+  },
+  "data_preservation": {
+    "status": "PASS",
+    "before_schema": 101,
+    "after_schema": 103,
+    "core_tables_unchanged": true,
+    "tables": {
+      "local_users": {
+        "before_rows": 2,
+        "after_rows": 2,
+        "contents_match": true
+      },
+      "roles": {
+        "before_rows": 4,
+        "after_rows": 4,
+        "contents_match": true
+      },
+      "vouchers": {
+        "before_rows": 0,
+        "after_rows": 0,
+        "contents_match": true
+      },
+      "bandwidth_profiles": {
+        "before_rows": 4,
+        "after_rows": 4,
+        "contents_match": true
+      },
+      "portal_profiles": {
+        "before_rows": 1,
+        "after_rows": 1,
+        "contents_match": true
+      },
+      "identity_sources": {
+        "before_rows": 3,
+        "after_rows": 3,
+        "contents_match": true
+      }
+    }
+  },
+  "initial_rollback": {
+    "status": "PASS",
+    "restored_schema": 101,
+    "failed_candidate_schema": 103,
+    "core_tables_unchanged": true,
+    "cause": "Root-created FreeRADIUS dictionary lost daemon readability when changed from 0644 to 0640 without a daemon group"
+  },
+  "initial_signing": {
+    "run_id": 46655991905,
+    "status": "FAIL",
+    "cause": "Combined CycloneDX document lacked serialNumber"
+  },
+  "trusted_signing": {
+    "run_id": 46659341284,
+    "status": "PASS",
+    "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174",
+    "receipts": {
+      "amd64": {
+        "status": "admitted",
+        "signature_verified_at_admission": true,
+        "signature_reverified": true,
+        "artifact_sha256": "8858e2e502e872462461ac4888ab40dc04a77c97783321725db224ed77d5dbdb",
+        "manifest": {
+          "platform": "linux-amd64",
+          "release_sequence": 14,
+          "repository": "bikra1998m/aegisnas-pi4",
+          "schema_version": 1,
+          "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174"
+        },
+        "admitted_at": "2026-12-01T13:52:17.184767+00:00",
+        "reverified_at": "2026-12-01T13:52:27.052949+00:00"
+      },
+      "arm64": {
+        "status": "admitted",
+        "signature_verified_at_admission": true,
+        "signature_reverified": true,
+        "artifact_sha256": "e7e2b4a0ed0a00e80a19929d30eb7c62d10576155ecab0b747d0899313071ebb",
+        "manifest": {
+          "platform": "linux-arm64",
+          "release_sequence": 14,
+          "repository": "bikra1998m/aegisnas-pi4",
+          "schema_version": 1,
+          "source_commit": "320356ecdeacd2a86a349d2ed858d420f54db174"
+        },
+        "admitted_at": "2026-12-01T13:52:34.863158+00:00",
+        "reverified_at": "2026-12-01T13:52:44.965537+00:00"
+      }
+    },
+    "tampered_archives_rejected": 2,
+    "runner_local_sequence_state": true,
+    "evidence_zip_sha256": "ea9a8a6020a9ee6e7a6844da4cfa7aee6e66495717adb2b4c4432e7641fce795"
+  },
+  "roadmap_counts": {
+    "Complete": 90,
+    "Partial": 22,
+    "Missing": 23
+  },
+  "production_release": "BLOCKED"
+}
