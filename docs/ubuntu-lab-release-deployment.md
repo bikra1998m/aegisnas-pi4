@@ -30,6 +30,10 @@ source code or reports. The tool requires root, Linux, the standard six health
 ports, nftables and one local filesystem for the selected rollback paths.
 The confirmation deliberately identifies lab deployment. There is no option to
 manufacture a signed admission receipt or reset the production sequence store.
+For signed candidates, provide both `--admission-policy` and `--admission-state`
+using the [offline/online signed activation procedure](offline-release-verification.md).
+That mode performs real admission and two reverification checks; a verification
+failure never falls back to digest-only activation.
 Use `systemd-run --no-block` when launching a `Type=oneshot` maintenance unit;
 then monitor its systemd result and protected transaction journal separately.
 Without `--no-block`, an SSH client can time out while the already-started
@@ -111,8 +115,9 @@ accepted during a failed candidate's health window.
 
 ## Scope and validation
 
-Successful lab activation writes `lab-deployment.json` with
-`signature_verified: false` and `production_activation_authorized: false`.
+Successful digest-only lab activation writes `lab-deployment.json` with
+`signature_verified: false`. Signed mode records true only after real admission
+and reverification. Both modes keep `production_activation_authorized: false`.
 `BUILD_COMMIT` identifies the installed source. The production Release Security
 endpoint remains `not_admitted` without a genuine signed admission receipt.
 This deployment does not remediate host OS/snap findings, satisfy Store/IANA

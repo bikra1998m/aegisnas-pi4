@@ -28,6 +28,7 @@ import uuid
 import admit_release as admission
 import release_security as security
 import release_sequence as sequence
+import reverify_release
 
 APPS = ('aegis-gateway', 'aegis-radius', 'aegis-portal', 'aegis-session',
         'aegis-policy', 'aegis-admin-api', 'aegis-ai-lite', 'aegis-telemetry')
@@ -133,6 +134,8 @@ def copy_tree(source: Path, target: Path) -> None:
 
 
 def payload_manifest(path: Path, layout: Layout) -> dict:
+    if path.is_symlink() and not Path(os.readlink(path)).is_absolute():
+        raise ValueError('existing lab payload links must be absolute')
     resolved = path.resolve(strict=True)
     if not resolved.is_relative_to(layout.prefix):
         raise ValueError('existing lab payload points outside the installation')
@@ -226,22 +229,55 @@ def prepare_candidate(artifact: Path, digest: str, commit: str, repository: str,
         stage.mkdir(mode=0o700)
         admission.extract_checked(candidate, stage)
         result = admission.validate_payload(stage, {'platform':platform_name, 'repository':repository, 'minimum_sequence':1}, commit)
-        for name in ('aegis-admin', *APPS):
-            binary = stage / 'bin' / name
-            if not binary.is_file():
-                raise ValueError('candidate is missing a required binary')
-            with binary.open('rb') as stream:
-                header = stream.read(20)
-            machine = 62 if platform_name == 'linux-amd64' else 183
-            if header[:6] != b'\x7fELF\x02\x01' or int.from_bytes(header[18:20], 'little') != machine:
-                raise ValueError('candidate executable architecture mismatch')
-        if not (stage/'web/admin-ui/dist/index.html').is_file():
-            raise ValueError('candidate is missing the admin UI')
+        validate_runtime_payload(stage,platform_name)
         stage.chmod(0o755)
         sequence.sync_payload(stage)
         os.rename(stage, destination)
         sequence.sync_directory(destination.parent)
     return {'artifact_sha256':digest, **result}
+
+
+def validate_runtime_payload(stage: Path, platform_name: str) -> None:
+    host = {'x86_64':'linux-amd64','aarch64':'linux-arm64'}.get(platform.machine())
+    if host != platform_name:
+        raise ValueError('candidate platform differs from the deployment host')
+    for name in ('aegis-admin', *APPS):
+        binary = stage/'bin'/name
+        if not binary.is_file():raise ValueError('candidate is missing a required binary')
+        with binary.open('rb') as stream:header=stream.read(20)
+        machine=62 if platform_name=='linux-amd64' else 183
+        if header[:6]!=b'\x7fELF\x02\x01' or int.from_bytes(header[18:20],'little')!=machine:
+            raise ValueError('candidate executable architecture mismatch')
+    if not (stage/'web/admin-ui/dist/index.html').is_file():
+        raise ValueError('candidate is missing the admin UI')
+
+
+def validate_admission_locations(layout: Layout, context: dict, policy: dict) -> None:
+    managed=[layout.root/name for name in layout.snapshots]
+    managed += [layout.prefix/name for name in ('bin','admin-ui','current','.lab-transactions','releases')]
+    paths=[context['policy'],context['state']]
+    if 'offline_verification' in policy:
+        paths += [policy['offline_verification'][name]['path'] for name in ('bundle','trusted_root','verifier')]
+    for value in paths:
+        path=Path(os.path.abspath(value))
+        if any(path==item or item in path.parents for item in managed):
+            raise ValueError('admission policy, trust material and sequence state must be outside managed rollback paths')
+
+
+def check_candidate(candidate: Path, identity: dict, admission_context: dict | None) -> bool:
+    manifest=identity['manifest']
+    if admission_context is not None:
+        report=reverify_release.reverify(admission_context['artifact'],admission_context['policy'],
+            manifest['source_commit'],candidate,admission_context['state'])
+        if (report.get('signature_reverified') is not True or report.get('manifest')!=manifest
+                or report.get('artifact_sha256')!=identity['artifact_sha256']):
+            raise ValueError('signed candidate reverification differs from its admission')
+        return True
+    current=admission.validate_payload(candidate,{'platform':manifest['platform'],
+        'repository':manifest['repository'],'minimum_sequence':manifest['release_sequence']},manifest['source_commit'])
+    if current['payload_sha256']!=identity['payload_sha256']:
+        raise ValueError('prepared candidate changed before activation')
+    return False
 
 
 def snapshot(layout: Layout, transaction: Path) -> dict:
@@ -333,7 +369,7 @@ def rollback(layout: Layout, transaction: Path, runtime: Runtime, state: dict) -
                 sequence.sync_payload(temp) if temp.is_dir() else None
                 os.rename(temp, target)
                 sequence.sync_directory(target.parent)
-        for name in ('bin', 'admin-ui', 'BUILD_COMMIT', 'lab-deployment.json'):
+        for name in ('bin', 'admin-ui', 'BUILD_COMMIT', 'lab-deployment.json', 'current'):
             previous, target = transaction/('previous-'+name), layout.prefix/name
             if previous.exists() or previous.is_symlink():
                 if target.exists() or target.is_symlink():
@@ -341,6 +377,8 @@ def rollback(layout: Layout, transaction: Path, runtime: Runtime, state: dict) -
                 os.rename(previous, target)
                 sequence.sync_directory(layout.prefix)
             elif name == 'lab-deployment.json' and not state.get('previous_lab_receipt', False) and target.exists():
+                os.rename(target, failed/(name+'-'+uuid.uuid4().hex))
+            elif name == 'current' and not state.get('previous_current', False) and target.is_symlink():
                 os.rename(target, failed/(name+'-'+uuid.uuid4().hex))
         runtime.run(['nft', '-c', '-f', str(transaction/'nft-ruleset.nft')])
         runtime.run(['nft', '-f', str(transaction/'nft-ruleset.nft')])
@@ -352,19 +390,20 @@ def rollback(layout: Layout, transaction: Path, runtime: Runtime, state: dict) -
 
 
 def activate(layout: Layout, transaction: Path, candidate: Path, runtime: Runtime,
-             identity: dict) -> dict:
+             identity: dict, *, admission_context: dict | None = None) -> dict:
     # Recheck identity, full checksums and evidence freshness immediately before
     # maintenance; a previously prepared directory is not itself authorization.
-    manifest = identity['manifest']
-    current = admission.validate_payload(candidate, {'platform':manifest['platform'],
-        'repository':manifest['repository'], 'minimum_sequence':manifest['release_sequence']}, manifest['source_commit'])
-    if current['payload_sha256'] != identity['payload_sha256']:
-        raise ValueError('prepared candidate changed before activation')
+    signature_verified=check_candidate(candidate,identity,admission_context)
+    current=layout.prefix/'current'
+    if current.exists() or current.is_symlink():
+        if not current.is_symlink() or not Path(os.readlink(current)).is_absolute() or not current.resolve(strict=True).is_relative_to(layout.releases):
+            raise ValueError('current must be absent or an absolute link to a versioned release')
     state = {'schema_version':1, 'scope':'lab-only', 'production_activation_authorized':False,
              'candidate':str(candidate), 'identity':identity,
              'previous_active':[unit for unit in UNITS if runtime.active(unit)],
              'snapshots_complete':False, 'previous_lab_receipt':(layout.prefix/'lab-deployment.json').exists(),
              'previous_payload':{name:payload_manifest(layout.prefix/name, layout) for name in ('bin','admin-ui','BUILD_COMMIT')}}
+    state.update(previous_current=current.is_symlink(),signature_verified=signature_verified)
     if not set(CORE).issubset(state['previous_active']):
         raise ValueError('the six existing core lab services must be healthy before activation')
     for name in ('bin', 'admin-ui'):
@@ -414,11 +453,19 @@ def activate(layout: Layout, transaction: Path, candidate: Path, runtime: Runtim
         if (layout.prefix/'lab-deployment.json').exists():
             sequence.trusted_path(layout.prefix/'lab-deployment.json')
             os.rename(layout.prefix/'lab-deployment.json', transaction/'previous-lab-deployment.json')
+        if current.is_symlink():os.rename(current,transaction/'previous-current')
         set_phase(transaction, state, 'migrating')
         runtime.run([str(candidate/'bin/aegis-admin'), 'migrate', '--config', str(layout.config)], 300)
+        # Recheck after migration, before the trusted current pointer or services
+        # are exposed. Failure restores application state without resetting the
+        # independently persisted admission sequence reservation.
+        signature_verified=check_candidate(candidate,identity,admission_context)
+        if signature_verified:
+            current.symlink_to(candidate,target_is_directory=True)
+            sequence.sync_directory(layout.prefix)
         atomic_json(layout.prefix/'lab-deployment.json', {'schema_version':1,'scope':'lab-only',
             'source_commit':identity['manifest']['source_commit'],'artifact_sha256':identity['artifact_sha256'],
-            'signature_verified':False,'production_activation_authorized':False,'transaction':transaction.name})
+            'signature_verified':signature_verified,'production_activation_authorized':False,'transaction':transaction.name})
         commit = layout.prefix/'BUILD_COMMIT'
         with commit.open('x') as stream:
             stream.write(identity['manifest']['source_commit']+'\n');stream.flush();os.fsync(stream.fileno())
@@ -464,7 +511,13 @@ def main() -> int:
     parser.add_argument('--repository', default='bikra1998m/aegisnas-pi4')
     parser.add_argument('--confirm', required=True)
     parser.add_argument('--recover', type=Path)
+    parser.add_argument('--admission-policy', type=Path)
+    parser.add_argument('--admission-state', type=Path)
     args = parser.parse_args()
+    if bool(args.admission_policy)!=bool(args.admission_state):
+        parser.error('signed activation requires both admission policy and persistent state')
+    if args.recover and any((args.artifact,args.commit,args.expected_sha256,args.admission_policy,args.admission_state)):
+        parser.error('recovery cannot be combined with candidate activation arguments')
     if sys.platform != 'linux' or os.geteuid() != 0 or args.confirm != CONFIRM:
         parser.error('Linux root and the exact lab-deployment confirmation are required')
     os.umask(0o077)
@@ -494,12 +547,21 @@ def main() -> int:
             private_directory(transaction)
             layout.releases.mkdir(mode=0o755, exist_ok=True)
             sequence.trusted_path(layout.releases)
-            candidate = layout.releases/('lab-'+args.commit+'-'+transaction.name)
-            identity = prepare_candidate(args.artifact, args.expected_sha256, args.commit, args.repository, candidate)
+            candidate = layout.releases/(('signed-' if args.admission_policy else 'lab-')+args.commit+'-'+transaction.name)
+            context=None
+            if args.admission_policy:
+                context={'artifact':args.artifact.absolute(),'policy':args.admission_policy.absolute(),'state':args.admission_state.absolute()}
+                policy=admission.load_policy(context['policy'],args.commit)
+                if policy['repository']!=args.repository:raise ValueError('admission repository mismatch')
+                validate_admission_locations(layout,context,policy)
+                identity=admission.admit(args.artifact,context['policy'],args.commit,candidate,context['state'],expected_sha256=args.expected_sha256)
+                validate_runtime_payload(candidate,identity['manifest']['platform'])
+            else:
+                identity = prepare_candidate(args.artifact, args.expected_sha256, args.commit, args.repository, candidate)
             required = sum(tree_manifest(layout.root/name).get('bytes',0) for name in layout.snapshots)
             if required > MAX_BACKUP_BYTES or shutil.disk_usage(layout.prefix).free < 3*required+1024**3:
                 raise ValueError('insufficient bounded recovery space')
-            state = activate(layout, transaction, candidate, Runtime(transaction), identity)
+            state = activate(layout, transaction, candidate, Runtime(transaction), identity,admission_context=context)
         print(json.dumps({'phase':state['phase'],'transaction':str(transaction),'production_activation_authorized':False}))
     return 0
 

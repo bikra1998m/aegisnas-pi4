@@ -74,6 +74,9 @@ def load_policy(path: Path, commit: str | None = None) -> dict:
         raise ValueError("invalid trusted release policy")
     if commit is not None and commit not in policy["allowed_commits"]:
         raise ValueError("source commit is not authorized by trusted policy")
+    if 'offline_verification' in policy:
+        import release_trust
+        release_trust.validate_policy(policy,commit)
     policy["_sha256"] = hashlib.sha256(raw).hexdigest()
     return policy
 
@@ -149,7 +152,8 @@ def validate_payload(stage: Path, policy: dict, commit: str) -> dict:
     return {"manifest": manifest, "payload_sha256": {**actual, "SHA256SUMS": security.digest(stage / "SHA256SUMS")}}
 
 
-def admit(artifact: Path, policy_path: Path, commit: str, destination: Path, state_dir: Path) -> dict:
+def admit(artifact: Path, policy_path: Path, commit: str, destination: Path, state_dir: Path,
+          *, expected_sha256: str | None = None) -> dict:
     policy = load_policy(policy_path, commit)
     # Normalize lexical '..' components before enforcing disjoint directories.
     # Do not resolve symlinks: trusted_path must still reject them explicitly.
@@ -158,11 +162,11 @@ def admit(artifact: Path, policy_path: Path, commit: str, destination: Path, sta
     if (state_dir == destination or state_dir in destination.parents or destination in state_dir.parents):
         raise ValueError("release sequence state must be outside the release destination")
     with sequence.locked_state(state_dir, policy) as state:
-        return _admit_locked(artifact, policy_path, commit, destination, state_dir, policy, state)
+        return _admit_locked(artifact, policy_path, commit, destination, state_dir, policy, state, expected_sha256)
 
 
 def _admit_locked(artifact: Path, policy_path: Path, commit: str, destination: Path,
-                  state_dir: Path, policy: dict, state: dict) -> dict:
+                  state_dir: Path, policy: dict, state: dict, expected_sha256: str | None = None) -> dict:
     if destination.exists() or destination.is_symlink():
         raise ValueError("release destination must not already exist")
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -173,7 +177,11 @@ def _admit_locked(artifact: Path, policy_path: Path, commit: str, destination: P
         workspace = Path(tmp)
         candidate = workspace / "candidate.tar.gz"
         copy_candidate(artifact, candidate)
-        security.verify_artifact(candidate, policy["repository"], commit)
+        if expected_sha256 is not None and (not re.fullmatch(r'[0-9a-f]{64}',expected_sha256)
+                or security.digest(candidate) != expected_sha256):
+            raise ValueError('candidate does not match the independently approved SHA-256')
+        options = {'offline_policy':policy} if 'offline_verification' in policy else {}
+        security.verify_artifact(candidate, policy["repository"], commit, **options)
         stage = workspace / "payload"
         stage.mkdir(mode=0o700)
         extract_checked(candidate, stage)

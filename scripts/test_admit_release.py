@@ -75,6 +75,17 @@ class AdmissionTests(unittest.TestCase):
                 admission.admit(self.artifact, self.policy_path, self.commit, self.output, self.state_dir)
         self.assertFalse(self.output.exists())
 
+    def test_wrong_approved_digest_does_not_reserve_sequence_or_call_verifier(self):
+        self.archive()
+        with patch.object(security,'verify_artifact') as verify:
+            with self.assertRaisesRegex(ValueError,'approved SHA-256'):
+                admission.admit(self.artifact,self.policy_path,self.commit,self.output,self.state_dir,
+                                expected_sha256='0'*64)
+            verify.assert_not_called()
+        state=sequence.read_state(self.state_dir,admission.load_policy(self.policy_path))
+        self.assertEqual(state['highest_verified_sequence'],self.policy['minimum_sequence']-1)
+        self.assertFalse(self.output.exists())
+
     def test_unapproved_commit_and_downgrade_are_rejected(self):
         self.archive()
         with self.assertRaisesRegex(ValueError, "not authorized"):

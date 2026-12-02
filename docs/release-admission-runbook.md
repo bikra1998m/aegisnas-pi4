@@ -2,8 +2,13 @@
 
 `scripts/admit_release.py` verifies and stages a candidate into a new directory.
 It does not stop services, overwrite a deployment, migrate a database, or activate
-the staged release. All current source-build VM deployment scripts remain lab
-workflows; they are not production signature admission paths.
+the staged release. VM deployment workflows remain lab operations; signed
+artifact admission does not by itself authorize production activation.
+
+An explicit [offline verification policy](offline-release-verification.md) can
+pin bundles, roots and the verifier without putting GitHub credentials on the
+node. The lab deployment tool can now consume signed admission and reverification;
+its operational scope remains lab-only and does not authorize production.
 
 After admission, use [staged release re-verification](release-reverification.md)
 to recheck the original signed archive, every staged file, current policy and
@@ -17,7 +22,8 @@ Install Python 3.10+ and GitHub CLI from trusted distribution channels. Provisio
 the expected repository, exact allowed source commits, architecture and minimum
 release sequence through the appliance's trusted administrative channel. On
 Linux, the policy, release parent, persistent sequence directory and admission
-scripts (`admit_release.py`, `release_sequence.py`, `release_security.py`) must
+scripts (`admit_release.py`, `release_sequence.py`, `release_security.py` and
+`release_trust.py` when using offline verification) must
 be root-owned and not writable by the service account. Keep policy files mode
 0600, sequence directories 0700 and sequence files 0600. The implementation
 rejects symbolic/hard links and unsafe ownership/write permissions on trusted

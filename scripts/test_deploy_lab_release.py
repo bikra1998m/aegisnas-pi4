@@ -302,6 +302,74 @@ class LabDeploymentTests(unittest.TestCase):
         link=self.layout.state/'outside';link.symlink_to(self.root/'etc/default/aegisnas')
         with self.assertRaisesRegex(ValueError,'escapes'):deploy.snapshot(self.layout,self.transaction)
 
+    def signed_report(self):
+        return {'signature_reverified':True,'manifest':self.identity['manifest'],
+                'artifact_sha256':self.identity['artifact_sha256']}
+
+    def signed_context(self):
+        return {'artifact':self.artifact,'policy':self.root/'trusted-policy.json','state':self.root/'persistent-admission'}
+
+    def test_signed_activation_reverifies_twice_and_exposes_the_trusted_current_pointer(self):
+        self.symlink_capability()
+        with patch.object(deploy.reverify_release,'reverify',return_value=self.signed_report()) as verify:
+            state=deploy.activate(self.layout,self.transaction,self.candidate,self.runtime,self.identity,
+                                  admission_context=self.signed_context())
+        self.assertEqual(verify.call_count,2)
+        self.assertTrue(state['signature_verified'])
+        self.assertEqual((self.layout.prefix/'current').resolve(),self.candidate)
+        receipt=json.loads((self.layout.prefix/'lab-deployment.json').read_text())
+        self.assertTrue(receipt['signature_verified'])
+        self.assertFalse(receipt['production_activation_authorized'])
+
+    def test_signed_verification_failure_does_not_fall_back_to_lab_validation(self):
+        with patch.object(deploy.reverify_release,'reverify',side_effect=ValueError('signature failed')):
+            with self.assertRaisesRegex(ValueError,'signature failed'):
+                deploy.activate(self.layout,self.transaction,self.candidate,self.runtime,self.identity,
+                                admission_context=self.signed_context())
+        self.assertEqual(self.runtime.stops,0)
+
+    def test_signed_health_failure_restores_the_previous_admission_pointer(self):
+        self.symlink_capability()
+        for index,had_current in enumerate((False,True)):
+            with self.subTest(previous_admission=had_current):
+                self.transaction=self.layout.transactions/('pointer-'+str(index));self.transaction.mkdir(mode=0o700)
+                self.runtime=FakeRuntime(self.layout);self.runtime.failure='health'
+                previous=self.layout.releases/'previous-admission'
+                if had_current:
+                    previous.mkdir();(self.layout.prefix/'current').symlink_to(previous,target_is_directory=True)
+                with patch.object(deploy.reverify_release,'reverify',return_value=self.signed_report()):
+                    with self.assertRaisesRegex(RuntimeError,'previous deployment restored'):
+                        deploy.activate(self.layout,self.transaction,self.candidate,self.runtime,self.identity,
+                                        admission_context=self.signed_context())
+                self.assert_restored()
+                if had_current:self.assertEqual((self.layout.prefix/'current').resolve(),previous)
+                else:self.assertFalse((self.layout.prefix/'current').exists())
+
+    def test_reverification_failure_after_migration_rolls_back_without_moving_sequence_state(self):
+        self.symlink_capability()
+        context=self.signed_context();context['state'].mkdir();counter=context['state']/'sequence.json';counter.write_text('independent sequence floor')
+        with patch.object(deploy.reverify_release,'reverify',side_effect=[self.signed_report(),ValueError('material changed')]):
+            with self.assertRaisesRegex(RuntimeError,'previous deployment restored'):
+                deploy.activate(self.layout,self.transaction,self.candidate,self.runtime,self.identity,admission_context=context)
+        self.assert_restored()
+        self.assertFalse((self.layout.prefix/'current').exists())
+        self.assertEqual(counter.read_text(),'independent sequence floor')
+
+    def test_admission_locations_cannot_be_rolled_back_with_application_state(self):
+        context=self.signed_context()
+        deploy.validate_admission_locations(self.layout,context,{})
+        for base in (self.layout.state,self.layout.config.parent,self.layout.transactions,self.layout.releases,self.layout.prefix/'bin'):
+            with self.subTest(base=base):
+                bad={**context,'state':base/'admission-state'}
+                with self.assertRaisesRegex(ValueError,'outside managed rollback paths'):
+                    deploy.validate_admission_locations(self.layout,bad,{})
+
+    def test_relative_existing_payload_link_is_rejected_before_maintenance(self):
+        self.symlink_capability()
+        old=self.layout.prefix/'bin';old.rename(self.layout.prefix/'old-bin');old.symlink_to('old-bin',target_is_directory=True)
+        with self.assertRaisesRegex(ValueError,'must be absolute'):self.activate()
+        self.assertEqual(self.runtime.stops,0)
+
     @unittest.skipUnless(os.name=='posix','Linux deployment lock')
     def test_simultaneous_activation_is_locked(self):
         with deploy.deployment_lock(self.layout):

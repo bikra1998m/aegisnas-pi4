@@ -147,7 +147,8 @@ def reverify(artifact: Path, policy_path: Path, commit: str, directory: Path, st
                        'highest_verified_sequence': state['highest_verified_sequence'], 'artifact_sha256': artifact_hash}):
                 raise ValueError('receipt, artifact and current sequence reservation do not match')
             # A receipt never substitutes for fresh cryptographic verification.
-            security.verify_artifact(candidate, policy['repository'], commit)
+            options = {'offline_policy':policy} if 'offline_verification' in policy else {}
+            security.verify_artifact(candidate, policy['repository'], commit, **options)
             clean = work / 'payload'; clean.mkdir(mode=0o700)
             admission.extract_checked(candidate, clean)
             verified = admission.validate_payload(clean, policy, commit)

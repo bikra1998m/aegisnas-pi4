@@ -192,12 +192,18 @@ def check(output: Path, root: Path | None = None, require_clean: bool = False,
             "signature_verified": False, "blockers": blockers, "findings": findings}
 
 
-def verify_artifact(artifact: Path, repo: str, commit: str) -> None:
+def verify_artifact(artifact: Path, repo: str, commit: str, *, offline_policy: dict | None = None) -> None:
     """Require GitHub's verifier, trusted workflow, source ref and source SHA."""
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
         raise ValueError("expected owner/repository")
     if not re.fullmatch(r"[0-9a-f]{40}", commit):
         raise ValueError("expected full source commit SHA")
+    if offline_policy is not None:
+        if offline_policy.get('repository') != repo:
+            raise ValueError('offline policy repository mismatch')
+        import release_trust
+        release_trust.verify(artifact,offline_policy,commit)
+        return
     gh = shutil.which("gh")
     if not gh:
         raise ValueError("GitHub CLI is required for cryptographic verification")
