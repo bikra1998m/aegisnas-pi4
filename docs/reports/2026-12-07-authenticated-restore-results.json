@@ -1,0 +1,1028 @@
+{
+  "generated_at": "2026-12-07T13:59:30.309233+00:00",
+  "implementation_commit": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9",
+  "installed_commit": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9",
+  "artifact": {
+    "source_commit": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9",
+    "run_id": 47831890381,
+    "release_sequence": 17,
+    "artifact_id": 16065642949,
+    "zip_sha256": "6054d0b9593c7145e9dad95487709b44b9394ba503ff2c72fe4d5abba52ba405",
+    "tar_sha256": "53a800f3913c92b8f3a8276542457c85d2826dd9a96415e7a2ddf9cac5ad0887",
+    "bytes": 303828104,
+    "seconds": 56.6759003469997,
+    "path": "/home/bikram/aegisnas-deployment-20261207-16065642949/aegisnas-linux-amd64.tar.gz"
+  },
+  "hosted_runs": [
+    {
+      "id": 47831890381,
+      "number": 17,
+      "name": "Release candidate security",
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/47831890381",
+      "sha": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9"
+    },
+    {
+      "id": 47831750023,
+      "number": 13,
+      "name": "Protocol fuzzing",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/47831750023",
+      "sha": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9"
+    },
+    {
+      "id": 47831749989,
+      "number": 14,
+      "name": "PostgreSQL runtime compatibility",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/47831749989",
+      "sha": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9"
+    },
+    {
+      "id": 47831750085,
+      "number": 16,
+      "name": "Release candidate security",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/47831750085",
+      "sha": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9"
+    },
+    {
+      "id": 47831750058,
+      "number": 175,
+      "name": "CI",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/bikra1998m/aegisnas-pi4/actions/runs/47831750058",
+      "sha": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9"
+    }
+  ],
+  "hosted_go": {
+    "pass": 1658,
+    "skip": 5,
+    "fail": 0
+  },
+  "hosted_go_skips": [
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/db",
+      "test": "TestSQLitePostgreSQLConversionLive"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/db",
+      "test": "TestPostgreSQLLiveMigrationsAndRollback"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/radius",
+      "test": "TestPostgreSQLAccountingLiveFixture"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/radius",
+      "test": "TestPostgreSQLModuleLiveFixture"
+    },
+    {
+      "package": "github.com/yourorg/aegisnas-pi4/internal/vendoridentity",
+      "test": "TestLiveIANAAssignment"
+    }
+  ],
+  "hosted_python": {
+    "pass": 200,
+    "skip": 0,
+    "fail": 0
+  },
+  "hosted_browser": {
+    "pass": 38,
+    "fail": 0
+  },
+  "windows_recovery_tests": {
+    "argv": [
+      "go",
+      "test",
+      "-count=1",
+      "-p=2",
+      "-timeout=10m",
+      "./cmd/aegis-admin",
+      "./internal/upgrade",
+      "./internal/adminapi",
+      "-run",
+      "TestAuthenticated|TestHandle.*UpgradeRollback|TestRestoreRollback|TestInspectRollback|TestRollbackUpload|TestAuthorization",
+      "-v"
+    ],
+    "started_at": "2026-12-07T13:28:59.057357+00:00",
+    "exit_code": 0,
+    "seconds": 115.28248990001157
+  },
+  "windows_cli": {
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "migrate",
+        "status": "PASS"
+      },
+      {
+        "check": "create",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-key",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-key-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-context",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-context-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-digest",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-digest-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-confirmation",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-confirmation-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "tampered-even-with-matching-digest",
+        "status": "PASS"
+      },
+      {
+        "check": "tamper-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-absent-before-fixture-wal",
+        "status": "PASS"
+      },
+      {
+        "check": "reject-sidecar-wal",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-preserved-files-wal",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-not-deleted-wal",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-absent-before-fixture-shm",
+        "status": "PASS"
+      },
+      {
+        "check": "reject-sidecar-shm",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-preserved-files-shm",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-not-deleted-shm",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-absent-before-fixture-journal",
+        "status": "PASS"
+      },
+      {
+        "check": "reject-sidecar-journal",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-preserved-files-journal",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-not-deleted-journal",
+        "status": "PASS"
+      },
+      {
+        "check": "missing-external-reference",
+        "status": "PASS"
+      },
+      {
+        "check": "missing-reference-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "legacy-live-command-disabled",
+        "status": "PASS"
+      },
+      {
+        "check": "legacy-live-rejection-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "restore-authenticated-offline",
+        "status": "PASS"
+      },
+      {
+        "check": "authenticated-digest-recorded",
+        "status": "PASS"
+      },
+      {
+        "check": "offline-result-not-production-activation",
+        "status": "PASS"
+      },
+      {
+        "check": "approved-data-restored",
+        "status": "PASS"
+      },
+      {
+        "check": "restored-integrity",
+        "status": "PASS"
+      },
+      {
+        "check": "configuration-preserved",
+        "status": "PASS"
+      },
+      {
+        "check": "two-safety-copies-retained",
+        "status": "PASS"
+      },
+      {
+        "check": "private-staging-removed",
+        "status": "PASS"
+      },
+      {
+        "check": "Linux ownership/permission enforcement",
+        "status": "SKIPPED",
+        "reason": "Windows ACLs are not certified"
+      }
+    ],
+    "scope": "Real CLI on disposable SQLite/config only; no deployed data or services, production activation or physical power-loss certification.",
+    "seconds": 10.051942200167105,
+    "counts": {
+      "PASS": 36,
+      "FAIL": 0,
+      "SKIPPED": 1
+    }
+  },
+  "ubuntu_signed_cli": {
+    "status": "PASS",
+    "source_commit": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9",
+    "artifact_sha256": "53a800f3913c92b8f3a8276542457c85d2826dd9a96415e7a2ddf9cac5ad0887",
+    "binary_sha256": "82f6cb728b2a93a08f47ba8ba27991cfabfc9646033ba30af9f2239a960a1d3c",
+    "counts": {
+      "PASS": 37,
+      "FAIL": 0,
+      "SKIPPED": 0
+    },
+    "checks": [
+      {
+        "check": "migrate",
+        "status": "PASS"
+      },
+      {
+        "check": "create",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-key",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-key-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-context",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-context-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-digest",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-digest-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-confirmation",
+        "status": "PASS"
+      },
+      {
+        "check": "wrong-confirmation-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "tampered-even-with-matching-digest",
+        "status": "PASS"
+      },
+      {
+        "check": "tamper-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-absent-before-fixture-wal",
+        "status": "PASS"
+      },
+      {
+        "check": "reject-sidecar-wal",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-preserved-files-wal",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-not-deleted-wal",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-absent-before-fixture-shm",
+        "status": "PASS"
+      },
+      {
+        "check": "reject-sidecar-shm",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-preserved-files-shm",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-not-deleted-shm",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-absent-before-fixture-journal",
+        "status": "PASS"
+      },
+      {
+        "check": "reject-sidecar-journal",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-preserved-files-journal",
+        "status": "PASS"
+      },
+      {
+        "check": "sidecar-not-deleted-journal",
+        "status": "PASS"
+      },
+      {
+        "check": "missing-external-reference",
+        "status": "PASS"
+      },
+      {
+        "check": "missing-reference-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "legacy-live-command-disabled",
+        "status": "PASS"
+      },
+      {
+        "check": "legacy-live-rejection-preserved-files",
+        "status": "PASS"
+      },
+      {
+        "check": "restore-authenticated-offline",
+        "status": "PASS"
+      },
+      {
+        "check": "authenticated-digest-recorded",
+        "status": "PASS"
+      },
+      {
+        "check": "offline-result-not-production-activation",
+        "status": "PASS"
+      },
+      {
+        "check": "approved-data-restored",
+        "status": "PASS"
+      },
+      {
+        "check": "restored-integrity",
+        "status": "PASS"
+      },
+      {
+        "check": "configuration-preserved",
+        "status": "PASS"
+      },
+      {
+        "check": "two-safety-copies-retained",
+        "status": "PASS"
+      },
+      {
+        "check": "private-staging-removed",
+        "status": "PASS"
+      },
+      {
+        "check": "restored-and-safety-files-private",
+        "status": "PASS"
+      }
+    ],
+    "scope": "Real CLI on disposable SQLite/config only; no deployed data or services, production activation or physical power-loss certification."
+  },
+  "ubuntu_deployment_contracts": {
+    "pass": 109,
+    "skip": 0,
+    "fail": 0
+  },
+  "raw_helper_guards": {
+    "status": "PASS",
+    "checks": [
+      {
+        "name": "shell-syntax",
+        "passed": true
+      },
+      {
+        "name": "--apply",
+        "passed": true
+      },
+      {
+        "name": "--force-offline",
+        "passed": true
+      }
+    ],
+    "sha256": "f6d3ecf5c4aa04e93be3ac1ae0665e0a87901eaa64c5328b2bfaccc765b93148",
+    "scope": "Root execution against nonexistent fixture archive; no service or live-state changes"
+  },
+  "node_admission": {
+    "status": "PASS",
+    "commands": [
+      {
+        "name": "admit",
+        "exit_code": 0
+      },
+      {
+        "name": "reverify",
+        "exit_code": 0
+      }
+    ],
+    "policy": "/etc/aegisnas-release-trust/collected-20261207/policy.json",
+    "state": "/var/lib/aegisnas-release-sequence",
+    "destination": "/opt/aegisnas/releases/admitted-b9fdbf3-20261207",
+    "previous_sequence": 14,
+    "network_namespace": "isolated",
+    "github_credentials": "absent",
+    "receipt": {
+      "schema_version": 1,
+      "feature_id": "NAS-0116",
+      "status": "admitted",
+      "verified_at": "2026-12-07T13:55:43.908603+00:00",
+      "artifact_sha256": "53a800f3913c92b8f3a8276542457c85d2826dd9a96415e7a2ddf9cac5ad0887",
+      "policy_sha256": "7f62b06a6ec987f8e829db3508ee38d7c935d261feee5df0cc41fab1114243de",
+      "signature_verified_at_admission": true,
+      "predicates": [
+        "https://slsa.dev/provenance/v1",
+        "https://cyclonedx.org/bom"
+      ],
+      "sequence_guard": {
+        "state_id": "241f27146910408a805a3ac277ca0456",
+        "highest_verified_sequence": 17,
+        "artifact_sha256": "53a800f3913c92b8f3a8276542457c85d2826dd9a96415e7a2ddf9cac5ad0887"
+      },
+      "manifest": {
+        "schema_version": 1,
+        "source_commit": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9",
+        "repository": "bikra1998m/aegisnas-pi4",
+        "platform": "linux-amd64",
+        "release_sequence": 17
+      }
+    },
+    "reverification": {
+      "schema_version": 1,
+      "feature_id": "NAS-0116",
+      "status": "reverified",
+      "verified_at": "2026-12-07T13:55:51.468406+00:00",
+      "signature_reverified": true,
+      "predicates": [
+        "https://slsa.dev/provenance/v1",
+        "https://cyclonedx.org/bom"
+      ],
+      "artifact_sha256": "53a800f3913c92b8f3a8276542457c85d2826dd9a96415e7a2ddf9cac5ad0887",
+      "receipt_sha256": "37acb05f1aeffedf88271ed184cbb87586503c64e0c1134d1071fe8bc92ca6d8",
+      "current_policy_sha256": "7f62b06a6ec987f8e829db3508ee38d7c935d261feee5df0cc41fab1114243de",
+      "state_id": "241f27146910408a805a3ac277ca0456",
+      "manifest": {
+        "schema_version": 1,
+        "source_commit": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9",
+        "repository": "bikra1998m/aegisnas-pi4",
+        "platform": "linux-amd64",
+        "release_sequence": 17
+      },
+      "payload_files_verified": 33,
+      "bytes_verified": 335530163,
+      "production_activation_authorized": false,
+      "scope": "Point-in-time staged payload verification; no service, database or activation changes"
+    }
+  },
+  "live": {
+    "application_commit": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9",
+    "transaction": "/opt/aegisnas/.lab-transactions/20261207T135707Z-62c8418d",
+    "services": {
+      "aegis-gateway": {
+        "MainPID": "5302",
+        "ActiveState": "active",
+        "SubState": "running",
+        "InvocationID": "329c784299834f1aa0dcb44494f76919"
+      },
+      "aegis-radius": {
+        "MainPID": "5307",
+        "ActiveState": "active",
+        "SubState": "running",
+        "InvocationID": "106eb286f616459ca6ab2005e3fee658"
+      },
+      "aegis-portal": {
+        "MainPID": "5309",
+        "ActiveState": "active",
+        "SubState": "running",
+        "InvocationID": "b82aca86dcf1481a879976db9350a1c6"
+      },
+      "aegis-session": {
+        "MainPID": "5318",
+        "ActiveState": "active",
+        "SubState": "running",
+        "InvocationID": "36b434ffc6ba4717a6480789f1a00649"
+      },
+      "aegis-policy": {
+        "MainPID": "5323",
+        "ActiveState": "active",
+        "SubState": "running",
+        "InvocationID": "6fd16ad80ecd4b50ad575fb3d9fcf343"
+      },
+      "aegis-admin-api": {
+        "MainPID": "5328",
+        "ActiveState": "active",
+        "SubState": "running",
+        "InvocationID": "d57281d3f1db452f87f5c23ce2293c04"
+      },
+      "aegis-ai-lite": {
+        "MainPID": "0",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "InvocationID": "9edca4db7481431cac3808a47095aa69"
+      },
+      "aegis-telemetry": {
+        "MainPID": "0",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "InvocationID": "1156ee14e426462fba02ad7bb0ae7c6c"
+      },
+      "freeradius": {
+        "MainPID": "5384",
+        "ActiveState": "active",
+        "SubState": "running",
+        "InvocationID": "aad23bc7c2ba4195b32f2d83b300088a"
+      },
+      "dnsmasq": {
+        "MainPID": "5436",
+        "ActiveState": "active",
+        "SubState": "running",
+        "InvocationID": "c754e3a5d24b46cc810fbebae0e58c60"
+      }
+    },
+    "checks": [
+      {
+        "name": "build-identity",
+        "passed": true
+      },
+      {
+        "name": "maintenance-interlock-removed",
+        "passed": true
+      },
+      {
+        "name": "aegis-gateway-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-gateway-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-radius-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-radius-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-portal-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-portal-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-session-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-session-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-policy-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-policy-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-admin-api-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-admin-api-running-binary",
+        "passed": true
+      },
+      {
+        "name": "aegis-ai-lite-state",
+        "passed": true
+      },
+      {
+        "name": "aegis-telemetry-state",
+        "passed": true
+      },
+      {
+        "name": "freeradius-state",
+        "passed": true
+      },
+      {
+        "name": "dnsmasq-state",
+        "passed": true
+      },
+      {
+        "name": "radius-permissions:clients.conf",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:dictionary",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:dictionary.aegisnas",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/eap",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/ldap",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/mschap",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:mods-enabled/sql",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:proxy.conf",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:sites-enabled/default",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:sites-enabled/inner-tunnel",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:sites-enabled/aegis-radsec",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "radius-permissions:users",
+        "passed": true,
+        "mode": "0o640",
+        "gid": 137
+      },
+      {
+        "name": "health-8080",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.01796598999953858
+      },
+      {
+        "name": "health-8081",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0018052710001938976
+      },
+      {
+        "name": "health-8082",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0014847610000288114
+      },
+      {
+        "name": "health-8083",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0012626520001504105
+      },
+      {
+        "name": "health-8085",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.001653456999520131
+      },
+      {
+        "name": "health-8087",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0012525700003607199
+      },
+      {
+        "name": "unauthenticated-roles",
+        "passed": true,
+        "status": 401,
+        "seconds": 0.0008502800001224387
+      },
+      {
+        "name": "admin-ui",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.003451994999522867
+      },
+      {
+        "name": "served-ui-index-digest",
+        "passed": true
+      },
+      {
+        "name": "ui-asset:/assets/index-YzYyG8qE.js",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0024587790003351984
+      },
+      {
+        "name": "ui-asset-digest:/assets/index-YzYyG8qE.js",
+        "passed": true
+      },
+      {
+        "name": "ui-asset:/assets/index-D8OCkzOH.css",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0006193010003698873
+      },
+      {
+        "name": "ui-asset-digest:/assets/index-D8OCkzOH.css",
+        "passed": true
+      },
+      {
+        "name": "authenticated-roles",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.00327646999994613
+      },
+      {
+        "name": "authenticated-database",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0007309180000447668
+      },
+      {
+        "name": "authenticated-system-status",
+        "passed": true,
+        "status": 200,
+        "seconds": 3.816007534000164
+      },
+      {
+        "name": "authenticated-readiness",
+        "passed": true,
+        "status": 200,
+        "seconds": 1.7146502290006538
+      },
+      {
+        "name": "authenticated-release-security",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.04188127699944744
+      },
+      {
+        "name": "signed-release-admission-recorded",
+        "passed": true
+      },
+      {
+        "name": "api-binary-matches-admission",
+        "passed": true
+      },
+      {
+        "name": "signature-verified-at-admission",
+        "passed": true
+      },
+      {
+        "name": "api-does-not-claim-fresh-reverification",
+        "passed": true
+      },
+      {
+        "name": "trusted-current-pointer",
+        "passed": true
+      },
+      {
+        "name": "persistent-sequence-preserved",
+        "passed": true
+      },
+      {
+        "name": "transaction-signature-verified",
+        "passed": true
+      },
+      {
+        "name": "unauthenticated-restore-denied",
+        "passed": true,
+        "status": 401
+      },
+      {
+        "name": "authenticated-live-restore-disabled",
+        "passed": true,
+        "status": 409
+      },
+      {
+        "name": "restore-response-explains-offline-recovery",
+        "passed": true
+      },
+      {
+        "name": "authenticated-secret-providers",
+        "passed": true,
+        "status": 200,
+        "seconds": 0.0008534209991921671
+      },
+      {
+        "name": "protected-secret-references-preserved",
+        "passed": true
+      },
+      {
+        "name": "live-radius-negative-pap",
+        "passed": true,
+        "exit_code": 1
+      }
+    ],
+    "api_summaries": {
+      "readiness": {
+        "status": "blocked",
+        "ready": false,
+        "score": 0,
+        "blocking_count": 4,
+        "warning_count": 4,
+        "degraded_count": 17,
+        "passing_count": 69
+      },
+      "release-security": {
+        "status": "admission_recorded",
+        "go_version": "go1.26.11",
+        "signature_reverified": false,
+        "signature_verified_at_admission": true,
+        "current_binary_matches_receipt": true
+      }
+    },
+    "status": "PASS"
+  },
+  "browser": {
+    "scope": "Existing admin token, read-only dashboard/release views, then logout; no screenshots of authenticated data",
+    "dashboard": "PASS",
+    "signed_admission_display": "PASS",
+    "recovery_inspection_display": "PASS",
+    "logout": "PASS",
+    "status": "PASS",
+    "page_errors": [],
+    "server_errors": []
+  },
+  "hosted_signed_receipts": {
+    "amd64": {
+      "admission_verified": true,
+      "reverified": true,
+      "artifact_sha256": "53a800f3913c92b8f3a8276542457c85d2826dd9a96415e7a2ddf9cac5ad0887",
+      "manifest": {
+        "platform": "linux-amd64",
+        "release_sequence": 17,
+        "repository": "bikra1998m/aegisnas-pi4",
+        "schema_version": 1,
+        "source_commit": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9"
+      },
+      "admitted_at": "2026-12-07T13:41:27.745703+00:00",
+      "reverified_at": "2026-12-07T13:41:40.268204+00:00"
+    },
+    "arm64": {
+      "admission_verified": true,
+      "reverified": true,
+      "artifact_sha256": "91cad1f988e4c23ce502f0a59e2397c5bc37f89ca7c31fa941cf9af2643309c7",
+      "manifest": {
+        "platform": "linux-arm64",
+        "release_sequence": 17,
+        "repository": "bikra1998m/aegisnas-pi4",
+        "schema_version": 1,
+        "source_commit": "b9fdbf38dc26fa713b7c5d57280f0df3866efea9"
+      },
+      "admitted_at": "2026-12-07T13:41:49.441100+00:00",
+      "reverified_at": "2026-12-07T13:42:00.168714+00:00"
+    }
+  },
+  "data_preservation": {
+    "status": "PASS",
+    "before_schema": 103,
+    "after_schema": 103,
+    "core_tables_unchanged": true,
+    "tables": {
+      "local_users": {
+        "before_rows": 2,
+        "after_rows": 2,
+        "contents_match": true
+      },
+      "roles": {
+        "before_rows": 4,
+        "after_rows": 4,
+        "contents_match": true
+      },
+      "vouchers": {
+        "before_rows": 0,
+        "after_rows": 0,
+        "contents_match": true
+      },
+      "bandwidth_profiles": {
+        "before_rows": 4,
+        "after_rows": 4,
+        "contents_match": true
+      },
+      "portal_profiles": {
+        "before_rows": 1,
+        "after_rows": 1,
+        "contents_match": true
+      },
+      "identity_sources": {
+        "before_rows": 3,
+        "after_rows": 3,
+        "contents_match": true
+      }
+    }
+  },
+  "retained_failed_attempts": [
+    {
+      "scope": "Initial local compile",
+      "reason": "Explicit int64 conversion was required for the sealed-size argument; corrected before publication"
+    },
+    {
+      "scope": "First Windows CLI fixture",
+      "reason": "Python SQLite context manager committed but retained an open connection. Windows refused replacement; the fixture now explicitly closes every connection before restore."
+    },
+    {
+      "scope": "Interrupted local runs",
+      "reason": "User turn interruptions left partial logs without completion receipts; those attempts are not counted as passing."
+    }
+  ],
+  "roadmap_counts": {
+    "Complete": 90,
+    "Partial": 22,
+    "Missing": 23
+  },
+  "production_release": "BLOCKED",
+  "scope": "Authenticated offline SQLite recovery and signed Ubuntu lab deployment. No complete roadmap, whole-appliance recovery, HA or physical power-loss certification."
+}

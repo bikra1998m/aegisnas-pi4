@@ -1,6 +1,6 @@
 # AegisNAS Pi4
 
-Current validation: [signed admission and Ubuntu VM activation](docs/reports/2026-12-02-signed-node-readiness.md). The existing lab VM runs signed application `320356e` and schema 103; 56 live checks and browser flows passed. GitHub main includes the implementation and evidence. Roadmap: 90 Complete / 22 Partial / 23 Missing. Production release remains blocked by the recorded software and certification gates.
+Current validation: [authenticated offline recovery and signed Ubuntu deployment](docs/reports/2026-12-07-authenticated-restore-readiness.md). The existing lab VM runs signed application `b9fdbf3` and schema 103; 61 live checks and browser flows passed. GitHub main includes the implementation and evidence. Roadmap: 90 Complete / 22 Partial / 23 Missing. Production release remains blocked by the recorded software and certification gates.
 
 [![CI](https://github.com/bikra1998m/aegisnas-pi4/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/bikra1998m/aegisnas-pi4/actions/workflows/ci.yml)
 

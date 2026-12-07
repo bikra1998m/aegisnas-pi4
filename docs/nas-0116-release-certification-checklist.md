@@ -56,6 +56,12 @@ as well as external evidence; none of the unchecked items is completed by plan.
   exported-snapshot collection and private staging with actual restore fixtures.
   See [PostgreSQL scope](postgresql-encrypted-backups.md). Production activation,
   global roles/configuration, managed backup and retention remain open.
+- [x] Add explicit authenticated same-schema offline SQLite/config restore with
+  approved digest/key/context, path/schema/integrity/reference checks, retained
+  safety copies and ordinary replacement-failure compensation. Disable unsafe
+  raw ZIP live API/CLI and helper activation; retain inspection. Windows/Ubuntu
+  CLI fixtures, hosted regressions and signed deployment passed. See the
+  [December 7 report](reports/2026-12-07-authenticated-restore-readiness.md).
 - [ ] Integrate admission and authenticated recovery with production activation and every database/config restore entry point; validate coordinated rollback and power-loss behavior.
   December 1 adds a separate digest-approved lab deployment transaction with
   actual Ubuntu upgrade and rollback evidence. The live permission failure was
@@ -88,6 +94,7 @@ as well as external evidence; none of the unchecked items is completed by plan.
 - [ ] Complete builder/security review, release permission review and recovery drills.
 
 See [supply-chain-release-security.md](supply-chain-release-security.md).
-Current signed-node activation evidence: [December 2 report](reports/2026-12-02-signed-node-readiness.md).
+Current recovery and signed-node activation evidence: [December 7 report](reports/2026-12-07-authenticated-restore-readiness.md).
+Earlier signed-node activation evidence: [December 2 report](reports/2026-12-02-signed-node-readiness.md).
 Earlier deployment and trusted signing evidence: [original December 2 report](reports/2026-12-02-vm-deployment-readiness.md).
 Historical OS/image blockers: [November 23 validation](reports/2026-11-23-snap-security-github-final.md).

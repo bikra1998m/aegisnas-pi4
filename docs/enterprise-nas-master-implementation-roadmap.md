@@ -1,5 +1,16 @@
 # Enterprise NAS/AAA Master Implementation Roadmap
 
+December 7 recovery continuation: authenticated same-schema offline SQLite/config
+restore now checks the approved key/context/digest, destinations, integrity, schemas
+and reported secret references, retaining safety copies and compensating for ordinary
+replacement failure. Unsafe live/raw ZIP API, CLI and Ubuntu helper activation paths
+are disabled. Windows and Ubuntu fixtures, all hosted workflows and trusted signing
+passed. Signed `b9fdbf3` is active on the Ubuntu VM with 61 live checks, preserved core
+data and admission sequence 17. Production integration and physical acceptance remain
+open; counts stay **90 Complete / 22 Partial / 23 Missing**. See the
+[execution report](reports/2026-12-07-authenticated-restore-readiness.md) and
+[all current milestone assessments](reports/2026-12-07-authenticated-restore-milestones.csv).
+
 December 2 signed-node continuation: real offline provenance/SBOM verification,
 node admission and reverification passed without network access or GitHub
 credentials on the Ubuntu VM. The signed lab transaction then activated `320356e`,
