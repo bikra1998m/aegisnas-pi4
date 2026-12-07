@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
+umask 077
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
@@ -19,17 +20,16 @@ Usage:
 
 Options:
   --output-dir DIR     Workspace for inspection, extraction, and live backups.
-  --apply              Apply the extracted rollback package onto this node.
-  --force-offline      Allow offline restore even when online restore is supported.
+  --apply              Rejected: raw package activation is disabled.
+  --force-offline      Rejected: there is no raw restore override.
   --confirm TEXT       Required with --apply. Must equal: ${EXPECTED_CONFIRMATION}
   --config PATH        Appliance config path. Default: ${CONFIG_PATH}
   --admin-bin PATH     aegis-admin binary path. Default: ${ADMIN_BIN}
   --help               Show this help text.
 
-Without --apply, the script only inspects and extracts the rollback package and
-prints the next steps. With --apply, it stops the local AegisNAS services,
-backs up the current config/database, installs the extracted payload, and
-restarts services.
+This helper only inspects and extracts a raw ZIP into a new private workspace.
+Use restore-sealed-upgrade-rollback-package with an independently approved
+recovery record after stopping every database client for authenticated restore.
 EOF
 }
 
@@ -93,13 +93,18 @@ parse_args() {
     esac
   done
 
+  if [[ "${APPLY_RESTORE}" -eq 1 || "${FORCE_OFFLINE}" -eq 1 ]]; then
+    fail "raw rollback activation is disabled; use authenticated offline recovery"
+  fi
+
   [[ -n "${PACKAGE_PATH}" ]] || fail "--package is required"
   [[ -f "${PACKAGE_PATH}" ]] || fail "rollback package not found: ${PACKAGE_PATH}"
 
   if [[ -z "${OUTPUT_DIR}" ]]; then
     OUTPUT_DIR="/var/tmp/aegisnas-upgrade-rollback/$(date '+%Y%m%d-%H%M%S')"
   fi
-  mkdir -p "${OUTPUT_DIR}"
+  [[ ! -e "${OUTPUT_DIR}" && ! -L "${OUTPUT_DIR}" ]] || fail "output workspace must be new"
+  mkdir -p -m 700 "${OUTPUT_DIR}"
 
   if [[ "${APPLY_RESTORE}" -eq 1 && "${CONFIRMATION_TEXT}" != "${EXPECTED_CONFIRMATION}" ]]; then
     fail "--confirm must exactly equal: ${EXPECTED_CONFIRMATION}"
@@ -118,39 +123,6 @@ extract_package() {
   "${ADMIN_BIN}" extract-upgrade-rollback-package --input "${PACKAGE_PATH}" --output-dir "${OUTPUT_DIR}/extracted" >"${OUTPUT_DIR}/extraction.json"
 }
 
-backup_if_exists() {
-  local source="$1"
-  local destination_dir="$2"
-  if [[ -f "${source}" ]]; then
-    mkdir -p "${destination_dir}"
-    cp "${source}" "${destination_dir}/$(basename "${source}")"
-  fi
-}
-
-service_health_check() {
-  local port="$1"
-  local name="$2"
-  local attempts=15
-
-  for ((i=1; i<=attempts; i++)); do
-    if curl -fsS "http://127.0.0.1:${port}/health" >/dev/null 2>&1; then
-      log "Health check passed for ${name} on port ${port}"
-      return 0
-    fi
-    sleep 2
-  done
-
-  fail "health check failed for ${name} on port ${port}"
-}
-
-stop_services() {
-  systemctl stop aegis-admin-api aegis-portal aegis-session aegis-policy aegis-radius aegis-gateway aegis-telemetry dnsmasq freeradius nftables || true
-}
-
-start_services() {
-  systemctl start nftables dnsmasq freeradius aegis-radius aegis-gateway aegis-policy aegis-portal aegis-session aegis-admin-api aegis-telemetry
-}
-
 write_plan() {
   cat >"${OUTPUT_DIR}/next-steps.txt" <<EOF
 Rollback package inspection complete.
@@ -167,64 +139,9 @@ Files:
 Next steps:
   1. Review inspection.json for warnings and compatibility status.
   2. Review extracted/config/system-settings.json and extracted/config/config.yaml.
-  3. If offline restore is appropriate, rerun this script with:
-       --apply --confirm "${EXPECTED_CONFIRMATION}"
-EOF
-}
-
-apply_restore() {
-  local online_supported current_db_path restored_db_path backup_dir
-  online_supported="$(jq -r '.online_restore_supported' "${OUTPUT_DIR}/inspection.json")"
-  if [[ "${online_supported}" == "true" && "${FORCE_OFFLINE}" -ne 1 ]]; then
-    fail "inspection says online restore is supported; use the guided online restore path unless you also pass --force-offline"
-  fi
-
-  current_db_path="$(jq -r '.database_path // empty' "${OUTPUT_DIR}/current-readiness.json")"
-  restored_db_path="$(jq -r '.database.path // empty' "${OUTPUT_DIR}/extracted/config/system-settings.json")"
-  [[ -n "${restored_db_path}" ]] || fail "could not determine restored database path from extracted settings snapshot"
-
-  log "Validating extracted config"
-  "${ADMIN_BIN}" validate-config --config "${OUTPUT_DIR}/extracted/config/config.yaml" >/dev/null
-
-  backup_dir="${OUTPUT_DIR}/live-backups"
-  mkdir -p "${backup_dir}"
-
-  log "Capturing live backups in ${backup_dir}"
-  backup_if_exists "${CONFIG_PATH}" "${backup_dir}"
-  if [[ -n "${current_db_path}" ]]; then
-    backup_if_exists "${current_db_path}" "${backup_dir}"
-  fi
-  if [[ "${restored_db_path}" != "${current_db_path}" ]]; then
-    backup_if_exists "${restored_db_path}" "${backup_dir}"
-  fi
-
-  log "Stopping local AegisNAS services"
-  stop_services
-
-  log "Installing restored config and database"
-  install -m 600 "${OUTPUT_DIR}/extracted/config/config.yaml" "${CONFIG_PATH}"
-  mkdir -p "$(dirname "${restored_db_path}")"
-  install -m 600 "${OUTPUT_DIR}/extracted/database/data.db" "${restored_db_path}"
-
-  log "Starting services again"
-  start_services
-
-  log "Running post-restore health checks"
-  service_health_check 8080 "gateway"
-  service_health_check 8083 "admin-api"
-  service_health_check 8085 "radius"
-
-  cat >"${OUTPUT_DIR}/restore-summary.txt" <<EOF
-Offline rollback restore applied successfully.
-
-Restored config path:
-  ${CONFIG_PATH}
-
-Restored database path:
-  ${restored_db_path}
-
-Live backups:
-  ${backup_dir}
+  3. Select an authenticated snapshot and its trusted recovery record.
+  4. Stop every database client, then use restore-sealed-upgrade-rollback-package.
+     This raw ZIP workspace is for review only; it does not authorize activation.
 EOF
 }
 
@@ -233,8 +150,6 @@ main() {
   parse_args "$@"
   require_cmd "${ADMIN_BIN}"
   require_cmd jq
-  require_cmd curl
-  require_cmd systemctl
 
   log "Capturing current readiness"
   capture_current_state
@@ -244,12 +159,7 @@ main() {
   extract_package
   write_plan
 
-  if [[ "${APPLY_RESTORE}" -eq 1 ]]; then
-    apply_restore
-    log "Offline rollback restore completed. Review ${OUTPUT_DIR}/restore-summary.txt"
-  else
-    log "Offline rollback workspace prepared. Review ${OUTPUT_DIR}/next-steps.txt"
-  fi
+  log "Offline rollback workspace prepared. Review ${OUTPUT_DIR}/next-steps.txt"
 }
 
 main "$@"

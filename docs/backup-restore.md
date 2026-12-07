@@ -35,7 +35,15 @@ authentication. Only restore trusted local archives. See
 [authenticated recovery staging](authenticated-recovery-staging.md) for the
 separate encrypted staging path and its remaining activation limitations.
 
-## CLI Restore
+## Authenticated SQLite Restore
+
+Use the [authenticated offline procedure](authenticated-offline-restore.md) with an
+encrypted snapshot, approved digest, original recovery key/context and every database
+client stopped. It supports existing same-schema SQLite/config destinations and
+retains private safety copies. It does not authorize production activation or
+downgrades. The former live raw ZIP restore API/CLI is disabled.
+
+## Legacy Tar CLI Restore
 
 1. Stop every SQLite client, including AegisNAS services and external readers or writers. Complete checkpoint/recovery through SQLite first; do not delete WAL, SHM or journal files manually.
 2. Copy the archive to the appliance.
@@ -87,13 +95,15 @@ The admin API creates a safety config revision before importing the JSON. If the
 
 ## Upgrade Rollback Package
 
-The upgrade rollback package is the preferred pre-upgrade safety artifact.
+Use the encrypted upgrade rollback package and its independent trusted recovery
+record for authenticated offline recovery. The raw ZIP below remains a legacy
+inspection artifact; it cannot be activated through the API or old restore command.
 
 Use it when you want:
 
 - schema-aware rollback context
 - compatibility inspection before restore
-- a guided online restore path
+- offline compatibility inspection and recovery planning
 - a clean offline restore workspace for a lab drill
 
 Create it from the CLI:

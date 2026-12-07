@@ -26,6 +26,8 @@ const MaxRollbackPackageBytes = 512 << 20
 
 var ErrSQLiteRecoveryOnly = errors.New("SQLite rollback packages cannot back up or restore this database backend")
 
+var ErrOnlineRollbackDisabled = errors.New("online rollback restore is disabled: stop all database clients and use restore-sealed-upgrade-rollback-package with an independently approved recovery record")
+
 var rollbackEntryLimits = map[string]uint64{
 	"manifest.json":               64 << 10,
 	"config/config.yaml":          4 << 20,
@@ -420,27 +422,11 @@ func inspectRollbackPackageContents(contents RollbackPackageContents, cfg *confi
 		}
 	}
 
-	onlineSupported := len(contents.ConfigYAML) > 0 &&
-		len(contents.SystemSettings) > 0 &&
-		len(contents.Database) > 0 &&
-		inspection.ConfigValid &&
-		inspection.DatabasePathMatches &&
-		contents.Manifest.TargetSchemaVersion == db.LatestSchemaVersion() &&
-		contents.Manifest.CurrentSchemaVersion == inspection.CurrentRuntimeSchemaVersion
-
-	inspection.OnlineRestoreSupported = onlineSupported
-	inspection.RequiredConfirmationText = rollbackRestoreConfirmationText
-	if onlineSupported {
-		inspection.CompatibilityStatus = "online_supported"
-		inspection.RestoreSteps = []string{
-			"Download a fresh support bundle and current rollback package before restoring.",
-			fmt.Sprintf("Confirm the restore with the exact phrase %q.", rollbackRestoreConfirmationText),
-			"Apply the rollback package, then restart AegisNAS services or rerun the local bootstrap flow.",
-		}
-		return inspection, nil
-	}
-
+	// Schema compatibility cannot authorize replacement of a database that other
+	// processes may still hold open. Raw ZIPs also provide no authentication.
+	inspection.OnlineRestoreSupported = false
 	inspection.CompatibilityStatus = "offline_required"
+	inspection.Warnings = append(inspection.Warnings, ErrOnlineRollbackDisabled.Error())
 	if contents.Manifest.TargetSchemaVersion != db.LatestSchemaVersion() {
 		inspection.Warnings = append(inspection.Warnings, fmt.Sprintf("Package target schema version %d does not match this runtime target schema version %d.", contents.Manifest.TargetSchemaVersion, db.LatestSchemaVersion()))
 	}
@@ -448,87 +434,22 @@ func inspectRollbackPackageContents(contents RollbackPackageContents, cfg *confi
 		inspection.Warnings = append(inspection.Warnings, fmt.Sprintf("Package current schema version %d does not match the live appliance schema version %d.", contents.Manifest.CurrentSchemaVersion, inspection.CurrentRuntimeSchemaVersion))
 	}
 	inspection.RestoreSteps = []string{
-		"Use a version-matched AegisNAS build for this rollback package before attempting a live restore.",
-		"Stop the appliance services or boot a maintenance environment before replacing the database when schema versions differ.",
-		"After restoring, rerun validation and health checks before returning the node to service.",
+		"Select an authenticated snapshot and its independent trusted digest, key and recovery context.",
+		"Stop every database client and complete SQLite checkpoint/recovery before offline restore.",
+		"Use restore-sealed-upgrade-rollback-package with a compatible runtime; validate restored configuration before restarting services.",
 	}
 	return inspection, nil
 }
 
+// RestoreRollbackPackage is retained as a fail-closed compatibility boundary.
+// Never restore a raw ZIP through a running service or silently fall back to it.
 func RestoreRollbackPackage(cfg *config.Config, configPath string, packageBytes []byte, confirmationText string) (RollbackRestoreResult, error) {
-	result := RollbackRestoreResult{}
-	if strings.TrimSpace(confirmationText) != rollbackRestoreConfirmationText {
-		return result, fmt.Errorf("confirmation text must match %q", rollbackRestoreConfirmationText)
-	}
-	if cfg == nil {
-		return result, fmt.Errorf("configuration not loaded")
-	}
-
-	contents, err := ReadRollbackPackage(bytes.NewReader(packageBytes), int64(len(packageBytes)))
-	if err != nil {
-		return result, err
-	}
-	inspection, err := inspectRollbackPackageContents(contents, cfg, configPath)
-	if err != nil {
-		return result, err
-	}
-	result.Inspection = inspection
-	if !inspection.OnlineRestoreSupported {
-		return result, fmt.Errorf("rollback package is not eligible for online restore; compatibility status is %s", inspection.CompatibilityStatus)
-	}
-
-	safetyDir := filepath.Join(filepath.Dir(cfg.Database.Path), "upgrade-rollback", "safety")
-	if err := os.MkdirAll(safetyDir, 0755); err != nil {
-		return result, fmt.Errorf("create safety package dir: %w", err)
-	}
-	safetyBytes, safetyFilename, _, err := CreateRollbackPackage(cfg, configPath)
-	if err != nil {
-		return result, fmt.Errorf("create safety rollback package: %w", err)
-	}
-	safetyPath := filepath.Join(safetyDir, safetyFilename)
-	if err := os.WriteFile(safetyPath, safetyBytes, 0600); err != nil {
-		return result, fmt.Errorf("write safety rollback package: %w", err)
-	}
-	result.SafetyPackagePath = safetyPath
-
-	currentConfigPath := strings.TrimSpace(configPath)
-	if currentConfigPath == "" {
-		currentConfigPath = strings.TrimSpace(contents.Manifest.ConfigPath)
-	}
-	if currentConfigPath == "" {
-		return result, fmt.Errorf("current config path is not available for restore")
-	}
-	if err := os.MkdirAll(filepath.Dir(currentConfigPath), 0755); err != nil {
-		return result, fmt.Errorf("create config dir for restore: %w", err)
-	}
-	if err := os.WriteFile(currentConfigPath, contents.ConfigYAML, 0640); err != nil {
-		return result, fmt.Errorf("write restored config file: %w", err)
-	}
-
-	dbBackupPath := fmt.Sprintf("%s.pre-rollback-%s.bak", cfg.Database.Path, time.Now().UTC().Format("20060102-150405Z"))
-	if source, err := os.Open(cfg.Database.Path); err == nil {
-		defer source.Close()
-		if backup, createErr := os.Create(dbBackupPath); createErr == nil {
-			if _, copyErr := io.Copy(backup, source); copyErr == nil {
-				result.DatabaseBackupPath = dbBackupPath
-			}
-			_ = backup.Close()
+	if cfg != nil {
+		if err := requireSQLiteRollback(cfg); err != nil {
+			return RollbackRestoreResult{}, err
 		}
 	}
-
-	_ = db.Close()
-	if err := os.WriteFile(cfg.Database.Path, contents.Database, 0600); err != nil {
-		return result, fmt.Errorf("write restored database file: %w", err)
-	}
-	if _, err := config.Load(currentConfigPath); err != nil {
-		return result, fmt.Errorf("reload restored config: %w", err)
-	}
-	if err := db.Init(cfg.Database.Path); err != nil {
-		return result, fmt.Errorf("reopen restored database: %w", err)
-	}
-
-	result.RestartRequired = true
-	return result, nil
+	return RollbackRestoreResult{}, ErrOnlineRollbackDisabled
 }
 
 func requireSQLiteRollback(cfg *config.Config) error {

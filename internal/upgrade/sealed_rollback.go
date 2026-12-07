@@ -156,6 +156,13 @@ func trustedRecoveryPath(path string, private bool) error {
 	}
 }
 
+// ValidateRecoveryTarget checks an existing administrative recovery destination
+// and its parents without opening a database or changing any filesystem state.
+// Linux also enforces ownership, single links and non-writable parents.
+func ValidateRecoveryTarget(path string) error {
+	return trustedRecoveryPath(path, false)
+}
+
 // ReadRecoveryFile bounds input allocation and rejects device/FIFO inputs.
 func ReadRecoveryFile(path string, limit int64) ([]byte, error) {
 	info, err := os.Lstat(path)

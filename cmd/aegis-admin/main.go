@@ -186,7 +186,7 @@ var createUpgradeRollbackPackageCmd = &cobra.Command{
 
 var inspectUpgradeRollbackPackageCmd = &cobra.Command{
 	Use:   "inspect-upgrade-rollback-package",
-	Short: "Inspect an upgrade rollback package and report whether online restore is supported on this runtime",
+	Short: "Inspect an upgrade rollback package for offline recovery planning",
 	RunE: func(cmd *cobra.Command, args []string) error {
 		if rollbackPackageIn == "" {
 			return fmt.Errorf("--input is required")
@@ -211,32 +211,8 @@ var inspectUpgradeRollbackPackageCmd = &cobra.Command{
 
 var restoreUpgradeRollbackPackageCmd = &cobra.Command{
 	Use:   "restore-upgrade-rollback-package",
-	Short: "Restore a compatible upgrade rollback package onto the local appliance",
-	RunE: func(cmd *cobra.Command, args []string) error {
-		if rollbackPackageIn == "" {
-			return fmt.Errorf("--input is required")
-		}
-		cfg, err := config.Load(cfgFile)
-		if err != nil {
-			return fmt.Errorf("load config: %w", err)
-		}
-		packageBytes, err := upgrade.ReadRecoveryFile(rollbackPackageIn, upgrade.MaxRollbackPackageBytes)
-		if err != nil {
-			return fmt.Errorf("read rollback package: %w", err)
-		}
-		result, err := upgrade.RestoreRollbackPackage(cfg, config.Path(), packageBytes, "RESTORE UPGRADE ROLLBACK")
-		if err != nil {
-			return fmt.Errorf("restore rollback package: %w", err)
-		}
-		fmt.Printf("Rollback restore applied. Safety package: %s\n", result.SafetyPackagePath)
-		if result.DatabaseBackupPath != "" {
-			fmt.Printf("Database backup: %s\n", result.DatabaseBackupPath)
-		}
-		if result.RestartRequired {
-			fmt.Println("Restart required: true")
-		}
-		return nil
-	},
+	Short: "Disabled legacy live restore; use authenticated offline SQLite recovery",
+	RunE:  func(cmd *cobra.Command, args []string) error { return upgrade.ErrOnlineRollbackDisabled },
 }
 
 var extractUpgradeRollbackPackageCmd = &cobra.Command{

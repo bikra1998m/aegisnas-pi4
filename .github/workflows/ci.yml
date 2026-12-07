@@ -45,6 +45,8 @@ jobs:
           python3 scripts/test_recovery_cli.py --admin-bin build/recovery-bin/aegis-admin --output build/recovery-cli
       - name: Legacy backup and offline restore fixture (isolated SQLite)
         run: python3 scripts/test_legacy_backup_cli.py --admin-bin build/recovery-bin/aegis-admin --output build/legacy-backup-cli
+      - name: Authenticated offline restore fixture (isolated SQLite)
+        run: python3 scripts/test_authenticated_restore_cli.py --admin-bin build/recovery-bin/aegis-admin --output build/authenticated-restore-cli
       - run: make test-vendor-identity
       - run: make test-attribute-registry
       - run: make test-dictionary-release-profiles
@@ -68,6 +70,9 @@ jobs:
             build/recovery-cli/*.stdout
             build/recovery-cli/*.stderr
             build/recovery-cli/result.json
+            build/authenticated-restore-cli/*.stdout
+            build/authenticated-restore-cli/*.stderr
+            build/authenticated-restore-cli/result.json
             build/legacy-backup-cli/*.stdout
             build/legacy-backup-cli/*.stderr
             build/legacy-backup-cli/result.json

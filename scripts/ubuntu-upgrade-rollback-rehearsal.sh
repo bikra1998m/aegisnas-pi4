@@ -164,8 +164,8 @@ Artifacts:
 
 Next steps:
   1. Review inspection.json and summary.txt.
-  2. If online_restore_supported is true, the admin UI and CLI online restore path are available on this runtime.
-  3. If you need an offline drill, inspect offline-helper/next-steps.txt and rerun scripts/ubuntu-upgrade-rollback-restore.sh with --apply only on a lab node.
+  2. Online/raw ZIP activation is disabled regardless of schema compatibility.
+  3. For an offline drill, select an authenticated snapshot and its independent recovery record, stop every database client, and use restore-sealed-upgrade-rollback-package on a lab clone.
 EOF
 }
 

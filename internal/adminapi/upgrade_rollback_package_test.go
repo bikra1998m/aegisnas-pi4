@@ -4,6 +4,7 @@ import (
 	"archive/zip"
 	"bytes"
 	"encoding/json"
+	"fmt"
 	"mime/multipart"
 	"net/http"
 	"net/http/httptest"
@@ -93,8 +94,8 @@ func TestHandleInspectUpgradeRollbackPackage(t *testing.T) {
 	original := inspectUpgradeRollbackPackageFn
 	inspectUpgradeRollbackPackageFn = func(packageBytes []byte, cfg *config.Config, configPath string) (upgrade.RollbackPackageInspection, error) {
 		return upgrade.RollbackPackageInspection{
-			CompatibilityStatus:    "online_supported",
-			OnlineRestoreSupported: true,
+			CompatibilityStatus:    "offline_required",
+			OnlineRestoreSupported: false,
 		}, nil
 	}
 	t.Cleanup(func() {
@@ -120,40 +121,23 @@ func TestHandleInspectUpgradeRollbackPackage(t *testing.T) {
 	assert.Equal(t, "rollback.zip", payload["filename"])
 }
 
-func TestHandleRestoreUpgradeRollbackPackage(t *testing.T) {
-	_ = prepareSupportBundleTestConfig(t)
+type forbiddenRollbackUploadRead struct{ reads int }
 
-	original := restoreUpgradeRollbackPackageFn
-	restoreUpgradeRollbackPackageFn = func(cfg *config.Config, configPath string, packageBytes []byte, confirmationText string) (upgrade.RollbackRestoreResult, error) {
-		return upgrade.RollbackRestoreResult{
-			RestartRequired:    true,
-			SafetyPackagePath:  "/var/lib/aegisnas/upgrade-rollback/safety/rollback.zip",
-			DatabaseBackupPath: "/var/lib/aegisnas/data.db.pre-rollback.bak",
-			Inspection: upgrade.RollbackPackageInspection{
-				CompatibilityStatus:    "online_supported",
-				OnlineRestoreSupported: true,
-			},
-		}, nil
-	}
-	t.Cleanup(func() {
-		restoreUpgradeRollbackPackageFn = original
-	})
+func (r *forbiddenRollbackUploadRead) Read(p []byte) (int, error) {
+	r.reads++
+	return 0, fmt.Errorf("upload must not be read")
+}
+func (r *forbiddenRollbackUploadRead) Close() error { return nil }
 
-	body := &bytes.Buffer{}
-	writer := multipart.NewWriter(body)
-	part, err := writer.CreateFormFile("package", "rollback.zip")
-	require.NoError(t, err)
-	_, err = part.Write([]byte("package-bytes"))
-	require.NoError(t, err)
-	require.NoError(t, writer.WriteField("confirmation_text", "RESTORE UPGRADE ROLLBACK"))
-	require.NoError(t, writer.Close())
-
+func TestHandleRestoreUpgradeRollbackPackageRejectsBeforeReadingUpload(t *testing.T) {
+	body := &forbiddenRollbackUploadRead{}
 	req := httptest.NewRequest(http.MethodPost, "/api/v1/system/upgrade-rollback-package/restore", body)
-	req.Header.Set("Content-Type", writer.FormDataContentType())
+	req.Header.Set("Content-Type", "multipart/form-data; boundary=unused")
 	rec := httptest.NewRecorder()
 	HandleRestoreUpgradeRollbackPackage(rec, req)
-
-	require.Equal(t, http.StatusOK, rec.Code)
-	assert.Contains(t, rec.Body.String(), `"restart_required":true`)
-	assert.Contains(t, rec.Body.String(), `"status":"restored"`)
+	require.Equal(t, http.StatusConflict, rec.Code)
+	require.Zero(t, body.reads)
+	require.Nil(t, req.MultipartForm)
+	require.Contains(t, rec.Body.String(), "online rollback restore is disabled")
+	require.NotContains(t, rec.Body.String(), `"status":"restored"`)
 }

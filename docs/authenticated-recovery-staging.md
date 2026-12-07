@@ -3,9 +3,7 @@
 Status: **Partial milestone; local encrypted snapshot and authenticated staging
 implemented**. These commands prepare recovery data. They do not stop services,
 install binaries, restore a running database, authorize a downgrade, or establish
-production readiness. The existing raw ZIP API/CLI and Ubuntu restore scripts
-remain legacy lab recovery paths. Do not treat them as authenticated production
-activation entry points.
+production readiness. December 7 adds a separate [authenticated offline restore](authenticated-offline-restore.md) command for an existing same-schema SQLite installation. The old live raw ZIP API/CLI and Ubuntu helper activation options are disabled. The legacy tar CLI remains an operator-controlled offline path, not authenticated production activation.
 
 November 23 adds separate [authenticated PostgreSQL logical backups](postgresql-encrypted-backups.md)
 with their own format/domain and real exported snapshots. The SQLite commands
@@ -136,8 +134,9 @@ database/config remain unchanged. It never accesses the deployed database or
 restarts services. CI and release-candidate workflows include this fixture;
 configured workflow coverage is distinct from an executed trusted hosted run.
 
-Remaining NAS-0116 work includes trusted candidate signing execution, coordinated
-quiescing/activation and DB/config/binary rollback, enforcement at every installer
+Trusted candidate signing and signed lab activation have executed December 2 evidence.
+Remaining NAS-0116 work includes authenticated production quiescing/activation and
+DB/config/binary rollback, enforcement at every installer
 and API entry point, image/snap/firmware coverage, and approved retention,
 remediation and exception governance. A safe production recovery transaction
 must still bind the independently approved snapshot to an admitted compatible

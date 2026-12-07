@@ -984,8 +984,6 @@ export default function Backups() {
     useState(false);
   const [loadingSupportBundleSummary, setLoadingSupportBundleSummary] =
     useState(false);
-  const [upgradeRollbackConfirmationText, setUpgradeRollbackConfirmationText] =
-    useState("");
   const [busyAction, setBusyAction] = useState("");
 
   const loadStages = async () => {
@@ -2639,7 +2637,6 @@ export default function Backups() {
         },
       );
       setUpgradeRollbackInspection(data.inspection || null);
-      setUpgradeRollbackConfirmationText("");
       setMessage(
         `Rollback package ${data.filename || upgradeRollbackFile.name} inspected.`,
       );
@@ -2652,43 +2649,6 @@ export default function Backups() {
       setUpgradeRollbackInspection(null);
     } finally {
       setLoadingUpgradeRollbackInspect(false);
-    }
-  };
-
-  const restoreUpgradeRollbackPackage = async () => {
-    if (!upgradeRollbackFile || !upgradeRollbackInspection) return;
-    if (
-      !confirm(
-        "Restore this upgrade rollback package onto the appliance? A safety rollback package will be captured first.",
-      )
-    )
-      return;
-    setError("");
-    setMessage("");
-    setBusyAction("upgrade-rollback-restore");
-    try {
-      const form = new FormData();
-      form.append("package", upgradeRollbackFile);
-      form.append("confirmation_text", upgradeRollbackConfirmationText);
-      const { data } = await api.post(
-        "/system/upgrade-rollback-package/restore",
-        form,
-        {
-          headers: { "Content-Type": "multipart/form-data" },
-        },
-      );
-      setMessage(
-        `Upgrade rollback package restored. Safety package saved at ${data.safety_package_path}.${data.restart_required ? " Restart the appliance services before continuing." : ""}`,
-      );
-      window.dispatchEvent(new Event("config-applied"));
-    } catch (err: any) {
-      setError(
-        err.response?.data ||
-          err.message ||
-          "Could not restore upgrade rollback package.",
-      );
-    } finally {
-      setBusyAction("");
     }
   };
 
@@ -6796,12 +6756,12 @@ export default function Backups() {
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
           <div>
             <h3 className="text-lg font-semibold text-gray-900">
-              Rollback Package Restore
+              Rollback Package Inspection
             </h3>
             <p className="mt-1 text-sm text-gray-600">
-              Inspect an upgrade rollback package first, then restore it only
-              when the runtime says online restore is supported for this schema
-              and path context.
+              Inspect a rollback package for recovery planning. Database recovery
+              requires a maintenance window with all services stopped and an
+              authenticated snapshot approved for this appliance.
             </p>
           </div>
         </div>
@@ -6864,9 +6824,7 @@ export default function Backups() {
               <div className="rounded-md bg-slate-50 px-4 py-3 text-sm text-slate-700">
                 <div className="font-medium text-slate-900">Online Restore</div>
                 <div className="mt-2">
-                  {upgradeRollbackInspection.online_restore_supported
-                    ? "Supported"
-                    : "Offline required"}
+                  Offline required
                 </div>
               </div>
             </div>
@@ -6933,42 +6891,10 @@ export default function Backups() {
               </div>
             ) : null}
 
-            <div className="rounded-md border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-700">
-              <div className="font-medium text-slate-900">Confirm Restore</div>
-              <p className="mt-1">
-                Type{" "}
-                <span className="font-mono">
-                  {upgradeRollbackInspection.required_confirmation_text ||
-                    "RESTORE UPGRADE ROLLBACK"}
-                </span>{" "}
-                to allow the restore action.
-              </p>
-              <input
-                value={upgradeRollbackConfirmationText}
-                onChange={(event) =>
-                  setUpgradeRollbackConfirmationText(event.target.value)
-                }
-                className="mt-3 w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900"
-                placeholder={
-                  upgradeRollbackInspection.required_confirmation_text ||
-                  "RESTORE UPGRADE ROLLBACK"
-                }
-              />
-              <div className="mt-3">
-                <button
-                  disabled={
-                    busyAction !== "" ||
-                    !upgradeRollbackInspection.online_restore_supported ||
-                    upgradeRollbackConfirmationText !==
-                      (upgradeRollbackInspection.required_confirmation_text ||
-                        "RESTORE UPGRADE ROLLBACK")
-                  }
-                  onClick={() => void restoreUpgradeRollbackPackage()}
-                  className="rounded-md bg-amber-700 px-4 py-2 text-white hover:bg-amber-800 disabled:opacity-50"
-                >
-                  Restore From Rollback Package
-                </button>
-              </div>
+            <div className="rounded-md border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
+              Online database restore is unavailable. Stop every database client
+              and use the authenticated offline recovery procedure. Inspection
+              does not authorize a restore.
             </div>
           </div>
         )}

@@ -5,7 +5,6 @@ import (
 	"fmt"
 	"io"
 	"net/http"
-	"strings"
 
 	"github.com/yourorg/aegisnas-pi4/internal/config"
 	"github.com/yourorg/aegisnas-pi4/internal/upgrade"
@@ -13,7 +12,6 @@ import (
 
 var createUpgradeRollbackPackageFn = upgrade.CreateRollbackPackage
 var inspectUpgradeRollbackPackageFn = upgrade.InspectRollbackPackageBytes
-var restoreUpgradeRollbackPackageFn = upgrade.RestoreRollbackPackage
 
 func HandleDownloadUpgradeRollbackPackage(w http.ResponseWriter, r *http.Request) {
 	cfg := config.Get()
@@ -64,33 +62,8 @@ func HandleInspectUpgradeRollbackPackage(w http.ResponseWriter, r *http.Request)
 }
 
 func HandleRestoreUpgradeRollbackPackage(w http.ResponseWriter, r *http.Request) {
-	cfg := config.Get()
-	if cfg == nil {
-		http.Error(w, "configuration not loaded", http.StatusInternalServerError)
-		return
-	}
-
-	packageBytes, filename, err := readUpgradeRollbackPackageUpload(w, r)
-	if err != nil {
-		http.Error(w, err.Error(), http.StatusBadRequest)
-		return
-	}
-	confirmationText := strings.TrimSpace(r.FormValue("confirmation_text"))
-	result, err := restoreUpgradeRollbackPackageFn(cfg, config.Path(), packageBytes, confirmationText)
-	if err != nil {
-		http.Error(w, err.Error(), http.StatusBadRequest)
-		return
-	}
-
-	audit(r, "restore_upgrade_rollback_package", filename, "restored")
-	writeJSON(w, http.StatusOK, map[string]any{
-		"status":               "restored",
-		"filename":             filename,
-		"restart_required":     result.RestartRequired,
-		"safety_package_path":  result.SafetyPackagePath,
-		"database_backup_path": result.DatabaseBackupPath,
-		"inspection":           result.Inspection,
-	})
+	// Reject before parsing or spooling a potentially secret-bearing upload.
+	http.Error(w, upgrade.ErrOnlineRollbackDisabled.Error(), http.StatusConflict)
 }
 
 func readUpgradeRollbackPackageUpload(w http.ResponseWriter, r *http.Request) ([]byte, string, error) {

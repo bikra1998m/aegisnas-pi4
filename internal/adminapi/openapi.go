@@ -143,16 +143,8 @@ func buildOpenAPISpec(r *http.Request, cfg *config.Config) map[string]any {
 		"200":     responseJSON("Rollback package compatibility inspection."),
 		"default": responseText("Inspection error."),
 	}))
-	addOperation(paths, "/api/v1/system/upgrade-rollback-package/restore", "post", securedOperationWithBody("Restore upgrade rollback package online", "Upgrade", []string{"ops_admin", "super_admin"}, multipartRequestBody(
-		map[string]any{
-			"package":           map[string]any{"type": "string", "format": "binary", "description": "Rollback package zip."},
-			"confirmation_text": map[string]any{"type": "string", "description": "Typed confirmation text required by the runtime."},
-		},
-		[]string{"package", "confirmation_text"},
-		"Rollback package and confirmation text.",
-	), map[string]any{
-		"200":     responseJSON("Rollback restore result including safety package path."),
-		"default": responseText("Restore error or compatibility failure."),
+	addOperation(paths, "/api/v1/system/upgrade-rollback-package/restore", "post", securedOperation("Legacy online rollback restore is disabled", "Upgrade", []string{"ops_admin", "super_admin"}, map[string]any{
+		"409": responseText("Online database replacement is disabled. Use authenticated offline recovery after stopping every database client."),
 	}))
 
 	addOperation(paths, "/api/v1/system/dhcp-leases", "get", securedOperation("List live DHCP leases", "Network", []string{"read_only", "guest_admin", "ops_admin", "super_admin"}, map[string]any{

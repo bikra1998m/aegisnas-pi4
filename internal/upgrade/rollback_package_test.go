@@ -49,38 +49,36 @@ func TestInspectRollbackPackageBytes(t *testing.T) {
 	inspection, err := InspectRollbackPackageBytes(payload, cfg, configPath)
 	require.NoError(t, err)
 
-	assert.True(t, inspection.OnlineRestoreSupported)
-	assert.Equal(t, "online_supported", inspection.CompatibilityStatus)
+	assert.False(t, inspection.OnlineRestoreSupported)
+	assert.Equal(t, "offline_required", inspection.CompatibilityStatus)
 	assert.True(t, inspection.HasConfigYAML)
 	assert.True(t, inspection.HasSystemSettings)
 	assert.True(t, inspection.HasDatabase)
-	assert.Equal(t, rollbackRestoreConfirmationText, inspection.RequiredConfirmationText)
+	assert.Empty(t, inspection.RequiredConfirmationText)
 }
 
-func TestRestoreRollbackPackage(t *testing.T) {
+func TestRestoreRollbackPackageNeverReplacesLiveFiles(t *testing.T) {
 	cfg, configPath := prepareRollbackPackageTestConfig(t)
 	payload, _, _, err := CreateRollbackPackage(cfg, configPath)
 	require.NoError(t, err)
-
-	originalConfigBytes, err := os.ReadFile(configPath)
+	beforeConfig, err := os.ReadFile(configPath)
 	require.NoError(t, err)
-
-	result, err := RestoreRollbackPackage(cfg, configPath, payload, rollbackRestoreConfirmationText)
+	beforeDB, err := os.ReadFile(cfg.Database.Path)
 	require.NoError(t, err)
-
-	assert.True(t, result.RestartRequired)
-	assert.NotEmpty(t, result.SafetyPackagePath)
-	assert.True(t, result.Inspection.OnlineRestoreSupported)
-
-	restoredConfigBytes, err := os.ReadFile(configPath)
+	for _, candidate := range [][]byte{payload, []byte("malformed input"), nil} {
+		result, err := RestoreRollbackPackage(cfg, configPath, candidate, rollbackRestoreConfirmationText)
+		require.ErrorIs(t, err, ErrOnlineRollbackDisabled)
+		require.Empty(t, result.SafetyPackagePath)
+		require.False(t, result.RestartRequired)
+	}
+	afterConfig, err := os.ReadFile(configPath)
 	require.NoError(t, err)
-	assert.Equal(t, string(originalConfigBytes), string(restoredConfigBytes))
-
-	safetyBytes, err := os.ReadFile(result.SafetyPackagePath)
+	afterDB, err := os.ReadFile(cfg.Database.Path)
 	require.NoError(t, err)
-	manifest, err := InspectRollbackPackage(bytes.NewReader(safetyBytes), int64(len(safetyBytes)))
-	require.NoError(t, err)
-	assert.Equal(t, db.LatestSchemaVersion(), manifest.TargetSchemaVersion)
+	require.Equal(t, beforeConfig, afterConfig)
+	require.Equal(t, beforeDB, afterDB)
+	_, err = os.Stat(filepath.Join(filepath.Dir(cfg.Database.Path), "upgrade-rollback"))
+	require.True(t, os.IsNotExist(err), "blocked live restore must not create a safety archive")
 }
 
 func TestInspectRollbackPackageBytesOfflineRequiredOnSchemaMismatch(t *testing.T) {

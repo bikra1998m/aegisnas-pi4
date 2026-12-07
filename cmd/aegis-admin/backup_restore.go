@@ -31,18 +31,20 @@ func sameLegacyPath(left, right string) bool {
 }
 
 func validateLegacyRestore(ctx context.Context, cfg *config.Config, configPath, workspace string) ([]legacyRestoreTarget, error) {
+	return validateSQLiteRestore(ctx, cfg, configPath, filepath.Join(workspace, "data.db"), filepath.Join(workspace, "config.yaml"))
+}
+
+func validateSQLiteRestore(ctx context.Context, cfg *config.Config, configPath, database, configInput string) ([]legacyRestoreTarget, error) {
 	if err := requireLegacySQLite(cfg); err != nil {
 		return nil, err
 	}
 	if err := ctx.Err(); err != nil {
 		return nil, err
 	}
-	database := filepath.Join(workspace, "data.db")
 	if err := verifyDatabase(database); err != nil {
 		return nil, fmt.Errorf("backup database integrity: %w", err)
 	}
 	targets := []legacyRestoreTarget{{database, cfg.Database.Path, true}}
-	configInput := filepath.Join(workspace, "config.yaml")
 	if _, err := os.Lstat(configInput); err == nil {
 		candidate, err := config.LoadCandidate(configInput)
 		if err != nil {
